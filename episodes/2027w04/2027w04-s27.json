@@ -1,0 +1,271 @@
+{
+ "id": "2027w04-s27",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "He Sold 10% of Apple for $800",
+ "hook": "10% OF APPLE: $800",
+ "topic": "Ronald Wayne",
+ "music": "playful",
+ "cast": {
+  "wayne": {
+   "outfit": "suit",
+   "color": "#4A4A52",
+   "tie": true,
+   "hair": "side",
+   "hairColor": "#5A4A3A",
+   "stache": "bush",
+   "glasses": "square",
+   "skin": "light",
+   "name": "Ronald Wayne"
+  },
+  "jobs": {
+   "outfit": "tunic",
+   "color": "#5A6A3A",
+   "hair": "long",
+   "hairColor": "#2A1E16",
+   "beard": "full",
+   "skin": "light",
+   "name": "Steve Jobs"
+  },
+  "woz": {
+   "outfit": "tunic",
+   "color": "#3A5A8A",
+   "hair": "long",
+   "hairColor": "#3A2A1A",
+   "beard": "full",
+   "glasses": "square",
+   "skin": "light",
+   "name": "Steve Wozniak"
+  }
+ },
+ "voices": {
+  "wayne": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1976, a man sold his ten percent of Apple for eight hundred dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "wayne",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$800",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "California · April 1976",
+    "tag": {
+     "id": "wayne",
+     "text": "Ronald Wayne, Apple co-founder"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Ronald Wayne was Apple's third founder, along with Steve Jobs and Steve Wozniak.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "jobs",
+      "x": 0.2,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "woz",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "wayne",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.82,
+      "s": 0.4,
+      "label": "GARAGE"
+     }
+    ],
+    "tag": {
+     "id": "jobs",
+     "text": "Steve Jobs"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He wrote the partnership papers and even drew Apple's first logo: Isaac Newton under a tree.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "wayne",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug",
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.65,
+      "s": 0.45,
+      "label": "FIRST LOGO"
+     },
+     {
+      "k": "tree",
+      "x": 0.82,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But Apple was a partnership. If it went broke, Wayne could be personally on the hook for its debts.",
+   "show": {
+    "k": "card",
+    "label": "If Apple went broke...",
+    "big": "YOU PAY",
+    "sub": "partners could owe the company's debts"
+   }
+  },
+  {
+   "who": "wayne",
+   "say": "They could come after my house!",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "wayne",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.72,
+      "s": 0.5,
+      "label": "WAYNE'S HOUSE"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "wayne",
+   "say": "Gentlemen, I'm out."
+  },
+  {
+   "who": "N",
+   "say": "About twelve days in, he sold his share for eight hundred dollars.",
+   "show": {
+    "k": "card",
+    "label": "Ronald Wayne's 10% of Apple",
+    "big": "$800",
+    "sub": "plus $1,500 later to drop any claims"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Estimates say a stake like that could be worth tens to hundreds of billions today. Wayne says he has no regrets.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "wayne",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.7,
+      "s": 0.45
+     },
+     {
+      "k": "moneypile",
+      "x": 0.82,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO REGRETS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "wayne",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "jobs",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He sold 10% of Apple for $800. He says he has no regrets.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #apple #techhistory #moneyhistory #historytok",
+ "youtube_title": "He Sold 10% of Apple for $800 #shorts",
+ "tags": [
+  "ronald wayne",
+  "apple",
+  "steve jobs",
+  "tech history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ronald_Wayne",
+  "https://time.com/4274501/heres-what-happened-to-apples-third-co-founder/",
+  "https://www.snopes.com/fact-check/third-apple-cofounder/",
+  "https://www.cultofmac.com/news/ron-wayne-quits-apple"
+ ]
+}

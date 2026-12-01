@@ -1,0 +1,287 @@
+{
+ "id": "2027w04-s19",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "The D-Day Double Agent Faked His Own Death",
+ "hook": "HE FAKED HIS DEATH",
+ "topic": "Agent Garbo",
+ "music": "playful",
+ "cast": {
+  "garbo": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#2A1E16",
+   "stache": "thin",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "tie": true,
+   "glasses": "round",
+   "name": "Juan Pujol García"
+  },
+  "westwriter": {
+   "preset": "businessman",
+   "glasses": "square",
+   "name": "Nigel West"
+  }
+ },
+ "voices": {
+  "garbo": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The double agent who fooled Germany about D-Day later faked his own death.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1949",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Juan Pujol García was a Spanish spy working for Britain, codenamed Garbo.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.4
+     },
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "uk"
+     }
+    ],
+    "place": "London · 1944",
+    "tag": {
+     "id": "garbo",
+     "text": "Juan Pujol García, 'Garbo'"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He sent Germany fake reports from twenty-seven agents who didn't exist.",
+   "show": {
+    "k": "card",
+    "label": "Garbo's fake agents",
+    "big": "27",
+    "sub": "Germany paid all of them",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.8,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "After D-Day, he convinced Germany the real invasion would hit Calais.",
+   "show": {
+    "k": "map",
+    "lon": 0.5,
+    "lat": 49.9,
+    "z0": 2.8,
+    "z1": 3.2,
+    "date": "1944",
+    "labels": [
+     [
+      "NORMANDY",
+      -0.6,
+      49.3,
+      0
+     ],
+     [
+      "CALAIS",
+      1.86,
+      50.95,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "After the war, he worried that Nazi supporters might come looking for revenge.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So in 1949, with MI5's help, he spread the news that he'd died of malaria in Angola, in Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "R.I.P.?"
+     }
+    ],
+    "place": "Angola · 1949"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Really, he moved to Venezuela and quietly started a new life.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1984, British writer Nigel West tracked him down. Garbo was alive.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "westwriter",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "shock"
+     },
+     {
+      "id": "garbo",
+      "x": 0.68,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "tag": {
+     "id": "westwriter",
+     "text": "Nigel West, writer"
+    }
+   }
+  },
+  {
+   "who": "garbo",
+   "say": "Surprise. Not dead.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "garbo"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "garbo",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The spy who fooled Germany about D-Day pretended to die for 35 years.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #dday #spies #historytok",
+ "youtube_title": "The D-Day Double Agent Faked His Own Death #shorts",
+ "tags": [
+  "agent garbo",
+  "juan pujol garcia",
+  "double agent",
+  "d-day",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa",
+  "https://www.history.com/articles/spy-double-agent-death-hoax-world-war-2",
+  "https://www.mi5.gov.uk/agent-garbo",
+  "https://spartacus-educational.com/Juan_Pujol.htm"
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "id": "2027w04-s07",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "The Inca Legend of Stones That Turned Into Soldiers",
+ "hook": "STONES BECAME SOLDIERS?",
+ "topic": "Pachacuti",
+ "youtube_title": "The Inca Legend of Stones That Turned Into Soldiers #shorts",
+ "music": "playful",
+ "tags": [
+  "pachacuti",
+  "pururauca",
+  "inca legend",
+  "inca empire",
+  "history shorts"
+ ],
+ "cast": {
+  "pachacuti": {
+   "outfit": "tunic",
+   "color": "#C8322A",
+   "color2": "#F2D25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Pachacuti"
+  },
+  "viracocha": {
+   "outfit": "tunic",
+   "color": "#7A3E8E",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#B8B8B8",
+   "skin": "brown",
+   "name": "Viracocha Inca"
+  },
+  "chanka": {
+   "outfit": "tunic",
+   "color": "#4A6A3A",
+   "color2": "#E8E0C8",
+   "hair": "long",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "spear"
+  }
+ },
+ "voices": {
+  "pachacuti": "am_fenrir",
+  "viracocha": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Inca legend says a prince saved his city with an army of stones that came to life.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "pachacuti",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.55,
+      "s": 0.35,
+      "enter": "pop"
+     },
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.3,
+      "enter": "pop"
+     }
+    ],
+    "place": "Cusco, Peru · around 1438",
+    "stickers": [
+     {
+      "text": "LEGEND",
+      "at": 0.6,
+      "color": "#6A3E8E"
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Around 1438, a rival people called the Chanka attacked Cusco, the Inca capital.",
+   "show": {
+    "k": "scene",
+    "bg": "steppe",
+    "cast": [
+     {
+      "id": "chanka",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "shout"
+     },
+     {
+      "id": "chanka",
+      "x": 0.6,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "viracocha",
+   "say": "Pack the bags. We're leaving!",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "viracocha",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "pachacuti",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "viracocha",
+     "text": "Viracocha Inca, the old king"
+    }
+   }
+  },
+  {
+   "who": "pachacuti",
+   "say": "You go, Dad. I'm staying."
+  },
+  {
+   "who": "N",
+   "say": "In Inca stories, the old king fled, and his son, Prince Cusi Yupanqui, stayed to fight.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "pachacuti",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "pachacuti",
+     "text": "Prince Cusi Yupanqui"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Legend says the battlefield stones stood up as warriors and helped him win. Later, they were kept in shrines.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "pachacuti",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.6,
+      "s": 0.35
+     },
+     {
+      "k": "rock",
+      "x": 0.78,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LEGEND",
+      "at": 0.6,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians think the story mixes real events with myth. But the prince was real.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "pachacuti",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He became the emperor Pachacuti, the earth-shaker, and turned his small kingdom into an empire.",
+   "show": {
+    "k": "card",
+    "label": "Prince Cusi Yupanqui became",
+    "big": "PACHACUTI",
+    "sub": "Something like \"earth-shaker\""
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "pachacuti",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "viracocha",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The Inca story of an army made of stones.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #pachacuti #historytok #legends",
+ "sources": [
+  "https://www.worldhistory.org/Pachacuti_Inca_Yupanqui/",
+  "https://en.wikipedia.org/wiki/Viracocha_Inca",
+  "https://en.wikipedia.org/wiki/History_of_Cusco",
+  "https://en.wikipedia.org/wiki/Chanka"
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "id": "2027w04-s22",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "Julia Child Helped Cook Up Shark Repellent",
+ "hook": "CHEF VS SHARKS",
+ "topic": "Julia Child",
+ "music": "playful",
+ "cast": {
+  "julia": {
+   "skin": "light",
+   "hair": "curly",
+   "hairColor": "#7A5A3A",
+   "outfit": "dress",
+   "color": "#2F6FC2",
+   "name": "Julia Child"
+  },
+  "navy": {
+   "preset": "sailor",
+   "name": "US Navy officer"
+  }
+ },
+ "voices": {
+  "julia": "af_heart",
+  "navy": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Before she was a famous TV chef, Julia Child helped cook up shark repellent for the military.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "julia",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "bottle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "submarine",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SHARK REPELLENT",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In World War Two, she joined the OSS, America's wartime spy agency, as a researcher.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "julia",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     },
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "usa48"
+     }
+    ],
+    "place": "Washington, D.C. · 1942",
+    "tag": {
+     "id": "julia",
+     "text": "Julia Child (then Julia McWilliams)"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her team had a strange problem: sharks.",
+   "show": {
+    "k": "scene",
+    "bg": "ocean",
+    "cast": [
+     {
+      "id": "navy",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "battleship",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Sharks were bumping into explosives meant for German submarines, and setting them off.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "submarine",
+      "x": 0.35,
+      "s": 0.45,
+      "emblem": "cross"
+     },
+     {
+      "k": "explosion_cloud",
+      "x": 0.7,
+      "s": 0.45
+     }
+    ],
+    "cam": "shake"
+   }
+  },
+  {
+   "who": "navy",
+   "say": "We need something sharks hate.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "navy",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "navy"
+   }
+  },
+  {
+   "who": "julia",
+   "say": "Then let's start cooking.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "julia",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "julia"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The team tested more than a hundred substances.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "julia",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "bottle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.65,
+      "s": 0.4
+     },
+     {
+      "k": "jar",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The winner, called Shark Chaser, was issued by the US Navy until the 1970s.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "navy",
+      "x": 0.4,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "SHARK CHASER"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Years later, Julia became famous for French cooking on TV. Much tastier.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "julia",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "chicken"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.8,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "julia",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Julia Child's first famous recipe was for sharks, not people.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #juliachild #spies #historytok",
+ "youtube_title": "Julia Child Helped Cook Up Shark Repellent #shorts",
+ "tags": [
+  "julia child",
+  "shark repellent",
+  "oss",
+  "ww2",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.cia.gov/stories/story/julia-child-and-the-oss-recipe-for-shark-repellent",
+  "https://www.nationalww2museum.org/war/articles/julia-child-shark-repellant-world-war-ii",
+  "https://en.wikipedia.org/wiki/Julia_Child",
+  "https://www.historynet.com/julia-child-shark-repellent"
+ ]
+}

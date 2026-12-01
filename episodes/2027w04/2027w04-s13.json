@@ -1,0 +1,312 @@
+{
+ "id": "2027w04-s13",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "This Spy's Wooden Leg Was Named Cuthbert",
+ "hook": "HER LEG WAS CUTHBERT",
+ "topic": "Virginia Hall",
+ "music": "playful",
+ "cast": {
+  "hall": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A5A3A",
+   "outfit": "coat",
+   "color": "#5A6A4A",
+   "hat": "beret",
+   "hatColor": "#3A3A4A",
+   "name": "Virginia Hall"
+  },
+  "londonboss": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#5A4632",
+   "outfit": "uniform",
+   "color": "#5A6A4A",
+   "name": "London spy officer"
+  },
+  "gerofficer": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#C8B080",
+   "outfit": "ww2",
+   "color": "#6A6E64",
+   "hat": "cap",
+   "hatColor": "#5A5E56",
+   "name": "German spy officer"
+  }
+ },
+ "voices": {
+  "hall": "bf_emma",
+  "londonboss": "bf_alice"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of the most wanted spies of World War Two had a wooden leg named Cuthbert.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "stickers": [
+     {
+      "text": "CUTHBERT",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Virginia Hall, an American, lost her lower leg after a hunting accident.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "hall",
+     "text": "Virginia Hall"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1941, she went to France as a spy for Britain, pretending to be a reporter.",
+   "show": {
+    "k": "map",
+    "lon": 3.0,
+    "lat": 46.0,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "1941",
+    "labels": [
+     [
+      "LYON",
+      4.83,
+      45.76,
+      0
+     ],
+     [
+      "FRANCE",
+      1.5,
+      47.0,
+      0
+     ],
+     [
+      "SPAIN",
+      -3.0,
+      41.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Gestapo, Germany's secret police, hunted her.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "gerofficer",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "WANTED"
+     }
+    ],
+    "place": "Lyon, France · 1942"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In November 1942, she escaped on foot over the snowy Pyrenees mountains into Spain.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "walk",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "place": "Pyrenees · November 1942"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The story goes that she radioed London about her leg.",
+   "show": {
+    "k": "scene",
+    "bg": "arctic",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.45,
+      "pose": "hold",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "snow"
+    ]
+   }
+  },
+  {
+   "who": "hall",
+   "say": "Cuthbert is being tiresome, but I can cope.",
+   "show": {
+    "k": "scene",
+    "bg": "arctic",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.45,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "hall",
+    "fx": [
+     "snow"
+    ]
+   }
+  },
+  {
+   "who": "londonboss",
+   "say": "If Cuthbert is a problem, have him eliminated!",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "londonboss",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "londonboss"
+   }
+  },
+  {
+   "who": "N",
+   "say": "London had no idea Cuthbert was her leg.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "fx": [
+     "snow"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A top spy escaped the Gestapo on a wooden leg called Cuthbert.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #spies #virginiahall #historytok",
+ "youtube_title": "This Spy's Wooden Leg Was Named Cuthbert #shorts",
+ "tags": [
+  "virginia hall",
+  "cuthbert",
+  "ww2 spy",
+  "limping lady",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Virginia_Hall",
+  "https://www.cia.gov/stories/story/virginia-hall-the-courage-and-daring-of-the-limping-lady/",
+  "https://www.smithsonianmag.com/history/wanted-the-limping-lady-146541513/",
+  "https://www.cia.gov/resources/csi/static/A-Climb-to-Freedom.pdf",
+  "https://www.history.com/articles/female-allied-spy-world-war-2-wooden-leg"
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "id": "2027w04-s09",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "168 Spaniards Captured an Emperor With an Army of Thousands",
+ "hook": "168 VS THOUSANDS",
+ "topic": "Battle of Cajamarca",
+ "youtube_title": "168 Spaniards Captured an Emperor With an Army of Thousands #shorts",
+ "music": "tense",
+ "tags": [
+  "battle of cajamarca",
+  "atahualpa",
+  "francisco pizarro",
+  "inca empire",
+  "history shorts"
+ ],
+ "cast": {
+  "pizarro": {
+   "preset": "conquistador",
+   "beard": "full",
+   "hairColor": "#9A9A9A",
+   "hold": "sword",
+   "name": "Francisco Pizarro"
+  },
+  "soldier": {
+   "preset": "conquistador",
+   "stache": "thin",
+   "hairColor": "#3A2A1E"
+  },
+  "atahualpa": {
+   "outfit": "tunic",
+   "color": "#B8302A",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Atahualpa"
+  },
+  "warrior": {
+   "outfit": "tunic",
+   "color": "#C8642A",
+   "color2": "#2A2522",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "spear"
+  }
+ },
+ "voices": {
+  "pizarro": "bm_lewis",
+  "soldier": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1532, a hundred and sixty-eight Spanish soldiers captured an emperor with thousands of troops nearby.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "soldier",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "pizarro",
+      "x": 0.6,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ],
+    "place": "Cajamarca, Peru · 16 November 1532",
+    "stickers": [
+     {
+      "text": "168 MEN",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The emperor was Atahualpa, ruler of the Inca, the biggest empire in the Americas.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "atahualpa",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "atahualpa",
+     "text": "Atahualpa, Inca emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Spanish leader, Francisco Pizarro, hid his men in the buildings around the town square.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "pizarro",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.72,
+      "s": 0.35
+     },
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.35,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "tag": {
+     "id": "pizarro",
+     "text": "Francisco Pizarro, Spanish conquistador"
+    }
+   }
+  },
+  {
+   "who": "soldier",
+   "say": "Sir, there are thousands of them.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "soldier",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "pizarro",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "pizarro",
+   "say": "Stay hidden. Wait for my signal."
+  },
+  {
+   "who": "N",
+   "say": "Spanish accounts say Atahualpa came in with thousands of followers, most without real weapons.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "atahualpa",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "warrior",
+      "x": 0.65,
+      "pose": "stand"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.82,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At the signal, cannons fired and horsemen charged. In the chaos, Pizarro seized Atahualpa, and many Inca were killed.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "horse",
+      "x": 0.35
+     },
+     {
+      "id": "pizarro",
+      "x": 0.62,
+      "pose": "point",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.8,
+      "s": 0.35,
+      "fire": true
+     }
+    ],
+    "cam": "shake",
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "And a deadly epidemic and a civil war had just torn the Inca Empire apart.",
+   "show": {
+    "k": "card",
+    "label": "Why so few could win",
+    "big": "SURPRISE + DISEASE + CIVIL WAR",
+    "sub": "Plus horses and guns the Inca had never fought"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more true stories from history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "atahualpa",
+      "x": 0.3,
+      "mood": "sad"
+     },
+     {
+      "id": "pizarro",
+      "x": 0.7
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "168 men, thousands of troops, and one ambush that changed South America.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #pizarro #historytok #peru",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+  "https://www.britannica.com/biography/Atahuallpa",
+  "https://www.worldhistory.org/Atahualpa/",
+  "https://en.wikipedia.org/wiki/Inca_Civil_War"
+ ]
+}

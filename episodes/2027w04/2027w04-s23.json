@@ -1,0 +1,315 @@
+{
+ "id": "2027w04-s23",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "A Rich Lady Ran a Spy Ring in the Confederate Capital",
+ "hook": "SPY IN THE CAPITAL",
+ "topic": "Elizabeth Van Lew",
+ "music": "playful",
+ "cast": {
+  "vanlew": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#6A5A48",
+   "outfit": "gown",
+   "color": "#2A2A3A",
+   "hat": "bonnet",
+   "hatColor": "#2A2A3A",
+   "name": "Elizabeth Van Lew"
+  },
+  "guard": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "full",
+   "outfit": "uniform",
+   "color": "#8A8A88",
+   "hat": "kepi",
+   "hatColor": "#8A8A88",
+   "hold": "rifle",
+   "name": "Prison guard"
+  },
+  "prisoner": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#5A4632",
+   "stubble": true,
+   "outfit": "uniform",
+   "color": "#2A3A6A",
+   "name": "Union prisoner"
+  },
+  "grant": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#5A3A22",
+   "beard": "full",
+   "outfit": "uniform",
+   "color": "#2A3A6A",
+   "hat": "slouch",
+   "hatColor": "#1E1E22",
+   "hold": "cigar",
+   "name": "Ulysses S. Grant"
+  }
+ },
+ "voices": {
+  "vanlew": "bf_emma",
+  "guard": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In the capital of the Confederacy, a rich lady ran a Union spy ring right under its nose.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Richmond, Virginia · 1861",
+    "tag": {
+     "id": "vanlew",
+     "text": "Elizabeth Van Lew"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Elizabeth Van Lew lived in a mansion in Richmond, Virginia, and she hated slavery.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the Civil War, Richmond became the capital of the Confederacy, the southern side.",
+   "show": {
+    "k": "map",
+    "lon": -78.0,
+    "lat": 37.5,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "1861",
+    "labels": [
+     [
+      "RICHMOND",
+      -77.44,
+      37.54,
+      0
+     ],
+     [
+      "WASHINGTON",
+      -77.04,
+      38.9,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Van Lew brought food and books to captured Union soldiers in Libby Prison.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "book"
+     },
+     {
+      "id": "prisoner",
+      "x": 0.68,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "She passed them secret messages, reportedly in a dish with a hidden compartment.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "goblet"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SECRET DISH",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "guard",
+   "say": "What's in the dish, ma'am?",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "guard",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "neutral"
+     },
+     {
+      "id": "vanlew",
+      "x": 0.68,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "guard"
+   }
+  },
+  {
+   "who": "vanlew",
+   "say": "Just custard, officer.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "vanlew"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By 1864, her spies sent secrets to Union general Ulysses S. Grant, with fresh flowers from her garden.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "grant",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "usa1859"
+     }
+    ],
+    "tag": {
+     "id": "grant",
+     "text": "General Ulysses S. Grant"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "When Grant became president, he made her Richmond's postmaster.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "vanlew",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A Richmond lady spied for the Union from inside the Confederate capital.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #civilwar #spies #americanhistory #historytok",
+ "youtube_title": "A Rich Lady Ran a Spy Ring in the Confederate Capital #shorts",
+ "tags": [
+  "elizabeth van lew",
+  "civil war spy",
+  "richmond",
+  "libby prison",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elizabeth_Van_Lew",
+  "https://www.nps.gov/people/elizabeth-van-lew.htm",
+  "https://www.britannica.com/biography/Elizabeth-L-Van-Lew",
+  "https://encyclopediavirginia.org/entries/van-lew-elizabeth-l-1818-1900/",
+  "https://www.battlefields.org/learn/biographies/elizabeth-van-lew"
+ ]
+}

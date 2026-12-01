@@ -1,0 +1,269 @@
+{
+ "id": "2027w04-s10",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "Pizarro Drew a Line in the Sand: Stay Poor or Get Rich",
+ "hook": "A LINE IN THE SAND",
+ "topic": "Francisco Pizarro",
+ "youtube_title": "Pizarro Drew a Line in the Sand: Stay Poor or Get Rich #shorts",
+ "music": "playful",
+ "tags": [
+  "francisco pizarro",
+  "famous thirteen",
+  "isla del gallo",
+  "line in the sand",
+  "history shorts"
+ ],
+ "cast": {
+  "pizarro": {
+   "preset": "conquistador",
+   "beard": "full",
+   "hairColor": "#9A9A9A",
+   "hold": "sword",
+   "name": "Francisco Pizarro"
+  },
+  "soldier": {
+   "preset": "conquistador",
+   "stache": "thin",
+   "hairColor": "#3A2A1E"
+  }
+ },
+ "voices": {
+  "pizarro": "bm_lewis",
+  "soldier": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A Spanish explorer once drew a line in the sand and told his men: choose poor, or rich.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "pizarro",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.15,
+      "s": 0.4
+     },
+     {
+      "k": "palm",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "place": "Isla del Gallo, off Colombia · 1527",
+    "stickers": [
+     {
+      "text": "FAMOUS STORY",
+      "at": 0.8,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Francisco Pizarro, a soldier from Spain who never learned to read.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "pizarro",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "pizarro",
+     "text": "Francisco Pizarro, Spanish conquistador"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1520s, he sailed south from Panama, chasing rumours of a rich kingdom.",
+   "show": {
+    "k": "map",
+    "lon": -79,
+    "lat": 9,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "1524",
+    "labels": [
+     [
+      "Panama",
+      -79.52,
+      8.98,
+      0
+     ],
+     [
+      "TO PERU ↓",
+      -77.6,
+      5.5,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -79.5,
+      8.9
+     ],
+     [
+      -79.6,
+      7.6
+     ],
+     [
+      -78.7,
+      6.3
+     ],
+     [
+      -77.6,
+      5.2
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It went badly. His men were starving, and Panama's governor sent ships to bring them home.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "soldier",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.72,
+      "s": 0.32
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "pizarro",
+   "say": "That way is Panama, and being poor. This way is Peru, and being rich. Choose!",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "pizarro",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shout"
+     },
+     {
+      "id": "soldier",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the famous version, only thirteen men crossed. Spain later honoured them as the Famous Thirteen.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "soldier",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE FAMOUS THIRTEEN",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Five years later, Pizarro reached the Inca Empire. South America was never the same.",
+   "show": {
+    "k": "card",
+    "label": "Pizarro reaches the Inca",
+    "big": "1532",
+    "sub": "Five years after the line in the sand"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "pizarro",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "smug"
+     },
+     {
+      "id": "soldier",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Stay poor or get rich. Thirteen men crossed the line.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #pizarro #conquistadors #historytok #peru",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Famous_Thirteen",
+  "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+  "https://www.worldhistory.org/Francisco_Pizarro/",
+  "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Ruiz"
+ ]
+}

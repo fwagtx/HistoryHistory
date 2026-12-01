@@ -1,0 +1,244 @@
+{
+ "id": "2027w04-s25",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "NASA Lost a Mars Probe Over Pounds vs. Metric",
+ "hook": "WRONG UNITS",
+ "topic": "Mars Climate Orbiter",
+ "music": "playful",
+ "cast": {
+  "nav": {
+   "preset": "scientist",
+   "glasses": "square",
+   "name": "NASA navigator"
+  },
+  "eng": {
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "skin": "brown",
+   "name": "Flight engineer"
+  }
+ },
+ "voices": {
+  "nav": "am_puck",
+  "eng": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "NASA lost a one hundred twenty-five million dollar spacecraft because two teams used different units.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [],
+    "objects": [
+     {
+      "k": "rocket",
+      "x": 0.3,
+      "s": 0.35,
+      "text": "NASA",
+      "label": "MARS CLIMATE ORBITER",
+      "y": 0.25
+     },
+     {
+      "k": "globe",
+      "x": 0.7,
+      "s": 0.6,
+      "color": "#C8502A",
+      "label": "MARS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$125 MILLION",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Mars · September 23, 1999"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1999, the Mars Climate Orbiter reached Mars after a nine-month trip. Its job: study the Martian weather.",
+   "show": {
+    "k": "flag",
+    "flag": "usa",
+    "label": "NASA",
+    "sub": "Mars Climate Orbiter · 1999",
+    "bg": "space"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The company that built it, Lockheed Martin, sent thruster data in pounds of force.",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "POUNDS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Lockheed Martin, Colorado · 1999"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But NASA's navigation software expected newtons, the metric unit.",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "nav",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NEWTONS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "NASA navigators, California · 1999"
+   }
+  },
+  {
+   "who": "nav",
+   "say": "Wait. These numbers are in newtons, right?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "nav",
+      "x": 0.3,
+      "mood": "shock",
+      "pose": "point"
+     },
+     {
+      "id": "eng",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "eng",
+   "say": "Um... define newtons."
+  },
+  {
+   "who": "N",
+   "say": "One pound of force is about four and a half newtons. So for months, every course fix was off.",
+   "show": {
+    "k": "card",
+    "label": "One pound of force equals",
+    "big": "4.45 newtons",
+    "sub": "the size of the mix-up"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The orbiter skimmed far too close to Mars and was never heard from again.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [],
+    "objects": [
+     {
+      "k": "explosion_cloud",
+      "x": 0.35,
+      "s": 0.3,
+      "y": 0.3
+     },
+     {
+      "k": "globe",
+      "x": 0.65,
+      "s": 0.6,
+      "color": "#C8502A",
+      "label": "MARS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SIGNAL LOST",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "explosion"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "nav",
+      "x": 0.3,
+      "mood": "shock"
+     },
+     {
+      "id": "eng",
+      "x": 0.7,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "NASA lost a $125 million spacecraft over pounds vs. metric.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #nasa #mars #spacehistory #historytok",
+ "youtube_title": "NASA Lost a Mars Probe Over Pounds vs. Metric #shorts",
+ "tags": [
+  "mars climate orbiter",
+  "nasa",
+  "metric system",
+  "space history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+  "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/",
+  "https://course.ccs.neu.edu/cs5500f14/Notes/Communication1/marsClimateOrbiter.html",
+  "https://spectrum.ieee.org/why-the-mars-probe-went-off-course"
+ ]
+}

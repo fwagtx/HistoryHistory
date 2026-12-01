@@ -1,0 +1,248 @@
+{
+ "id": "2027w04-s03",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "The Inca Built Over 30,000 km of Roads Without Wheels",
+ "hook": "30,000 KM OF ROADS",
+ "topic": "Inca roads",
+ "youtube_title": "The Inca Built Over 30,000 km of Roads Without Wheels #shorts",
+ "music": "playful",
+ "tags": [
+  "inca road system",
+  "qhapaq nan",
+  "inca empire",
+  "andes",
+  "history shorts"
+ ],
+ "cast": {
+  "topa": {
+   "outfit": "tunic",
+   "color": "#2F6FC2",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Topa Inca Yupanqui"
+  },
+  "runner1": {
+   "outfit": "tunic",
+   "color": "#E8E0C8",
+   "color2": "#C8322A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown"
+  },
+  "farmer": {
+   "outfit": "tunic",
+   "color": "#9A7A4A",
+   "color2": "#5A3E2A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "pitchfork"
+  }
+ },
+ "voices": {
+  "topa": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "With no wheels and no horses, the Inca built more than thirty thousand kilometres of roads.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.3,
+      "pose": "walk",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "INCA ROAD"
+     }
+    ],
+    "place": "The Andes, South America · 1400s",
+    "stickers": [
+     {
+      "text": "NO WHEELS",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Inca Empire ran along the Andes, the giant mountain range on South America's west coast.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "topa",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "topa",
+     "text": "Topa Inca, Inca emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its roads crossed deserts, rainforests and mountain passes more than four thousand metres high.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "happy",
+      "walk": [
+       0.15,
+       0.7
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.82,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "topa",
+   "say": "A mountain in the way? Build stairs.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "topa",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "STAIRS"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "UNESCO counts more than thirty thousand kilometres. Some estimates say forty thousand, about once around the whole Earth.",
+   "show": {
+    "k": "card",
+    "label": "The Inca road network",
+    "big": "30,000+ KM",
+    "sub": "Some estimates: about 40,000 km"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Mostly, the roads were for soldiers, officials and llama caravans on the emperor's business.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "walk",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.32,
+      "label": "LLAMA LOAD"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Parts of these roads are still walked today, and they're a UNESCO World Heritage Site.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "WORLD HERITAGE"
+     }
+    ],
+    "place": "Peru · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "topa",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "runner1",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "No wheels, no horses, and still 30,000+ km of roads.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #incaroads #historytok #peru",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Inca_road_system",
+  "https://whc.unesco.org/en/list/1459/",
+  "https://www.smithsonianmag.com/travel/ancient-civilizations-central-andes-180955910/"
+ ]
+}

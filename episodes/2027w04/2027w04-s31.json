@@ -1,0 +1,276 @@
+{
+ "id": "2027w04-s31",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "Blockbuster Could Have Bought Netflix for $50 Million",
+ "hook": "NETFLIX FOR $50 MILLION",
+ "topic": "Blockbuster",
+ "music": "playful",
+ "cast": {
+  "randolph": {
+   "outfit": "suit",
+   "color": "#2F4A6A",
+   "hair": "short",
+   "hairColor": "#5A4A3A",
+   "skin": "light",
+   "name": "Marc Randolph"
+  },
+  "antioco": {
+   "preset": "businessman",
+   "hair": "bald",
+   "hairColor": "#8A8A8A",
+   "name": "John Antioco"
+  }
+ },
+ "voices": {
+  "randolph": "am_liam",
+  "antioco": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 2000, Blockbuster could have bought Netflix for fifty million dollars. It said no.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "randolph",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "antioco",
+      "x": 0.7,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$50 MILLION",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Dallas, Texas · 2000"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back then, Blockbuster was the king of video rentals, with thousands of stores.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "antioco",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "VIDEO STORE"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THOUSANDS OF STORES",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "tag": {
+     "id": "antioco",
+     "text": "John Antioco, Blockbuster's boss"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Netflix was a small company that mailed DVDs to people, and it was losing money.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "randolph",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "truck",
+      "x": 0.72,
+      "s": 0.45,
+      "label": "DVDS BY MAIL"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LOSING MONEY",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "tag": {
+     "id": "randolph",
+     "text": "Marc Randolph, Netflix co-founder"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its founders, Reed Hastings and Marc Randolph, flew from California to Dallas with an offer.",
+   "show": {
+    "k": "map",
+    "lon": -108.0,
+    "lat": 35.0,
+    "z0": 1.8,
+    "z1": 2.0,
+    "date": "2000",
+    "labels": [
+     [
+      "California",
+      -120.0,
+      37.0,
+      14
+     ],
+     [
+      "Dallas",
+      -96.8,
+      32.78,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -121.9,
+      37.3
+     ],
+     [
+      -110.0,
+      35.0
+     ],
+     [
+      -96.8,
+      32.78
+     ]
+    ]
+   }
+  },
+  {
+   "who": "randolph",
+   "say": "Buy us for fifty million dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "randolph",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "present"
+     },
+     {
+      "id": "antioco",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "antioco",
+   "say": "No, thank you."
+  },
+  {
+   "who": "N",
+   "say": "Randolph says Blockbuster's boss was struggling not to laugh.",
+   "show": {
+    "k": "card",
+    "label": "Netflix's asking price in 2000",
+    "big": "$50 million",
+    "sub": "Blockbuster said no"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Ten years later, Blockbuster filed for bankruptcy. Netflix grew into a giant worth hundreds of billions.",
+   "show": {
+    "k": "compare",
+    "bg": "city",
+    "left": {
+     "label": "BLOCKBUSTER: BANKRUPT 2010",
+     "cast": [
+      {
+       "id": "antioco",
+       "mood": "sad"
+      }
+     ]
+    },
+    "right": {
+     "label": "NETFLIX: GIANT",
+     "cast": [
+      {
+       "id": "randolph",
+       "mood": "happy"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "randolph",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "antioco",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Blockbuster could have bought Netflix for $50 million. It said no.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #netflix #blockbuster #businesshistory #historytok",
+ "youtube_title": "Blockbuster Could Have Bought Netflix for $50 Million #shorts",
+ "tags": [
+  "blockbuster",
+  "netflix",
+  "business history",
+  "tech history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html",
+  "https://www.newsweek.com/fact-check-did-blockbuster-turn-downchance-buy-netflix-50-million-1575557",
+  "https://www.marketplace.org/story/2020/09/08/ceo-reed-hastings-on-how-netflix-beat-blockbuster",
+  "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/"
+ ]
+}

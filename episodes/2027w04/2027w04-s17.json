@@ -1,0 +1,332 @@
+{
+ "id": "2027w04-s17",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "Josephine Baker Hid Secrets in Her Sheet Music",
+ "hook": "SECRETS IN HER SONGS",
+ "topic": "Josephine Baker",
+ "music": "playful",
+ "cast": {
+  "baker": {
+   "skin": "brown",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "outfit": "gown",
+   "color": "#C9A240",
+   "name": "Josephine Baker"
+  },
+  "abtey": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#2A1E16",
+   "outfit": "suit",
+   "color": "#4A4A52",
+   "hat": "fedora",
+   "hatColor": "#3A3A40",
+   "tie": true,
+   "name": "Jacques Abtey"
+  },
+  "gersoldier": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "outfit": "ww2",
+   "color": "#6A6E64",
+   "hat": "stahlhelm",
+   "hatColor": "#5A5E56",
+   "name": "German soldier"
+  }
+ },
+ "voices": {
+  "baker": "af_bella",
+  "abtey": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A world-famous singer smuggled secrets in her sheet music.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "baker",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "SHEET MUSIC"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TOP SECRET",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Josephine Baker was born poor in St. Louis, Missouri, and became a huge star in Paris.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "baker",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "JOSEPHINE BAKER"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "place": "Paris, France · 1925",
+    "tag": {
+     "id": "baker",
+     "text": "Josephine Baker, singer and dancer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In World War Two, French intelligence officer Jacques Abtey asked for her help.",
+   "show": {
+    "k": "flag",
+    "flag": "france",
+    "label": "FRANCE",
+    "sub": "at war with Germany, 1939",
+    "bg": "town"
+   }
+  },
+  {
+   "who": "abtey",
+   "say": "We need someone who can travel without being searched.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "abtey",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "neutral"
+     },
+     {
+      "id": "baker",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "tag": {
+     "id": "abtey",
+     "text": "Jacques Abtey"
+    }
+   }
+  },
+  {
+   "who": "baker",
+   "say": "Darling, nobody searches a star.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "baker",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "baker"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1940, after Germany conquered France, she went on tour to Lisbon, in neutral Portugal.",
+   "show": {
+    "k": "map",
+    "lon": -3.0,
+    "lat": 43.5,
+    "z0": 1.6,
+    "z1": 2.0,
+    "date": "1940",
+    "labels": [
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ],
+     [
+      "LISBON",
+      -9.14,
+      38.72,
+      0
+     ]
+    ],
+    "route": [
+     [
+      2.35,
+      48.85
+     ],
+     [
+      -0.5,
+      44.8
+     ],
+     [
+      -4.0,
+      41.5
+     ],
+     [
+      -9.14,
+      38.72
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her sheet music had notes about German troops, written in invisible ink.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "baker",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "INVISIBLE INK",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Border guards just saw a superstar with songs.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "gersoldier",
+      "x": 0.32,
+      "pose": "salute",
+      "mood": "happy"
+     },
+     {
+      "id": "baker",
+      "x": 0.68,
+      "pose": "wave",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 2021, France honored her in the Panthéon, its hall of national heroes.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "baker",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "PANTHÉON · 2021",
+      "at": 1.0,
+      "color": "#B8860B"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "baker",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Josephine Baker carried war secrets in invisible ink on her sheet music.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #josephinebaker #spies #historytok",
+ "youtube_title": "Josephine Baker Hid Secrets in Her Sheet Music #shorts",
+ "tags": [
+  "josephine baker",
+  "invisible ink",
+  "french resistance",
+  "ww2 spy",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Josephine_Baker",
+  "https://www.cia.gov/stories/story/josephine-baker-from-poverty-to-stardom-to-espionage/",
+  "https://www.spymuseum.org/exhibition-experiences/about-the-collection/collection-highlights/josephine-baker-s-sheet-music/",
+  "https://www.nationalww2museum.org/war/articles/siren-resistance-artistry-and-espionage-josephine-baker",
+  "https://www.pbs.org/newshour/arts/josephine-baker-makes-history-as-first-black-woman-honored-in-frances-pantheon"
+ ]
+}

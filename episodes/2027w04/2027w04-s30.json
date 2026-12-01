@@ -1,0 +1,266 @@
+{
+ "id": "2027w04-s30",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "Kodak Invented the Digital Camera, Then Sat on It",
+ "hook": "KODAK INVENTED DIGITAL",
+ "topic": "Kodak",
+ "music": "playful",
+ "cast": {
+  "sasson": {
+   "outfit": "suit",
+   "color": "#6A5A48",
+   "tie": true,
+   "hair": "short",
+   "hairColor": "#2A1E16",
+   "stache": "thin",
+   "skin": "light",
+   "name": "Steven Sasson"
+  },
+  "kodakboss": {
+   "preset": "businessman",
+   "glasses": "square",
+   "name": "Kodak manager"
+  }
+ },
+ "voices": {
+  "kodakboss": "am_onyx"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The first handheld digital camera was built by Kodak, the company that made its money selling film.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "sasson",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.72,
+      "s": 0.4,
+      "label": "CAMERA"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO FILM!",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Kodak, Rochester, New York · 1975"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1975, a young Kodak engineer named Steven Sasson built it.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "sasson",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "sasson",
+     "text": "Steven Sasson, Kodak engineer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was about the size of a toaster, weighed about eight pounds, and saved each black-and-white photo onto a cassette tape.",
+   "show": {
+    "k": "card",
+    "label": "The first handheld digital camera",
+    "big": "0.01 megapixels",
+    "sub": "23 seconds to save one photo"
+   }
+  },
+  {
+   "who": "kodakboss",
+   "say": "A camera with no film? We sell film!",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "kodakboss",
+      "x": 0.3,
+      "mood": "shock",
+      "pose": "point"
+     },
+     {
+      "id": "sasson",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.5,
+      "s": 0.3,
+      "label": "FILM"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Sasson remembers his bosses' reaction like this.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "sasson",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "FIRST DIGITAL PHOTO"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "That's cute, but don't tell anyone about it.",
+   "show": {
+    "k": "quote",
+    "text": "That's cute — but don't tell anyone about it.",
+    "who": "Steven Sasson, recalling Kodak managers' reaction (2008 interview)"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Kodak didn't want to hurt its film business, so it moved slowly. Then digital cameras and phones took over.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "kodakboss",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "FILM"
+     },
+     {
+      "k": "phone",
+      "x": 0.82,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FILM SALES CRASH",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In January 2012, Kodak filed for bankruptcy.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "kodakboss",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.4,
+      "text": "BANKRUPT"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "2012",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "sasson",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "kodakboss",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Kodak built the first handheld digital camera in 1975. Then film collapsed.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #kodak #techhistory #photography #historytok",
+ "youtube_title": "Kodak Invented the Digital Camera, Then Sat on It #shorts",
+ "tags": [
+  "kodak",
+  "steven sasson",
+  "digital camera",
+  "tech history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Steven_Sasson",
+  "https://spectrum.ieee.org/first-digital-camera-history",
+  "https://bendbulletin.com/2008/05/04/at-kodak-some-old-things-are-new-again",
+  "https://www.engadget.com/2012-01-19-kodak-chapter-11-bankruptcy.html"
+ ]
+}

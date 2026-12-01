@@ -1,0 +1,260 @@
+{
+ "id": "2027w04-s01",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "The Inca Ran a Giant Empire With No Money",
+ "hook": "AN EMPIRE WITHOUT MONEY",
+ "topic": "Inca Empire",
+ "youtube_title": "The Inca Ran a Giant Empire With No Money #shorts",
+ "music": "playful",
+ "tags": [
+  "inca empire",
+  "inca economy",
+  "mit'a",
+  "no money",
+  "history shorts"
+ ],
+ "cast": {
+  "huayna": {
+   "outfit": "tunic",
+   "color": "#3A7A4A",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Huayna Capac"
+  },
+  "taxman": {
+   "outfit": "tunic",
+   "color": "#8E2A2A",
+   "color2": "#F2EEE4",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown"
+  },
+  "farmer": {
+   "outfit": "tunic",
+   "color": "#9A7A4A",
+   "color2": "#5A3E2A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "pitchfork"
+  }
+ },
+ "voices": {
+  "taxman": "am_puck",
+  "farmer": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The biggest empire in the Americas ran without any money at all.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "EMPTY"
+     }
+    ],
+    "place": "Inca Empire, South America · around 1500",
+    "stickers": [
+     {
+      "text": "NO MONEY",
+      "at": 0.7,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "This was the Inca Empire, in the Andes mountains of South America. Huayna Capac was its emperor.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "huayna",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "huayna",
+     "text": "Huayna Capac, Inca emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "There were no coins and hardly any markets. So how do you collect taxes?",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "huayna",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.72,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "taxman",
+   "say": "Tax time!",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "taxman",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "farmer",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "farmer",
+   "say": "But I don't have any money."
+  },
+  {
+   "who": "taxman",
+   "say": "Nobody does. Grab a shovel."
+  },
+  {
+   "who": "N",
+   "say": "Taxes were paid in work. Families took turns building roads, farming the state's fields or serving as soldiers.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.7,
+      "s": 0.45,
+      "label": "NEW ROAD"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TAX = WORK",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In return, the state fed the workers, and filled storehouses for bad years.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "taxman",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.55,
+      "s": 0.32,
+      "label": "CORN"
+     },
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.32,
+      "label": "CLOTH"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So an empire of millions ran on work instead of cash. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "taxman",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A whole empire, and not a single coin.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #incaempire #historytok #peru",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Inca_Empire",
+  "https://en.wikipedia.org/wiki/Mit%27a",
+  "https://www.britannica.com/topic/Why-did-the-Inca-rely-on-labor-taxes-instead-of-tribute-paid-in-goods",
+  "https://www.oerproject.com/OER-Materials/OER-Media/HTML-Articles/AP-World-History/Unit1/Aztec-and-Inca"
+ ]
+}

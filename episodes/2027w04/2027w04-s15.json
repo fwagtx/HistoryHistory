@@ -1,0 +1,308 @@
+{
+ "id": "2027w04-s15",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "Britain Faked a Bombing to Fool Germany",
+ "hook": "THE FAKE BOMBING",
+ "topic": "Agent Zigzag",
+ "music": "playful",
+ "cast": {
+  "chapman": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "thin",
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "name": "Eddie Chapman"
+  },
+  "mi5": {
+   "preset": "businessman",
+   "hat": "bowler",
+   "stache": "brush",
+   "hairColor": "#4A3A2A",
+   "name": "MI5 officer"
+  },
+  "gerofficer": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#C8B080",
+   "outfit": "ww2",
+   "color": "#6A6E64",
+   "hat": "cap",
+   "hatColor": "#5A5E56",
+   "name": "German spy officer"
+  }
+ },
+ "voices": {
+  "gerofficer": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1943, a German spy blew up a British warplane factory. Except he didn't.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "bomb"
+     }
+    ],
+    "objects": [
+     {
+      "k": "explosion_cloud",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "place": "Hatfield, England · January 1943"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Eddie Chapman was a British safecracker who became a German spy to get out of jail.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "tag": {
+     "id": "chapman",
+     "text": "Eddie Chapman"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Germany dropped him into England by parachute, to blow up the de Havilland factory.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "bomber",
+      "x": 0.7,
+      "s": 0.5,
+      "emblem": "cross",
+      "y": 0.55,
+      "move": [
+       0.9,
+       0.3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Instead, he went to the police, and joined British intelligence. Codename: Zigzag.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "mi5",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "chapman",
+      "x": 0.68,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "uk"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "AGENT ZIGZAG",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "On the night of January twenty-ninth, MI5 covered the factory in camouflage and fake rubble.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "mi5",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "hammer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They even planted a newspaper story about an explosion at a factory.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "mi5",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "FACTORY BLAST!"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "German spy planes photographed the 'damage'.",
+   "show": {
+    "k": "map",
+    "lon": -0.2,
+    "lat": 51.6,
+    "z0": 2.8,
+    "z1": 3.2,
+    "date": "1943",
+    "labels": [
+     [
+      "HATFIELD",
+      -0.22,
+      51.76,
+      0
+     ],
+     [
+      "LONDON",
+      -0.12,
+      51.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "gerofficer",
+   "say": "The factory is destroyed! Wunderbar!",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "gerofficer",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "gerofficer"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Germany rewarded Chapman with a medal, for blowing up absolutely nothing.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Britain staged a fake explosion, and Germany handed out a medal for it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #spies #agentzigzag #historytok",
+ "youtube_title": "Britain Faked a Bombing to Fool Germany #shorts",
+ "tags": [
+  "eddie chapman",
+  "agent zigzag",
+  "mi5",
+  "de havilland",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eddie_Chapman",
+  "https://www.mi5.gov.uk/eddie-chapman",
+  "https://en.wikipedia.org/wiki/Faked_sabotage_of_De_Havilland_Factory",
+  "https://images.nationalarchives.gov.uk/asset/28473"
+ ]
+}

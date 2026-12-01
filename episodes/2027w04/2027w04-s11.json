@@ -1,0 +1,311 @@
+{
+ "id": "2027w04-s11",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "Machu Picchu Was Never Really Lost",
+ "hook": "NEVER REALLY LOST",
+ "topic": "Machu Picchu",
+ "youtube_title": "Machu Picchu Was Never Really Lost #shorts",
+ "music": "playful",
+ "tags": [
+  "machu picchu",
+  "hiram bingham",
+  "inca empire",
+  "peru",
+  "history shorts"
+ ],
+ "cast": {
+  "bingham": {
+   "hat": "fedora",
+   "hatColor": "#8A7A5A",
+   "outfit": "coat",
+   "color": "#A89A6A",
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "name": "Hiram Bingham"
+  },
+  "arteaga": {
+   "hat": "straw",
+   "outfit": "tunic",
+   "color": "#8A5A3A",
+   "color2": "#E8E0C8",
+   "stache": "thin",
+   "hairColor": "#1E1C1B",
+   "skin": "tan",
+   "name": "Melchor Arteaga"
+  },
+  "farmer": {
+   "outfit": "tunic",
+   "color": "#9A7A4A",
+   "color2": "#5A3E2A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "pitchfork"
+  }
+ },
+ "voices": {
+  "bingham": "am_adam",
+  "arteaga": "am_santa"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Machu Picchu became world-famous in 1911, but it was never really lost.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "bingham",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.72,
+      "s": 0.45,
+      "label": "MACHU PICCHU"
+     }
+    ],
+    "place": "Machu Picchu, Peru · 1911"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Inca built it around 1450, probably as a royal retreat for the emperor Pachacuti.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.4,
+      "s": 0.45
+     },
+     {
+      "k": "house",
+      "x": 0.65,
+      "s": 0.35
+     },
+     {
+      "k": "tree",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ],
+    "cam": "pan"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1911, Hiram Bingham, an American explorer from Yale, came to Peru looking for a lost Inca city.",
+   "show": {
+    "k": "map",
+    "lon": -76,
+    "lat": 30,
+    "z0": 1.1,
+    "z1": 1.3,
+    "date": "1911",
+    "labels": [
+     [
+      "Yale (New Haven)",
+      -72.93,
+      41.31,
+      0
+     ],
+     [
+      "TO PERU ↓",
+      -78.5,
+      5.6,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -72.93,
+      41.31
+     ],
+     [
+      -74,
+      35
+     ],
+     [
+      -76,
+      25
+     ],
+     [
+      -79.2,
+      13
+     ],
+     [
+      -79.52,
+      9.2
+     ],
+     [
+      -78.5,
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "who": "bingham",
+   "say": "Excuse me. Any old ruins around here?",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "bingham",
+      "x": 0.3,
+      "pose": "think",
+      "mood": "happy"
+     },
+     {
+      "id": "arteaga",
+      "x": 0.68,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ],
+    "tag": {
+     "id": "bingham",
+     "text": "Hiram Bingham, American explorer"
+    }
+   }
+  },
+  {
+   "who": "arteaga",
+   "say": "Up on that mountain. I'll show you, for a fee.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "arteaga",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "bingham",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "shock",
+      "hold": "telescope"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ],
+    "cam": "close",
+    "tag": {
+     "id": "arteaga",
+     "text": "Melchor Arteaga, local farmer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "On July 24, 1911, they climbed up. Farming families were already living on the old terraces.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "bingham",
+      "x": 0.3,
+      "pose": "facepalm",
+      "mood": "shock"
+     },
+     {
+      "id": "farmer",
+      "x": 0.65,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Bingham's photos filled a whole issue of National Geographic in 1913, and the world fell in love.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "bingham",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "NATIONAL GEOGRAPHIC 1913"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So Machu Picchu wasn't discovered. It was made famous. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "bingham",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "arteaga",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The 'lost city' had people living in it when the explorer arrived.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #machupicchu #inca #historytok #peru",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Machu_Picchu",
+  "https://en.wikipedia.org/wiki/Hiram_Bingham_III",
+  "https://www.nationalgeographic.com/magazine/article/machu-picchu-peru-inca-hiram-bingham-discovery",
+  "https://www.historyhit.com/hiram-bingham-iii-and-machu-picchu/"
+ ]
+}

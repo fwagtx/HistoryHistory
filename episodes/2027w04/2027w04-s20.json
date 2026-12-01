@@ -1,0 +1,281 @@
+{
+ "id": "2027w04-s20",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "Was Shakespeare's Rival a Secret Agent?",
+ "hook": "PLAYWRIGHT OR SPY?",
+ "topic": "Christopher Marlowe",
+ "music": "playful",
+ "cast": {
+  "marlowe": {
+   "skin": "light",
+   "hair": "long",
+   "hairColor": "#5A3A22",
+   "stache": "thin",
+   "outfit": "coat",
+   "color": "#2A2A3A",
+   "color2": "#C9A240",
+   "name": "Christopher Marlowe"
+  },
+  "proctor": {
+   "preset": "judge",
+   "hair": "short",
+   "hairColor": "#D8D4CC",
+   "beard": "full",
+   "name": "Cambridge official"
+  },
+  "elizabeth": {
+   "preset": "elizabeth1",
+   "name": "Queen Elizabeth I"
+  },
+  "walsingham": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#2A1E16",
+   "beard": "full",
+   "outfit": "robe",
+   "color": "#1E1E22",
+   "hat": "coif",
+   "hatColor": "#1E1E22",
+   "name": "Sir Francis Walsingham"
+  }
+ },
+ "voices": {
+  "proctor": "bm_george",
+  "marlowe": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Shakespeare's famous rival may have been a secret agent for Queen Elizabeth the First.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "marlowe",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "scroll"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "marlowe",
+     "text": "Christopher Marlowe, playwright"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1587, Christopher Marlowe was finishing his studies at Cambridge University.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "marlowe",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "Cambridge, England · 1587"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But the university almost refused to give him his degree.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "proctor",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "marlowe",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ]
+   }
+  },
+  {
+   "who": "proctor",
+   "say": "We hear you're running off to France to train as a Catholic priest!",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "proctor",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "proctor"
+   }
+  },
+  {
+   "who": "N",
+   "say": "That was serious. Catholic plotters were trying to overthrow the Protestant queen.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "elizabeth",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "elizabeth",
+     "text": "Queen Elizabeth I"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then the Queen's top advisers wrote in. Marlowe, they said, had done Her Majesty good service.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "walsingham",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "neutral",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "GOOD SERVICE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One adviser was Francis Walsingham, the Queen's spymaster.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "walsingham",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "smug"
+     },
+     {
+      "id": "elizabeth",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "neutral"
+     }
+    ],
+    "tag": {
+     "id": "walsingham",
+     "text": "Sir Francis Walsingham, spymaster"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians still argue about whether Marlowe was a spy, because the note never says what he did.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "marlowe",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SPY? DEBATED",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "marlowe",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Shakespeare's rival may have secretly worked for the Queen's spymaster.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #shakespeare #elizabethan #spies #historytok",
+ "youtube_title": "Was Shakespeare's Rival a Secret Agent? #shorts",
+ "tags": [
+  "christopher marlowe",
+  "walsingham",
+  "elizabeth i",
+  "elizabethan spies",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Christopher_Marlowe",
+  "https://www.lrb.co.uk/the-paper/v28/n24/john-bossy/trust-the-coroner",
+  "https://www.worldhistory.org/article/2702/the-violent-and-mysterious-death-of-christopher-ma/",
+  "https://www.rsc.org.uk/edward-ii/about-the-play/who-was-christopher-marlowe"
+ ]
+}

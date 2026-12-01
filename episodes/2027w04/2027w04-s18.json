@@ -1,0 +1,289 @@
+{
+ "id": "2027w04-s18",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "Mata Hari May Not Have Been Much of a Spy",
+ "hook": "WAS SHE EVEN A SPY?",
+ "topic": "Mata Hari",
+ "music": "tense",
+ "cast": {
+  "matahari": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#1E1A16",
+   "outfit": "gown",
+   "color": "#8A2A4A",
+   "hat": "tiara",
+   "name": "Mata Hari"
+  },
+  "germanagent": {
+   "preset": "german1914",
+   "name": "German officer"
+  },
+  "frenchofficer": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#5A4632",
+   "stache": "handlebar",
+   "outfit": "uniform",
+   "color": "#3A5A8A",
+   "hat": "kepi",
+   "hatColor": "#2A3A6A",
+   "name": "French officer"
+  }
+ },
+ "voices": {},
+ "beats": [
+  {
+   "who": "N",
+   "say": "Mata Hari is history's most famous spy. But she may not have been much of one.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "matahari",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Paris, France · 1905",
+    "tag": {
+     "id": "matahari",
+     "text": "Mata Hari"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her real name was Margaretha Zelle, and she came from the Netherlands.",
+   "show": {
+    "k": "flag",
+    "flag": "netherlands",
+    "label": "THE NETHERLANDS",
+    "sub": "Margaretha Zelle's home",
+    "bg": "field"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In Paris, she became a star dancer, claiming she'd learned sacred dances in Asia. She hadn't.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "matahari",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In World War One, a German officer paid her to spy. She said she kept the money and did nothing.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "germanagent",
+      "x": 0.32,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "moneybag"
+     },
+     {
+      "id": "matahari",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "germany1914"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "She also agreed to spy for France.",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "frenchofficer",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "matahari",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.1,
+      "s": 0.4,
+      "flag": "france"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1917, French officers read German messages about an agent called H-21, and decided it was her.",
+   "show": {
+    "k": "map",
+    "lon": 2.0,
+    "lat": 47.0,
+    "z0": 1.8,
+    "z1": 2.2,
+    "date": "1917",
+    "labels": [
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ],
+     [
+      "MADRID",
+      -3.7,
+      40.4,
+      0
+     ],
+     [
+      "BERLIN",
+      13.4,
+      52.5,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -3.7,
+      40.4
+     ],
+     [
+      3.0,
+      46.0
+     ],
+     [
+      13.4,
+      52.5
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "She was convicted, and executed that October.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "matahari",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "cam": "still",
+    "stickers": [
+     {
+      "text": "OCTOBER 1917",
+      "at": 1.0,
+      "color": "#555555"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today, many historians think she gave Germany little or nothing useful.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "frenchofficer",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more true stories from history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "matahari",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "neutral"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "History's most famous spy may barely have been a spy at all.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww1 #matahari #spies #historytok",
+ "youtube_title": "Mata Hari May Not Have Been Much of a Spy #shorts",
+ "tags": [
+  "mata hari",
+  "ww1 spy",
+  "agent h-21",
+  "margaretha zelle",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mata_Hari",
+  "https://www.britannica.com/biography/Mata-Hari",
+  "https://www.history.com/this-day-in-history/october-15/mata-hari-executed",
+  "https://www.ebsco.com/research-starters/history/france-executes-mata-hari",
+  "https://time.com/4977634/mata-hari-true-history/"
+ ]
+}

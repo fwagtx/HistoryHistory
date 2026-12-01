@@ -1,0 +1,260 @@
+{
+ "id": "2027w04-s33",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "An Oil Drill Made a Whole Lake Disappear",
+ "hook": "THE LAKE DISAPPEARED",
+ "topic": "Lake Peigneur",
+ "music": "playful",
+ "cast": {
+  "eng": {
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "skin": "brown",
+   "name": "Flight engineer"
+  }
+ },
+ "voices": {
+  "eng": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1980, an oil drill in Louisiana made a whole lake disappear.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.65,
+      "s": 0.45,
+      "label": "OIL RIG"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NOV 20, 1980",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Lake Peigneur, Louisiana · November 20, 1980"
+   }
+  },
+  {
+   "who": "N",
+   "say": "A crew working for the oil company Texaco was drilling in Lake Peigneur, a shallow lake.",
+   "show": {
+    "k": "map",
+    "lon": -91.5,
+    "lat": 31.0,
+    "z0": 2.2,
+    "z1": 2.5,
+    "date": "1980",
+    "labels": [
+     [
+      "Louisiana",
+      -92.5,
+      31.5,
+      14
+     ],
+     [
+      "Lake Peigneur",
+      -91.98,
+      29.98,
+      14
+     ],
+     [
+      "New Orleans",
+      -90.07,
+      29.95,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -91.98,
+      29.98,
+      0.4,
+      "rgba(47,90,138,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But under the lake was a huge salt mine, and the drill punched right into it.",
+   "show": {
+    "k": "card",
+    "label": "What was under the lake",
+    "big": "A SALT MINE",
+    "sub": "and the drill went right into it"
+   }
+  },
+  {
+   "who": "eng",
+   "say": "Uh, why is the lake swirling?",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.7,
+      "s": 0.35
+     }
+    ],
+    "cam": "shake"
+   }
+  },
+  {
+   "who": "eng",
+   "say": "Everybody off the rig!"
+  },
+  {
+   "who": "N",
+   "say": "Water poured into the mine and dissolved the salt, so the hole got bigger and bigger.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "run",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.65,
+      "s": 0.35,
+      "label": "BARGE"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WHIRLPOOL",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The lake drained. Eleven barges got sucked down, and a canal ran backward, creating a temporary waterfall.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.4,
+      "s": 0.4,
+      "label": "BARGE"
+     },
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "11 BARGES",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "cam": "pan"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Amazingly, no people died. Texaco and its drilling company later paid tens of millions of dollars in settlements.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "moneypile",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SETTLEMENTS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.4,
+      "mood": "shock",
+      "pose": "wave"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "One oil drill. One salt mine. One very empty lake.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #louisiana #engineering #disaster #historytok",
+ "youtube_title": "An Oil Drill Made a Whole Lake Disappear #shorts",
+ "tags": [
+  "lake peigneur",
+  "louisiana",
+  "texaco",
+  "engineering disasters",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lake_Peigneur",
+  "https://64parishes.org/entry/lake-peigneur-drilling-accident",
+  "https://www.upi.com/Archives/1983/07/07/Settlement-reached-in-Jeff-Island-accident/4485426398400/",
+  "https://www.atlasobscura.com/places/lake-peigneur"
+ ]
+}

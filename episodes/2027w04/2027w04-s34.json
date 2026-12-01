@@ -1,0 +1,285 @@
+{
+ "id": "2027w04-s34",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "The Bridge That Danced Itself Apart",
+ "hook": "GALLOPING GERTIE",
+ "topic": "Tacoma Narrows Bridge",
+ "music": "playful",
+ "cast": {
+  "eng": {
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "skin": "brown",
+   "name": "Flight engineer"
+  },
+  "driver": {
+   "hat": "fedora",
+   "hatColor": "#4A3A2A",
+   "outfit": "suit",
+   "color": "#6A5A48",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "skin": "light",
+   "name": "Driver"
+  }
+ },
+ "voices": {
+  "driver": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1940, a brand-new bridge in Washington State twisted itself apart in the wind.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.25,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.6,
+      "s": 0.55,
+      "label": "BRIDGE"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NOV 7, 1940",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "cam": "shake",
+    "place": "Tacoma, Washington · November 7, 1940"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Tacoma Narrows Bridge cost about six point four million dollars and opened in July 1940.",
+   "show": {
+    "k": "card",
+    "label": "Tacoma Narrows Bridge",
+    "big": "$6.4 million",
+    "sub": "opened July 1, 1940"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its road deck was slim and light, so even normal winds made it bounce.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.65,
+      "s": 0.5,
+      "label": "BRIDGE"
+     },
+     {
+      "k": "car",
+      "x": 0.82,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BOING",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Workers nicknamed it Galloping Gertie. Some drivers crossed just for the ride.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "driver",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.65,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "GALLOPING GERTIE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "driver",
+   "say": "Wheee! Best bridge in America!"
+  },
+  {
+   "who": "N",
+   "say": "On November 7, winds of about forty miles an hour set it twisting.",
+   "show": {
+    "k": "map",
+    "lon": -122.3,
+    "lat": 47.4,
+    "z0": 2.3,
+    "z1": 2.5,
+    "date": "1940",
+    "labels": [
+     [
+      "Tacoma",
+      -122.44,
+      47.25,
+      14
+     ],
+     [
+      "Seattle",
+      -122.33,
+      47.6,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -122.55,
+      47.27,
+      0.3,
+      "rgba(168,50,42,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Within about an hour, a huge piece of road crashed into the water.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.5,
+      "s": 0.5,
+      "label": "BRIDGE"
+     },
+     {
+      "k": "rock",
+      "x": 0.8,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SPLASH",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "cam": "shake"
+   }
+  },
+  {
+   "who": "N",
+   "say": "No people died. Engineers learned to test bridges against wind, and a stronger bridge opened in 1950.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.4,
+      "text": "WIND TESTED"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1950",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "driver",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "eng",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A $6.4 million bridge lasted four months.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #engineering #bridges #1940s #historytok",
+ "youtube_title": "The Bridge That Danced Itself Apart #shorts",
+ "tags": [
+  "tacoma narrows bridge",
+  "galloping gertie",
+  "engineering disasters",
+  "washington state",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.wsdot.wa.gov/TNBHistory/Collapse.htm",
+  "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+  "https://www.britannica.com/topic/Tacoma-Narrows-Bridge",
+  "https://www.historylink.org/File/5048"
+ ]
+}

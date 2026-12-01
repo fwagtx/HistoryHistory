@@ -1,0 +1,327 @@
+{
+ "id": "2027w04-s28",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "The Record Label That Said No to the Beatles",
+ "hook": "THEY REJECTED THE BEATLES",
+ "topic": "The Beatles",
+ "music": "playful",
+ "cast": {
+  "beatle1": {
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "tie": true,
+   "hair": "curly",
+   "hairColor": "#3A2A1A",
+   "skin": "light",
+   "name": "Beatle"
+  },
+  "beatle2": {
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "tie": true,
+   "hair": "long",
+   "hairColor": "#2A1E16",
+   "skin": "light",
+   "name": "Beatle"
+  },
+  "epstein": {
+   "outfit": "suit",
+   "color": "#2A2E3A",
+   "tie": true,
+   "hair": "side",
+   "hairColor": "#5A3A22",
+   "skin": "light",
+   "name": "Brian Epstein"
+  },
+  "rowe": {
+   "outfit": "suit",
+   "color": "#4A4A52",
+   "tie": true,
+   "hair": "side",
+   "hairColor": "#3A2A1A",
+   "skin": "light",
+   "name": "Dick Rowe"
+  }
+ },
+ "voices": {
+  "epstein": "am_adam",
+  "rowe": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1962, a record company turned down the Beatles.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "beatle1",
+      "x": 0.25,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "beatle2",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "rowe",
+      "x": 0.75,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.6,
+      "s": 0.3,
+      "label": "DECCA"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "REJECTED",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Decca Studios, London · January 1, 1962"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On New Year's Day, the young band from Liverpool traveled to London to audition for Decca Records.",
+   "show": {
+    "k": "map",
+    "lon": -1.8,
+    "lat": 52.6,
+    "z0": 3.0,
+    "z1": 3.3,
+    "date": "1962",
+    "labels": [
+     [
+      "Liverpool",
+      -2.98,
+      53.41,
+      14
+     ],
+     [
+      "London",
+      -0.13,
+      51.51,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -2.98,
+      53.41
+     ],
+     [
+      -1.5,
+      52.5
+     ],
+     [
+      -0.13,
+      51.51
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They played fifteen songs. A few weeks later, Decca chose another band instead.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "beatle1",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "sad"
+     },
+     {
+      "id": "beatle2",
+      "x": 0.6,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.4,
+      "flag": "uk"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO THANKS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "epstein",
+   "say": "What's wrong with them?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "epstein",
+      "x": 0.3,
+      "mood": "shock",
+      "pose": "point"
+     },
+     {
+      "id": "rowe",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "cam": "still",
+    "tag": {
+     "id": "epstein",
+     "text": "Brian Epstein, their manager"
+    }
+   }
+  },
+  {
+   "who": "rowe",
+   "say": "Guitar groups are on the way out, Mr. Epstein."
+  },
+  {
+   "who": "N",
+   "say": "That line comes from Epstein's own book. Dick Rowe, the Decca boss, denied saying it his whole life. So call it a legend.",
+   "show": {
+    "k": "card",
+    "label": "Did Decca really say it?",
+    "big": "LEGEND",
+    "sub": "Epstein's account; Rowe always denied it"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Beatles signed with EMI's Parlophone label and became the best-selling band in history.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "beatle1",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "beatle2",
+      "x": 0.6,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.8,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BEST-SELLING EVER",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Rowe did bounce back. On a tip from Beatle George Harrison, he signed the Rolling Stones.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "rowe",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.72,
+      "s": 0.35,
+      "label": "DECCA"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE ROLLING STONES",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "beatle1",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "rowe",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A record label heard the Beatles in 1962 and said no.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #thebeatles #musichistory #1960s #historytok",
+ "youtube_title": "The Record Label That Said No to the Beatles #shorts",
+ "tags": [
+  "the beatles",
+  "decca",
+  "dick rowe",
+  "music history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Beatles%27_Decca_audition",
+  "https://en.wikipedia.org/wiki/Dick_Rowe",
+  "https://quoteinvestigator.com/2012/12/21/beatles-rejection/",
+  "https://ultimateclassicrock.com/rolling-stones-sign-to-decca/"
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "2027w04-s32",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "A Rocket Blew Up Because a Number Was Too Big",
+ "hook": "37 SECONDS, THEN BOOM",
+ "topic": "Ariane 5",
+ "music": "playful",
+ "cast": {
+  "eng": {
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "skin": "brown",
+   "name": "Flight engineer"
+  },
+  "nav": {
+   "preset": "scientist",
+   "glasses": "square",
+   "name": "NASA navigator"
+  }
+ },
+ "voices": {
+  "eng": "am_liam",
+  "nav": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1996, a brand-new rocket blew itself up thirty-seven seconds after launch, because one number got too big.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [],
+    "objects": [
+     {
+      "k": "rocket",
+      "x": 0.45,
+      "s": 0.6,
+      "launch": true,
+      "text": "ARIANE 5"
+     },
+     {
+      "k": "explosion_cloud",
+      "x": 0.7,
+      "s": 0.4,
+      "y": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "37 SECONDS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "cam": "shake",
+    "place": "Kourou, French Guiana · June 4, 1996"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was Ariane 5, Europe's powerful new rocket, on its very first flight.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rocket",
+      "x": 0.65,
+      "s": 0.55,
+      "text": "ARIANE 5"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FIRST FLIGHT",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It carried four science satellites, built to study the space around Earth.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.6,
+      "s": 0.6,
+      "label": "EARTH"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "4 SATELLITES",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its guidance computer reused code from the older, slower Ariane 4 rocket.",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "nav",
+      "x": 0.7,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "eng",
+   "say": "Why rewrite code that already works?"
+  },
+  {
+   "who": "nav",
+   "say": "Exactly. What could go wrong?"
+  },
+  {
+   "who": "N",
+   "say": "Ariane 5 flew faster, so one speed number grew too big for the space the code gave it. The computer crashed.",
+   "show": {
+    "k": "card",
+    "label": "A number too big for its box",
+    "big": "OVERFLOW",
+    "sub": "a 64-bit number squeezed into 16 bits"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The rocket veered off course and self-destructed. The loss is often put at more than three hundred seventy million dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "pose": "facepalm",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "explosion_cloud",
+      "x": 0.65,
+      "s": 0.45,
+      "y": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$370M+ (EST.)",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "explosion"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "eng",
+      "x": 0.3,
+      "mood": "shock"
+     },
+     {
+      "id": "nav",
+      "x": 0.7,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A brand-new rocket blew up 37 seconds after launch because one number was too big.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #rocket #spacehistory #coding #historytok",
+ "youtube_title": "A Rocket Blew Up Because a Number Was Too Big #shorts",
+ "tags": [
+  "ariane 5",
+  "rocket",
+  "software bug",
+  "space history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ariane_flight_V88",
+  "https://esa.int/Newsroom/Press_Releases/Flight_501_failure-_first_information",
+  "https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html",
+  "https://www.ucl.ac.uk/mssl/research-projects/2018/aug/cluster-i"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "2027w04-s05",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "Peru Still Rebuilds an Inca Grass Bridge Every Year",
+ "hook": "A BRIDGE MADE OF GRASS",
+ "topic": "Q'eswachaka bridge",
+ "youtube_title": "Peru Still Rebuilds an Inca Grass Bridge Every Year #shorts",
+ "music": "playful",
+ "tags": [
+  "qeswachaka",
+  "inca rope bridge",
+  "inca empire",
+  "peru",
+  "history shorts"
+ ],
+ "cast": {
+  "topa": {
+   "outfit": "tunic",
+   "color": "#2F6FC2",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Topa Inca Yupanqui"
+  },
+  "farmer": {
+   "outfit": "tunic",
+   "color": "#9A7A4A",
+   "color2": "#5A3E2A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "pitchfork"
+  },
+  "servant": {
+   "preset": "peasantW",
+   "skin": "brown",
+   "hairColor": "#1E1C1B"
+  }
+ },
+ "voices": {
+  "topa": "am_eric",
+  "farmer": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In Peru, villagers still rebuild a grass bridge every year, the way the Inca did.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "happy"
+     },
+     {
+      "id": "servant",
+      "x": 0.55,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.8,
+      "s": 0.32,
+      "label": "GRASS ROPE"
+     }
+    ],
+    "place": "Apurímac River, Peru · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Inca Empire had roads all over the Andes mountains. But how do you cross a deep river gorge?",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "topa",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "The Andes · 1400s",
+    "tag": {
+     "id": "topa",
+     "text": "Topa Inca, Inca emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "They twisted grass into thick ropes, and hung them across the gorge to make bridges.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.32,
+      "label": "GRASS ROPE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "topa",
+   "say": "Fixing this bridge counts as your tax.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "topa",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "farmer",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "farmer",
+   "say": "Better than paying money. Which we don't have."
+  },
+  {
+   "who": "N",
+   "say": "One of these bridges survives. It's called Q'eswachaka, and it's about twenty-eight metres long.",
+   "show": {
+    "k": "card",
+    "label": "Q'eswachaka bridge",
+    "big": "ABOUT 28 M",
+    "sub": "Woven from grass rope over the Apurímac River"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Every June, local communities take down the old bridge and weave a new one in just a few days.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "servant",
+      "x": 0.6,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 2013, UNESCO listed this tradition as world cultural heritage.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "servant",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "UNESCO 2013"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that's still alive.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "topa",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A bridge made of grass, rebuilt by hand every single year.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #peru #historytok #qeswachaka",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Queshuachaka",
+  "https://www.nationalgeographic.com/travel/article/inca-grass-rope-bridge-qeswachaka-unesco",
+  "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-qeswachaka-bridge-00594"
+ ]
+}

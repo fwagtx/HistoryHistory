@@ -1,0 +1,281 @@
+{
+ "id": "2027w04-s29",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "NASA's $1.5 Billion Telescope Needed Glasses",
+ "hook": "IT NEEDED GLASSES",
+ "topic": "Hubble Telescope",
+ "music": "playful",
+ "cast": {
+  "astro": {
+   "preset": "astronaut",
+   "name": "Shuttle astronaut"
+  },
+  "nav": {
+   "preset": "scientist",
+   "glasses": "square",
+   "name": "NASA navigator"
+  }
+ },
+ "voices": {
+  "nav": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "NASA launched a one and a half billion dollar space telescope, and it needed glasses.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [
+     {
+      "id": "astro",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "telescope"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.72,
+      "s": 0.5,
+      "label": "EARTH"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$1.5 BILLION",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Earth orbit · 1990"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In April 1990, a space shuttle carried Hubble into orbit.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [],
+    "objects": [
+     {
+      "k": "rocket",
+      "x": 0.45,
+      "s": 0.6,
+      "launch": true,
+      "text": "USA"
+     },
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.4,
+      "flag": "usa"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "APRIL 24, 1990",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "place": "Kennedy Space Center, Florida · April 1990"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Above Earth's blurry air, it was supposed to take the sharpest space pictures ever.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [
+     {
+      "id": "astro",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "EARTH"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "nav",
+   "say": "Um. Why is everything blurry?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "nav",
+      "x": 0.35,
+      "mood": "shock",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.72,
+      "s": 0.45,
+      "label": "BLURRY PHOTO"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its main mirror was ground to the wrong shape, by less than the width of a human hair.",
+   "show": {
+    "k": "card",
+    "label": "Hubble's mirror error",
+    "big": "2.2 microns",
+    "sub": "thinner than a human hair"
+   }
+  },
+  {
+   "who": "N",
+   "say": "A testing tool was set up wrong, so nobody noticed the mistake on the ground.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "nav",
+      "x": 0.35,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.72,
+      "s": 0.4,
+      "label": "MIRROR TEST"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "OOPS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1993, astronauts flew up and installed corrective optics. Basically, a pair of glasses.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [
+     {
+      "id": "astro",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.78,
+      "s": 0.4,
+      "label": "EARTH"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "GLASSES FOR HUBBLE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Earth orbit · December 1993"
+   }
+  },
+  {
+   "who": "N",
+   "say": "After that, Hubble took some of the most famous space pictures ever.",
+   "show": {
+    "k": "scene",
+    "bg": "space",
+    "cast": [
+     {
+      "id": "nav",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.72,
+      "s": 0.45,
+      "label": "SHARP!"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "astro",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "nav",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "NASA's $1.5 billion telescope launched blurry. The fix? Glasses.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #hubble #nasa #spacehistory #historytok",
+ "youtube_title": "NASA's $1.5 Billion Telescope Needed Glasses #shorts",
+ "tags": [
+  "hubble",
+  "hubble space telescope",
+  "nasa",
+  "space history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw",
+  "https://en.wikipedia.org/wiki/Corrective_Optics_Space_Telescope_Axial_Replacement",
+  "https://www.cbsnews.com/news/an-ingenius-fix-for-hubbles-famously-flawed-vision",
+  "https://physicsworld.com/a/hubble-at-30-how-nasas-telescope-went-from-techno-turkey-to-iconic-observatory/"
+ ]
+}

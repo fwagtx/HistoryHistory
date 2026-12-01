@@ -1,0 +1,294 @@
+{
+ "id": "2027w04-s26",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "Scotland Bet a Fifth of Its Wealth on a Jungle Colony",
+ "hook": "SCOTLAND BET EVERYTHING",
+ "topic": "Darien Scheme",
+ "music": "playful",
+ "cast": {
+  "paterson": {
+   "hat": "tricorn",
+   "hatColor": "#2A2A2A",
+   "outfit": "coat",
+   "color": "#3A4A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#E8E4DA",
+   "skin": "light",
+   "name": "William Paterson"
+  },
+  "investor": {
+   "preset": "merchant",
+   "name": "Scottish investor"
+  },
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  }
+ },
+ "voices": {
+  "paterson": "bm_daniel",
+  "investor": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In the 1690s, Scotland bet a huge share of its money on one jungle colony.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.65,
+      "s": 0.4
+     },
+     {
+      "k": "palm",
+      "x": 0.82,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE DARIEN SCHEME",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Darien, Panama · 1698"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scotland was poor and wanted a trade empire like England's.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Edinburgh, Scotland · 1695"
+   }
+  },
+  {
+   "who": "N",
+   "say": "A banker, William Paterson, pitched a colony in Darien, Panama, between two oceans.",
+   "show": {
+    "k": "map",
+    "lon": -79.0,
+    "lat": 12.0,
+    "z0": 1.8,
+    "z1": 2.1,
+    "date": "1698",
+    "labels": [
+     [
+      "Darien",
+      -77.7,
+      8.9,
+      14
+     ],
+     [
+      "Caribbean Sea",
+      -76.0,
+      14.5,
+      14
+     ],
+     [
+      "Pacific Ocean",
+      -84.0,
+      7.0,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -77.7,
+      8.9,
+      0.8,
+      "rgba(212,165,42,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "paterson",
+   "say": "Ships from two oceans will trade through us!",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "point"
+     },
+     {
+      "id": "investor",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "cam": "still",
+    "tag": {
+     "id": "paterson",
+     "text": "William Paterson, banker"
+    }
+   }
+  },
+  {
+   "who": "investor",
+   "say": "Take my money!"
+  },
+  {
+   "who": "N",
+   "say": "Scots invested four hundred thousand pounds, maybe a fifth of the country's wealth.",
+   "show": {
+    "k": "card",
+    "label": "Raised for Darien",
+    "big": "£400,000",
+    "sub": "maybe a fifth of Scotland's wealth (estimates vary)"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1698, about twelve hundred settlers sailed. Fever and disease killed them by the hundreds.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FEVER",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Spain claimed the land. England's colonies were told not to help.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.35,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "DO NOT HELP THE SCOTS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "By 1700 the colony had failed and the money was gone. In 1707, Scotland joined England as Great Britain.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "GREAT BRITAIN",
+    "sub": "Scotland and England unite · 1707",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "mood": "sad"
+     },
+     {
+      "id": "settler",
+      "x": 0.7,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland put maybe a fifth of its wealth into one jungle colony. It did not go well.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #scotland #darienscheme #moneyhistory #historytok",
+ "youtube_title": "Scotland Bet a Fifth of Its Wealth on a Jungle Colony #shorts",
+ "tags": [
+  "darien scheme",
+  "scotland",
+  "panama",
+  "scottish history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://www.nls.uk/exhibitions/scotland-and-darien",
+  "https://www.nms.ac.uk/discover-catalogue/the-darien-scheme",
+  "https://theconversation.com/scotlands-darien-disaster-the-first-great-financial-scandal-in-panama-57441"
+ ]
+}

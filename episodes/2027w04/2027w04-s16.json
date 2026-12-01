@@ -1,0 +1,282 @@
+{
+ "id": "2027w04-s16",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "A Jailed Safecracker Tricked His Way Into Spying",
+ "hook": "FROM JAIL TO SPY",
+ "topic": "Eddie Chapman",
+ "music": "playful",
+ "cast": {
+  "chapman": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "thin",
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "name": "Eddie Chapman"
+  },
+  "gerofficer": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#C8B080",
+   "outfit": "ww2",
+   "color": "#6A6E64",
+   "hat": "cap",
+   "hatColor": "#5A5E56",
+   "name": "German spy officer"
+  },
+  "mi5": {
+   "preset": "businessman",
+   "hat": "bowler",
+   "stache": "brush",
+   "hairColor": "#4A3A2A",
+   "name": "MI5 officer"
+  }
+ },
+ "voices": {
+  "chapman": "bm_lewis",
+  "gerofficer": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A British burglar escaped jail by volunteering to spy for Nazi Germany. Then he switched sides.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1940",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Eddie Chapman was a crook who blew open safes with explosives.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "bomb"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "chapman",
+     "text": "Eddie Chapman, safecracker"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1939, he was caught on Jersey, a British island near France, and locked up.",
+   "show": {
+    "k": "map",
+    "lon": -1.5,
+    "lat": 49.8,
+    "z0": 2.6,
+    "z1": 3.0,
+    "date": "1939",
+    "labels": [
+     [
+      "JERSEY",
+      -2.13,
+      49.21,
+      0
+     ],
+     [
+      "ENGLAND",
+      -1.0,
+      51.3,
+      0
+     ],
+     [
+      "FRANCE",
+      0.5,
+      48.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1940, Germany captured the island. So Eddie made the Germans an offer.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "gerofficer",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "place": "Jersey · 1940"
+   }
+  },
+  {
+   "who": "chapman",
+   "say": "Let me out, and I'll spy for you in England.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "chapman"
+   }
+  },
+  {
+   "who": "N",
+   "say": "They trained him in France, and in December 1942 dropped him into England by parachute.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "bomber",
+      "x": 0.7,
+      "s": 0.5,
+      "emblem": "cross",
+      "y": 0.55,
+      "move": [
+       0.9,
+       0.3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He landed near Littleport, in Cambridgeshire, and soon handed himself to the police.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "POLICE"
+     }
+    ],
+    "place": "Cambridgeshire, England · December 1942"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He told British intelligence everything, and became one of their best double agents.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "mi5",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "chapman",
+      "x": 0.68,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "uk"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "chapman",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A safecracker talked his way out of jail by offering to spy for Germany.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #spies #agentzigzag #historytok",
+ "youtube_title": "A Jailed Safecracker Tricked His Way Into Spying #shorts",
+ "tags": [
+  "eddie chapman",
+  "agent zigzag",
+  "jersey",
+  "double agent",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eddie_Chapman",
+  "https://www.mi5.gov.uk/eddie-chapman",
+  "https://www.frankfallaarchive.org/people/edward-eddie-arnold-chapman/"
+ ]
+}

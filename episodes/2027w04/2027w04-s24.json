@@ -1,0 +1,284 @@
+{
+ "id": "2027w04-s24",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "A Spy Bluffed the Gestapo to Free Her Friends",
+ "hook": "SHE BLUFFED THE GESTAPO",
+ "topic": "Krystyna Skarbek",
+ "music": "playful",
+ "cast": {
+  "skarbek": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "outfit": "coat",
+   "color": "#8A5A3A",
+   "name": "Krystyna Skarbek"
+  },
+  "schenck": {
+   "skin": "light",
+   "hair": "bald",
+   "stache": "brush",
+   "outfit": "suit",
+   "color": "#4A4A4A",
+   "tie": true,
+   "glasses": "round",
+   "name": "Albert Schenck"
+  },
+  "cammaerts": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "outfit": "coat",
+   "color": "#5A6A4A",
+   "name": "Francis Cammaerts"
+  }
+ },
+ "voices": {
+  "skarbek": "af_bella",
+  "schenck": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1944, a Polish spy talked her way into freeing three agents who faced execution.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "skarbek",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "smug"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1944",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Krystyna Skarbek worked for Britain's secret service. In 1940, she even skied into Nazi-occupied Poland.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "skarbek",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "poland"
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "tag": {
+     "id": "skarbek",
+     "text": "Krystyna Skarbek, Polish spy"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In August 1944, she was in southern France, helping the French Resistance.",
+   "show": {
+    "k": "map",
+    "lon": 5.5,
+    "lat": 44.5,
+    "z0": 2.6,
+    "z1": 3.0,
+    "date": "1944",
+    "labels": [
+     [
+      "DIGNE",
+      6.23,
+      44.09,
+      0
+     ],
+     [
+      "MARSEILLE",
+      5.37,
+      43.3,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then her boss, Francis Cammaerts, and two other agents were arrested.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "cammaerts",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "scared"
+     }
+    ],
+    "place": "Digne, France · August 1944",
+    "tag": {
+     "id": "cammaerts",
+     "text": "Francis Cammaerts"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So she marched in to see Albert Schenck, a French official who worked with the Gestapo.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "skarbek",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "schenck",
+      "x": 0.68,
+      "pose": "sit",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "schenck",
+     "text": "Albert Schenck"
+    }
+   }
+  },
+  {
+   "who": "skarbek",
+   "say": "The Allied armies will be here any day. Think about what happens to you then.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "skarbek",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "skarbek"
+   }
+  },
+  {
+   "who": "N",
+   "say": "She also offered two million francs.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "schenck",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "moneypile",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "2,000,000 FRANCS",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It worked. The three agents walked out free, and the Allies arrived days later.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "cammaerts",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "skarbek",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "skarbek",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "One spy used a bluff and a bribe to free three agents from execution.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #spies #poland #historytok",
+ "youtube_title": "A Spy Bluffed the Gestapo to Free Her Friends #shorts",
+ "tags": [
+  "krystyna skarbek",
+  "christine granville",
+  "soe",
+  "francis cammaerts",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Krystyna_Skarbek",
+  "https://spartacus-educational.com/SOEgranville.htm",
+  "https://engelsbergideas.com/portraits/krystyna-skarbek-churchills-favourite-spy/",
+  "https://en.wikipedia.org/wiki/Francis_Cammaerts",
+  "https://wm.awm.gov.au/read/behind-enemy-lines"
+ ]
+}

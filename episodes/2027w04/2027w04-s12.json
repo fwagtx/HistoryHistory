@@ -1,0 +1,269 @@
+{
+ "id": "2027w04-s12",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "Beef Jerky Gets Its Name From the Inca Empire's Language",
+ "hook": "JERKY'S NAME CAME FROM PERU",
+ "topic": "Jerky",
+ "youtube_title": "Beef Jerky Gets Its Name From the Inca Empire's Language #shorts",
+ "music": "playful",
+ "tags": [
+  "jerky",
+  "quechua",
+  "word origins",
+  "inca empire",
+  "history shorts"
+ ],
+ "cast": {
+  "farmer": {
+   "outfit": "tunic",
+   "color": "#9A7A4A",
+   "color2": "#5A3E2A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "hold": "pitchfork"
+  },
+  "runner1": {
+   "outfit": "tunic",
+   "color": "#E8E0C8",
+   "color2": "#C8322A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown"
+  },
+  "huayna": {
+   "outfit": "tunic",
+   "color": "#3A7A4A",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Huayna Capac"
+  }
+ },
+ "voices": {
+  "farmer": "am_liam",
+  "runner1": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Every time you say beef jerky, you're using a word from the Inca Empire's language.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.72,
+      "s": 0.35,
+      "label": "JERKY"
+     }
+    ],
+    "place": "The Andes, Peru · 1400s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Inca ruled a huge empire in South America's Andes mountains. Its main language was Quechua.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "huayna",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "huayna",
+     "text": "Huayna Capac, Inca emperor"
+    },
+    "stickers": [
+     {
+      "text": "QUECHUA",
+      "at": 0.8,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the cold, dry mountains, people dried meat, often from llamas, so it would keep for a long time.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.72,
+      "s": 0.32,
+      "label": "DRIED MEAT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In Quechua, this dried meat was called ch'arki.",
+   "show": {
+    "k": "card",
+    "label": "Quechua word for dried meat",
+    "big": "CH'ARKI",
+    "sub": ""
+   }
+  },
+  {
+   "who": "farmer",
+   "say": "Want some ch'arki? It keeps for ages.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "runner1",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "runner1",
+   "say": "Perfect. I've got a long run ahead."
+  },
+  {
+   "who": "N",
+   "say": "Spanish speakers turned ch'arki into charqui. Then English speakers turned it into jerky.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "CH'ARKI → CHARQUI → JERKY",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Quechua gave English a few more words too, like llama, condor and puma. And millions of people still speak it today.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "runner1",
+      "x": 0.6,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.82,
+      "s": 0.3
+     }
+    ],
+    "place": "The Andes · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history hiding in plain sight.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "runner1",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Your favourite road-trip snack has a name from the Andes.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #etymology #historytok #peru",
+ "sources": [
+  "https://www.etymonline.com/word/jerky",
+  "https://www.merriam-webster.com/dictionary/jerky",
+  "https://en.wikipedia.org/wiki/Jerky",
+  "https://en.wikipedia.org/wiki/Quechuan_languages",
+  "https://www.etymonline.com/word/llama",
+  "https://www.etymonline.com/word/condor",
+  "https://www.etymonline.com/word/puma"
+ ]
+}

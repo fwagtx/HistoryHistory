@@ -1,0 +1,335 @@
+{
+ "id": "2027w04-s14",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "The Gestapo's Most Wanted Spy Dressed as a Grandma",
+ "hook": "DISGUISED AS A GRANDMA",
+ "topic": "Virginia Hall",
+ "music": "playful",
+ "cast": {
+  "hall": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A5A3A",
+   "outfit": "coat",
+   "color": "#5A6A4A",
+   "hat": "beret",
+   "hatColor": "#3A3A4A",
+   "name": "Virginia Hall"
+  },
+  "hallold": {
+   "preset": "peasantW",
+   "hair": "bun",
+   "hairColor": "#B8B4AC",
+   "hat": "headscarf",
+   "hatColor": "#6A5A48",
+   "outfit": "dress",
+   "color": "#7A6A52",
+   "name": "Virginia Hall, in disguise"
+  },
+  "gersoldier": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "outfit": "ww2",
+   "color": "#6A6E64",
+   "hat": "stahlhelm",
+   "hatColor": "#5A5E56",
+   "name": "German soldier"
+  }
+ },
+ "voices": {
+  "gersoldier": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The Gestapo reportedly called her the most dangerous of all Allied spies.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "WANTED"
+     }
+    ],
+    "place": "Lyon, France · 1942",
+    "tag": {
+     "id": "hall",
+     "text": "Virginia Hall, American spy"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Virginia Hall had a wooden leg, so the Germans hunted 'the limping lady'.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "gersoldier",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "truck",
+      "x": 0.75,
+      "s": 0.45,
+      "emblem": "cross"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1944, she sneaked back into France for America's spy agency, the OSS.",
+   "show": {
+    "k": "map",
+    "lon": 1.0,
+    "lat": 47.0,
+    "z0": 1.8,
+    "z1": 2.2,
+    "date": "1944",
+    "labels": [
+     [
+      "FRANCE",
+      2.0,
+      46.5,
+      0
+     ],
+     [
+      "BRITTANY",
+      -3.0,
+      48.2,
+      0
+     ],
+     [
+      "ENGLAND",
+      -1.0,
+      51.5,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -1.0,
+      50.8
+     ],
+     [
+      -3.0,
+      49.0
+     ],
+     [
+      -3.2,
+      48.0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "This time, she disguised herself as an old farm woman.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "hallold",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Central France · 1944",
+    "tag": {
+     "id": "hallold",
+     "text": "Virginia Hall, in disguise"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "She dyed her hair gray, wore baggy skirts, and shuffled so nobody noticed her limp.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "hallold",
+      "x": 0.4,
+      "pose": "walk",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "She milked cows, made cheese, and even sold it to German soldiers.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "hallold",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "gersoldier",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.5,
+      "s": 0.3,
+      "label": "CHEESE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "gersoldier",
+   "say": "Danke, grandma!",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "gersoldier",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "gersoldier"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Meanwhile, she radioed secrets to London, and her fighters blew up bridges.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "hallold",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.7,
+      "s": 0.4
+     },
+     {
+      "k": "explosion_cloud",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "She later won the Distinguished Service Cross, a top American medal for bravery.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "hall",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.75,
+      "s": 0.45,
+      "flag": "usa48"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "hallold",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "hall",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The 'most dangerous' Allied spy sold cheese to German soldiers.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #spies #virginiahall #historytok",
+ "youtube_title": "The Gestapo's Most Wanted Spy Dressed as a Grandma #shorts",
+ "tags": [
+  "virginia hall",
+  "oss",
+  "ww2 spy",
+  "disguise",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Virginia_Hall",
+  "https://www.cia.gov/stories/story/virginia-hall-the-courage-and-daring-of-the-limping-lady/",
+  "https://www.smithsonianmag.com/history/wanted-the-limping-lady-146541513/",
+  "https://www.army.mil/article/121984/miss_virginia_hall",
+  "https://www.mentalfloss.com/history/world-war-ii/virginia-hall-one-legged-world-war-ii-superspy"
+ ]
+}

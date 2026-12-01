@@ -1,0 +1,311 @@
+{
+ "id": "2027w04-s35",
+ "format": "short",
+ "date": "2027-01-29",
+ "slot": "09:00",
+ "title": "Spain's Armada Was Led by a Seasick Admiral",
+ "hook": "THE SEASICK ADMIRAL",
+ "topic": "Duke of Medina Sidonia",
+ "music": "playful",
+ "cast": {
+  "medina": {
+   "preset": "noble",
+   "beard": "goatee",
+   "hairColor": "#2A1E16",
+   "skin": "light",
+   "name": "Duke of Medina Sidonia"
+  },
+  "philip": {
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#1E1E22",
+   "color2": "#D4A52A",
+   "hair": "short",
+   "hairColor": "#B08A4A",
+   "beard": "goatee",
+   "skin": "light",
+   "name": "King Philip II of Spain"
+  }
+ },
+ "voices": {
+  "medina": "am_echo",
+  "philip": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1588, Spain's Armada sailed to invade England, led by a man who got seasick.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "medina",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.65,
+      "s": 0.45,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SEASICK",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "English Channel · 1588",
+    "tag": {
+     "id": "medina",
+     "text": "Duke of Medina Sidonia"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "King Philip the Second of Spain built a fleet of about one hundred thirty ships.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "philip",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "130 SHIPS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Madrid, Spain · 1588",
+    "tag": {
+     "id": "philip",
+     "text": "King Philip II of Spain"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "When his top admiral died, Philip picked the Duke of Medina Sidonia, a rich nobleman.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "medina",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.72,
+      "s": 0.45,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "medina",
+   "say": "Your Majesty, I've never commanded at sea. And I get seasick.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "medina",
+      "x": 0.3,
+      "mood": "scared",
+      "pose": "facepalm"
+     },
+     {
+      "id": "philip",
+      "x": 0.7,
+      "mood": "smug",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.5,
+      "s": 0.25
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "philip",
+   "say": "You'll be fine. Pack a bucket."
+  },
+  {
+   "who": "N",
+   "say": "That's real: the duke tried to refuse, citing inexperience and seasickness. Philip insisted.",
+   "show": {
+    "k": "card",
+    "label": "Why the duke tried to say no",
+    "big": "SEASICK",
+    "sub": "plus no experience commanding at sea"
+   }
+  },
+  {
+   "who": "N",
+   "say": "English fireships scattered the fleet. Then storms wrecked ships sailing home around Scotland and Ireland.",
+   "show": {
+    "k": "map",
+    "lon": -3.5,
+    "lat": 53.5,
+    "z0": 1.4,
+    "z1": 1.6,
+    "date": "1588",
+    "labels": [
+     [
+      "Scotland",
+      -4.2,
+      56.8,
+      14
+     ],
+     [
+      "Ireland",
+      -8.0,
+      53.2,
+      14
+     ],
+     [
+      "Spain",
+      -4.0,
+      40.3,
+      14
+     ]
+    ],
+    "route": [
+     [
+      2.0,
+      51.2
+     ],
+     [
+      2.5,
+      55.0
+     ],
+     [
+      0.0,
+      58.5
+     ],
+     [
+      -3.5,
+      59.6
+     ],
+     [
+      -8.0,
+      58.0
+     ],
+     [
+      -11.0,
+      54.5
+     ],
+     [
+      -11.0,
+      51.0
+     ],
+     [
+      -9.0,
+      46.0
+     ],
+     [
+      -8.4,
+      43.5
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "About a third of the ships never returned. The duke had warned it was risky.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "medina",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.72,
+      "s": 0.4,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TOLD YOU",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "medina",
+      "x": 0.3,
+      "mood": "scared",
+      "pose": "wave"
+     },
+     {
+      "id": "philip",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Spain's Armada was led by a duke who said he got seasick.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #spanisharmada #spain #navalhistory #historytok",
+ "youtube_title": "Spain's Armada Was Led by a Seasick Admiral #shorts",
+ "tags": [
+  "spanish armada",
+  "medina sidonia",
+  "philip ii",
+  "1588",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Alonso_de_Guzm%C3%A1n_y_Sotomayor,_7th_Duke_of_Medina_Sidonia",
+  "https://en.wikipedia.org/wiki/Spanish_Armada",
+  "https://issuu.com/seahistory/docs/sh_048_autumn-1988/24",
+  "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "id": "2027w04-s04",
+ "format": "short",
+ "date": "2027-01-25",
+ "slot": "09:00",
+ "title": "Inca Relay Runners Carried Messages About 240 km a Day",
+ "hook": "240 KM IN A DAY",
+ "topic": "Chasqui runners",
+ "youtube_title": "Inca Relay Runners Carried Messages About 240 km a Day #shorts",
+ "music": "playful",
+ "tags": [
+  "chasqui",
+  "inca runners",
+  "inca roads",
+  "inca empire",
+  "history shorts"
+ ],
+ "cast": {
+  "runner1": {
+   "outfit": "tunic",
+   "color": "#E8E0C8",
+   "color2": "#C8322A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown"
+  },
+  "runner2": {
+   "outfit": "tunic",
+   "color": "#E8E0C8",
+   "color2": "#2F6FC2",
+   "hair": "short",
+   "hairColor": "#2A1E16",
+   "skin": "brown"
+  },
+  "huayna": {
+   "outfit": "tunic",
+   "color": "#3A7A4A",
+   "color2": "#E8C25A",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "skin": "brown",
+   "name": "Huayna Capac"
+  }
+ },
+ "voices": {
+  "runner1": "am_echo",
+  "runner2": "bm_fable"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The Inca could send a message about two hundred and forty kilometres in a single day, on foot.",
+   "show": {
+    "k": "scene",
+    "bg": "steppe",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.3,
+      "pose": "run",
+      "mood": "happy",
+      "walk": [
+       0.15,
+       0.7
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.8,
+      "s": 0.35
+     }
+    ],
+    "place": "Inca roads, Peru · 1400s",
+    "stickers": [
+     {
+      "text": "240 KM A DAY",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "There were no horses in the Andes. So the Inca used relay runners called chasquis.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.75,
+      "s": 0.35,
+      "label": "INCA ROAD"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "CHASQUI = RELAY RUNNER",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Runners waited in small huts along the roads.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "runner2",
+      "x": 0.35,
+      "pose": "sit",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.35,
+      "label": "RELAY HUT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "runner1",
+   "say": "Message for Cusco! Go, go, go!",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shout"
+     },
+     {
+      "id": "runner2",
+      "x": 0.68,
+      "pose": "run",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "runner2",
+   "say": "Got it! Go have a nap."
+  },
+  {
+   "who": "N",
+   "say": "Each runner sprinted a short stretch, then passed on the message to the next one.",
+   "show": {
+    "k": "scene",
+    "bg": "steppe",
+    "cast": [
+     {
+      "id": "runner2",
+      "x": 0.3,
+      "pose": "run",
+      "mood": "happy",
+      "walk": [
+       0.2,
+       0.75
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One writer from the 1500s said fresh fish from the ocean reached the emperor in Cusco, high in the mountains, in about two days.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "huayna",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.72,
+      "s": 0.35,
+      "label": "FRESH FISH"
+     }
+    ],
+    "tag": {
+     "id": "huayna",
+     "text": "Inca emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So in an empire with no horses, news moved at running speed. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "runner1",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "runner2",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The Inca's mail service ran on legs. Fast legs.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #inca #chasqui #historytok #peru",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chasqui",
+  "https://americanindian.si.edu/inkaroad/pdf/inka-teachers-guide.pdf",
+  "https://www.kimmacquarrie.com/how-inca-postal-runners-delivered-their-emperor-fresh-fish-from-the-sea/"
+ ]
+}

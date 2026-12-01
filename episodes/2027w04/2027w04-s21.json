@@ -1,0 +1,284 @@
+{
+ "id": "2027w04-s21",
+ "format": "short",
+ "date": "2027-01-27",
+ "slot": "09:00",
+ "title": "A Baseball Catcher Was Sent to Spy on a Nazi Scientist",
+ "hook": "BASEBALL STAR SPY",
+ "topic": "Moe Berg",
+ "music": "playful",
+ "cast": {
+  "berg": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#1E1A16",
+   "outfit": "suit",
+   "color": "#3A3A42",
+   "hat": "fedora",
+   "hatColor": "#2A2A30",
+   "tie": true,
+   "name": "Moe Berg"
+  },
+  "bergball": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#1E1A16",
+   "outfit": "overalls",
+   "color": "#E8E4DC",
+   "hat": "cap",
+   "hatColor": "#2A3A6A",
+   "name": "Moe Berg, catcher"
+  },
+  "heisenberg": {
+   "preset": "scientist",
+   "hair": "side",
+   "hairColor": "#C8A060",
+   "outfit": "suit",
+   "color": "#4A4A52",
+   "tie": true,
+   "name": "Werner Heisenberg"
+  }
+ },
+ "voices": {
+  "heisenberg": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A baseball catcher once sat in a lecture with a pistol in his pocket.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "berg",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "smug",
+      "hold": "pistol"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1944",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Moe Berg played fifteen seasons in the majors, and studied languages at Princeton.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "bergball",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "ball"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "BASEBALL"
+     }
+    ],
+    "tag": {
+     "id": "bergball",
+     "text": "Moe Berg, catcher"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In World War Two, he became a spy for the OSS, America's wartime spy agency.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "berg",
+      "x": 0.4,
+      "pose": "salute",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.75,
+      "s": 0.45,
+      "flag": "usa48"
+     }
+    ],
+    "tag": {
+     "id": "berg",
+     "text": "Moe Berg, OSS spy"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "America feared German physicist Werner Heisenberg was building an atomic bomb.",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "heisenberg",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "atom",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "heisenberg",
+     "text": "Werner Heisenberg"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In December 1944, Heisenberg lectured in Zurich, Switzerland. Berg sat in the audience.",
+   "show": {
+    "k": "map",
+    "lon": 8.5,
+    "lat": 47.4,
+    "z0": 2.8,
+    "z1": 3.2,
+    "date": "1944",
+    "labels": [
+     [
+      "ZURICH",
+      8.54,
+      47.37,
+      0
+     ],
+     [
+      "GERMANY",
+      10.0,
+      49.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "According to his biographers, if Heisenberg showed Germany was close to a bomb, Berg was to shoot him.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "heisenberg",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "neutral"
+     },
+     {
+      "id": "berg",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "scared"
+     }
+    ],
+    "place": "Zurich, Switzerland · December 1944"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Berg decided Germany was nowhere near a bomb. He never fired.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "berg",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "fx": [
+     "snow"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Later, he turned down the Medal of Freedom, to keep his secrets.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "berg",
+      "x": 0.4,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "bergball",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A big-league catcher was sent to judge, and maybe shoot, a Nazi physicist.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #baseball #spies #historytok",
+ "youtube_title": "A Baseball Catcher Was Sent to Spy on a Nazi Scientist #shorts",
+ "tags": [
+  "moe berg",
+  "baseball spy",
+  "heisenberg",
+  "oss",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Moe_Berg",
+  "https://www.cia.gov/stories/story/moe-berg-baseball-player",
+  "https://ahf.nuclearmuseum.org/ahf/profile/morris-moe-berg-1/",
+  "https://baseballhall.org/discover/short-stops/moe-bergs-life-in-baseball",
+  "https://www.snopes.com/fact-check/baseball-player-moe-berg-spy/"
+ ]
+}
