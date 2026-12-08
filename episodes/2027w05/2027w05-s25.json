@@ -2,9 +2,9 @@
  "id": "2027w05-s25",
  "format": "short",
  "date": "2027-02-05",
- "slot": "09:00",
+ "slot": "21:00",
  "title": "The Bank Loan Behind the Indulgence Sales",
- "hook": "A LOAN BEHIND IT",
+ "hook": "INDULGENCES PAID A BANK LOAN",
  "topic": "Jakob Fugger",
  "music": "playful",
  "cast": {
@@ -83,7 +83,7 @@
   },
   {
    "who": "N",
-   "say": "Albrecht of Brandenburg, a young archbishop, wanted a third top church job, in Mainz.",
+   "say": "Albrecht of Brandenburg, a young archbishop, or church leader, wanted a third church job, in Mainz.",
    "show": {
     "k": "scene",
     "bg": "palace",
@@ -109,7 +109,7 @@
   },
   {
    "who": "N",
-   "say": "The Pope's permission cost huge fees, so he borrowed from Jakob Fugger, Europe's top banker.",
+   "say": "The Pope's permission cost huge fees, so he borrowed from Jakob Fugger, a rich Augsburg banker.",
    "show": {
     "k": "scene",
     "bg": "town",
@@ -162,19 +162,39 @@
    "who": "N",
    "say": "With indulgences: church papers that, Catholics were taught, reduced punishment for sins after death.",
    "show": {
-    "k": "card",
-    "label": "How the money was split",
-    "big": "HALF AND HALF",
-    "sub": "Albrecht's debts · Saint Peter's in Rome"
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "albrecht",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "INDULGENCE"
+     }
+    ]
    }
   },
   {
    "who": "N",
-   "say": "Half the money went to repay Fugger, half to Rome to rebuild Saint Peter's Basilica."
+   "say": "Half went to Albrecht to repay Fugger. Half went to Rome, for the new Saint Peter's Basilica.",
+   "show": {
+    "k": "card",
+    "label": "How the money was split",
+    "big": "HALF AND HALF",
+    "sub": "Albrecht, to repay Fugger · Rome, for Saint Peter's"
+   }
   },
   {
    "who": "N",
-   "say": "A monk named Martin Luther objected to how indulgences were sold, and wrote his ninety-five theses.",
+   "say": "A monk named Martin Luther attacked how indulgences were sold in his ninety-five theses.",
    "show": {
     "k": "scene",
     "bg": "library",

@@ -566,7 +566,7 @@
   },
   {
    "who": "N",
-   "say": "While he knelt there, Pope Leo the Third, the head of the Catholic Church, put a crown on his head.",
+   "say": "As he got up from praying, Pope Leo the Third, the head of the Catholic Church, put a crown on his head.",
    "show": {
     "k": "scene",
     "bg": "church",
@@ -877,7 +877,7 @@
   },
   {
    "who": "N",
-   "say": "After that, the Magyars never invaded Germany again, and Otto became the most powerful ruler in Europe.",
+   "say": "After that, the Magyars never invaded Germany again, and Otto became one of the most powerful rulers in Europe.",
    "show": {
     "k": "scene",
     "bg": "throne",
@@ -1114,11 +1114,11 @@
   },
   {
    "who": "N",
-   "say": "So in the winter of 1077, Henry crossed the Alps to Canossa, a castle in northern Italy where the pope was staying.",
+   "say": "So in the middle of winter, Henry crossed the Alps to Canossa, a castle in northern Italy where the pope was staying.",
    "show": {
     "k": "map",
-    "lon": 9.5,
-    "lat": 46.5,
+    "lon": 8.3,
+    "lat": 47.0,
     "z0": 2.2,
     "z1": 2.8,
     "date": "January 1077",
@@ -1130,9 +1130,15 @@
       0
      ],
      [
-      "The Alps",
-      9.5,
-      46.6,
+      "Burgundy",
+      6.02,
+      47.24,
+      0
+     ],
+     [
+      "Alps pass",
+      6.93,
+      45.23,
       0
      ],
      [
@@ -1148,12 +1154,16 @@
       49.32
      ],
      [
-      9.2,
-      47.5
+      6.02,
+      47.24
      ],
      [
-      9.6,
-      46.4
+      6.93,
+      45.23
+     ],
+     [
+      7.68,
+      45.07
      ],
      [
       10.4,
@@ -1269,7 +1279,7 @@
   },
   {
    "who": "N",
-   "say": "Another emperor, Frederick Barbarossa, which means Red Beard, drowned crossing a river on his way to a crusade in 1190.",
+   "say": "Another emperor, Frederick Barbarossa, which means Red Beard, drowned in a river on his way to a crusade in 1190.",
    "show": {
     "k": "scene",
     "bg": "field",
@@ -1341,7 +1351,7 @@
    "say": "When the ravens stop circling the mountain, the story goes, he'll wake up and save Germany. He's running a bit late.",
    "show": {
     "k": "scene",
-    "bg": "volcano",
+    "bg": "field",
     "cast": [
      {
       "id": "peasant",
@@ -1721,7 +1731,7 @@
       "s": 0.4
      }
     ],
-    "place": "Frankfurt · 1519",
+    "place": "Election in Frankfurt · 1519",
     "tag": {
      "id": "charlesv",
      "text": "Charles V, Holy Roman Emperor"
@@ -1730,13 +1740,13 @@
   },
   {
    "who": "N",
-   "say": "Thanks to family marriages, Charles also ruled Spain, the Netherlands, southern Italy and Spain's new lands in the Americas.",
+   "say": "Thanks to family marriages, Charles also ruled Spain, the Netherlands and southern Italy.",
    "show": {
     "k": "map",
-    "lon": -30,
-    "lat": 35,
-    "z0": 0.9,
-    "z1": 1.0,
+    "lon": 4,
+    "lat": 46,
+    "z0": 1.2,
+    "z1": 1.4,
     "date": "1520s",
     "labels": [
      [
@@ -1752,21 +1762,15 @@
       0
      ],
      [
-      "Austria",
-      16.37,
-      48.21,
+      "Holy Roman Empire",
+      10.5,
+      50.5,
       0
      ],
      [
       "Naples",
       14.27,
       40.85,
-      0
-     ],
-     [
-      "Mexico",
-      -99.13,
-      19.43,
       0
      ]
     ],
@@ -1778,9 +1782,55 @@
       "rgba(214,58,47,0.25)"
      ],
      [
+      4.6,
+      51,
+      1.6,
+      "rgba(214,58,47,0.25)"
+     ],
+     [
+      15,
+      40.8,
+      2.2,
+      "rgba(214,58,47,0.25)"
+     ],
+     [
+      10.5,
+      50,
+      3.5,
+      "rgba(232,194,90,0.25)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "And with Spain came its new lands across the ocean, in the Americas, like Mexico.",
+   "show": {
+    "k": "map",
+    "lon": -88,
+    "lat": 22,
+    "z0": 1.2,
+    "z1": 1.4,
+    "date": "1520s",
+    "labels": [
+     [
+      "Mexico",
+      -99.13,
+      19.43,
+      0
+     ],
+     [
+      "Caribbean Sea",
+      -75,
+      15,
+      0
+     ]
+    ],
+    "areas": [
+     [
       -99,
       20,
-      6,
+      5,
       "rgba(214,58,47,0.25)"
      ]
     ]
@@ -1819,7 +1869,7 @@
   },
   {
    "who": "charlesv",
-   "say": "Well, it does over the Pacific. But keep saying it."
+   "say": "Well, technically it still sets somewhere. But keep saying it."
   },
   {
    "who": "N",
@@ -1858,7 +1908,7 @@
   },
   {
    "who": "N",
-   "say": "It only became literally true under his son Philip, after Spain took the Philippines in 1565.",
+   "say": "It only became literally true under his son Philip. In 1565, Spain began taking over the Philippines, islands in Asia named after him.",
    "show": {
     "k": "scene",
     "bg": "harbor",
@@ -1977,7 +2027,7 @@
   },
   {
    "who": "N",
-   "say": "Christians in the empire split into Catholics and Protestants. After years of argument and war, the Peace of Augsburg in 1555 let each ruler choose his state's church.",
+   "say": "Christians in the empire split into Catholics and Protestants. After years of argument and war, the Peace of Augsburg in 1555 let each ruler choose: Catholic or Lutheran.",
    "show": {
     "k": "scene",
     "bg": "town",
@@ -2014,7 +2064,7 @@
   },
   {
    "who": "N",
-   "say": "Worn out and sick with gout, Charles gave up his crowns in 1556 and retired beside a monastery in Spain.",
+   "say": "Worn out and sick with gout, a painful joint disease, Charles gave up his crowns in 1555 and 1556. He retired beside a monastery in Spain.",
    "show": {
     "k": "scene",
     "bg": "village",
@@ -2074,7 +2124,7 @@
   },
   {
    "who": "N",
-   "say": "They felt promises about religious freedom were being broken. So they marched into Prague Castle to confront the king's officials.",
+   "say": "They felt promises about religious freedom were being broken. So they marched into Prague Castle to confront the Habsburgs' officials.",
    "show": {
     "k": "scene",
     "bg": "castle",
@@ -2183,7 +2233,7 @@
   },
   {
    "who": "N",
-   "say": "It was a fall of around seventeen to twenty-one metres. And all three men survived.",
+   "say": "Accounts put the fall at about sixteen to twenty-one metres, as high as a six-storey building. And all three men survived.",
    "show": {
     "k": "scene",
     "bg": "field",
@@ -2210,8 +2260,13 @@
     ],
     "stickers": [
      {
+      "text": "16–21 M",
+      "at": 0.8,
+      "color": "#D63A2F"
+     },
+     {
       "text": "ALL 3 SURVIVED",
-      "at": 1.2,
+      "at": 3.2,
       "color": "#1F8A4A"
      }
     ]
@@ -2219,7 +2274,7 @@
   },
   {
    "who": "N",
-   "say": "Catholics said angels caught them. Protestants said they landed on a pile of dung.",
+   "say": "Catholics said angels caught them. Later Protestant writers said they landed on a pile of dung.",
    "show": {
     "k": "compare",
     "bg": "castle",
@@ -2253,7 +2308,7 @@
    "show": {
     "k": "map",
     "lon": 11,
-    "lat": 51,
+    "lat": 49.5,
     "z0": 1.2,
     "z1": 1.4,
     "date": "1618–1648",
@@ -2343,12 +2398,12 @@
   },
   {
    "who": "N",
-   "say": "Millions died. Some estimates say the German lands lost nearly a third of their people.",
+   "say": "Historians estimate that four and a half to eight million people died. In the worst-hit areas, more than half the people died or fled.",
    "show": {
     "k": "card",
     "label": "The Thirty Years' War",
     "big": "1618–1648",
-    "sub": "Millions dead; most from hunger and disease"
+    "sub": "About 4.5–8 million dead (estimates); most from hunger and disease"
    }
   },
   {
@@ -2387,7 +2442,7 @@
   },
   {
    "who": "N",
-   "say": "The empire's parliament, the Imperial Diet, met in Regensburg from 1663, and never officially closed. It sat for a hundred and forty-three years.",
+   "say": "In 1663, the empire's parliament, the Imperial Diet, met in Regensburg. Nobody ever officially closed it, so it sat for a hundred and forty-three years.",
    "show": {
     "k": "scene",
     "bg": "courtroom",
@@ -2453,7 +2508,7 @@
       "s": 0.4
      }
     ],
-    "place": "France · 1756"
+    "place": "Geneva · 1756"
    }
   },
   {
@@ -2462,7 +2517,7 @@
    "show": {
     "k": "quote",
     "text": "This body which was called and which still calls itself the Holy Roman Empire was in no way holy, nor Roman, nor an empire.",
-    "who": "Voltaire, French writer, Essay on the Manners and Spirit of Nations (1756), English translation"
+    "who": "Voltaire, Essai sur les mœurs (Essay on the Manners and Spirit of Nations), 1756 · translated from French"
    }
   },
   {
@@ -2663,7 +2718,7 @@
   },
   {
    "who": "N",
-   "say": "On 6 August 1806, Francis gave it up and declared the empire dissolved, partly so Napoleon could never claim it.",
+   "say": "On 6 August 1806, Francis gave it up and declared the empire dissolved. Historians think he did it partly so Napoleon could never claim it.",
    "show": {
     "k": "scene",
     "bg": "palace",
@@ -2838,6 +2893,13 @@
   "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
   "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire",
   "https://WWW.Britannica.com/place/Germany/End-of-the-Holy-Roman-Empire",
-  "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806"
+  "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806",
+  "https://en.wikipedia.org/wiki/Empire_of_Charles_V",
+  "https://en.wikipedia.org/wiki/Spanish_East_Indies",
+  "https://en.wikipedia.org/wiki/Filip_Fabricius",
+  "https://english.radio.cz/node/8889193",
+  "https://www.britannica.com/place/Germany/The-Thirty-Years-War-and-the-Peace-of-Westphalia",
+  "https://www.britannica.com/place/Holy-Roman-Empire/Empire-and-papacy",
+  "https://en.wikipedia.org/wiki/Peace_of_Augsburg"
  ]
 }
