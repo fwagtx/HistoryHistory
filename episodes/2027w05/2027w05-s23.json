@@ -1,0 +1,295 @@
+{
+ "id": "2027w05-s23",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "Two Friends Cut Their Olympic Medals in Half",
+ "hook": "THEY CUT THEIR MEDALS",
+ "topic": "Medals of Friendship",
+ "music": "playful",
+ "cast": {
+  "nishida": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "outfit": "tunic",
+   "color": "#F2F2EE",
+   "name": "Shuhei Nishida"
+  },
+  "oe": {
+   "skin": "light",
+   "hair": "spiky",
+   "hairColor": "#1A1410",
+   "outfit": "tunic",
+   "color": "#F2F2EE",
+   "name": "Sueo Ōe"
+  }
+ },
+ "voices": {
+  "nishida": "am_liam",
+  "oe": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Two Olympic athletes cut their medals in half. And it was actually really sweet.",
+   "show": {
+    "k": "scene",
+    "bg": "japan",
+    "cast": [
+     {
+      "id": "nishida",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "medal"
+     },
+     {
+      "id": "oe",
+      "x": 0.62,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.82,
+      "s": 0.35,
+      "flag": "japan"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At the 1936 Olympics in Berlin, two pole vaulters from Japan were teammates and good friends.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "nishida",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "oe",
+      "x": 0.65,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.35,
+      "flag": "japan"
+     }
+    ],
+    "place": "Berlin, Germany · August 1936",
+    "tag": {
+     "id": "nishida",
+     "text": "Shuhei Nishida"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Shuhei Nishida and Sueo Ōe tied for second place, clearing the exact same height.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "oe",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.2,
+      "s": 0.5
+     },
+     {
+      "k": "column",
+      "x": 0.65,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "oe",
+     "text": "Sueo Ōe"
+    },
+    "stickers": [
+     {
+      "text": "TIED",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Accounts differ on how they chose, but Nishida got silver and Ōe got bronze.",
+   "show": {
+    "k": "map",
+    "lon": 13.4,
+    "lat": 52.0,
+    "z0": 2.0,
+    "z1": 2.6,
+    "date": "1936",
+    "labels": [
+     [
+      "BERLIN",
+      13.4,
+      52.52,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "nishida",
+   "say": "We jumped the same height. This isn't fair.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "nishida",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "sad",
+      "hold": "medal"
+     },
+     {
+      "id": "oe",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.15,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "oe",
+   "say": "Then let's make them the same medal.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "oe",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "cam": "close",
+    "focus": "oe"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back home in Japan, they had both medals cut in half and joined together.",
+   "show": {
+    "k": "scene",
+    "bg": "japan",
+    "cast": [
+     {
+      "id": "nishida",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "medal"
+     },
+     {
+      "id": "oe",
+      "x": 0.62,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ],
+    "place": "Japan · 1936"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Each man now had a medal that was half silver, half bronze. People call them the Medals of Friendship.",
+   "show": {
+    "k": "card",
+    "label": "The Medals of Friendship",
+    "big": "50/50",
+    "sub": "half silver, half bronze",
+    "cast": [
+     {
+      "id": "oe",
+      "x": 0.75,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "nishida",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "oe",
+      "x": 0.65,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "They tied for silver, so they cut their medals in half and swapped.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #japan #friendship #historytok",
+ "youtube_title": "Two Friends Cut Their Olympic Medals in Half #shorts",
+ "tags": [
+  "medals of friendship",
+  "shuhei nishida",
+  "sueo oe",
+  "1936 olympics",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Athletics_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_pole_vault",
+  "https://en.wikipedia.org/wiki/Sueo_%C5%8Ce",
+  "https://en.wikipedia.org/wiki/Shuhei_Nishida",
+  "https://www.tokyoweekender.com/japan-life/news-and-opinion/medals-friendship-heartwarming-story-1936-summer-olympics/"
+ ]
+}

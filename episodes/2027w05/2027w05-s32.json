@@ -1,0 +1,214 @@
+{
+ "id": "2027w05-s32",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "Mozart's Great-Grandfather Lived in Fugger Housing",
+ "hook": "MOZART'S FAMILY LIVED HERE",
+ "topic": "Fuggerei",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "resident": {
+   "preset": "peasantW",
+   "name": "Fuggerei resident"
+  },
+  "mozart": {
+   "preset": "worker",
+   "hat": "cap",
+   "stubble": true,
+   "name": "Franz Mozart"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "resident": "bf_emma",
+  "mozart": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Mozart's great-grandfather lived in the oldest social housing in the world that's still in use.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mozart",
+      "x": 0.4,
+      "hold": "hammer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "place": "Fuggerei, Augsburg · 1681",
+    "tag": {
+     "id": "mozart",
+     "text": "Franz Mozart"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's the Fuggerei, a walled neighborhood in Augsburg built by the banker Jakob Fugger, starting in 1516.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "gate",
+      "x": 0.65,
+      "s": 0.55
+     },
+     {
+      "k": "sign",
+      "x": 0.85,
+      "s": 0.35,
+      "text": "FUGGEREI"
+     }
+    ],
+    "place": "Augsburg · 1516",
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was for hard-working local families who'd fallen on hard times."
+  },
+  {
+   "who": "N",
+   "say": "In 1681, a mason named Franz Mozart moved in.",
+   "show": {
+    "k": "card",
+    "label": "Moved into the Fuggerei",
+    "big": "1681",
+    "sub": "Franz Mozart, master mason"
+   }
+  },
+  {
+   "who": "mozart",
+   "say": "Cheap rent, solid walls. I'd know, I build them.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mozart",
+      "x": 0.35,
+      "mood": "smug",
+      "hold": "hammer"
+     },
+     {
+      "id": "resident",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "resident",
+   "say": "Welcome, neighbor!"
+  },
+  {
+   "who": "N",
+   "say": "Franz's grandson was the musician Leopold Mozart, and Leopold's son was the composer Wolfgang Amadeus Mozart.",
+   "show": {
+    "k": "card",
+    "label": "Family tree",
+    "big": "GREAT-GRANDPA",
+    "sub": "Franz → Johann Georg → Leopold → Wolfgang"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today a plaque marks Franz Mozart's house in the Fuggerei.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "resident",
+      "x": 0.35,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.6,
+      "s": 0.55
+     },
+     {
+      "k": "sign",
+      "x": 0.85,
+      "s": 0.35,
+      "text": "MOZART"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "mozart",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "resident",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Mozart's great-grandfather lived in the world's oldest social housing.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #mozart #fuggerei #augsburg #historytok",
+ "youtube_title": "Mozart's Great-Grandfather Lived in Fugger Housing #shorts",
+ "tags": [
+  "mozart",
+  "franz mozart",
+  "fuggerei",
+  "augsburg",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Franz_Mozart",
+  "https://en.wikipedia.org/wiki/Mozart_family",
+  "https://en.wikipedia.org/wiki/Fuggerei",
+  "https://www.smithsonianmag.com/travel/after-almost-500-years-german-utopia-is-still-going-strong-180973787/"
+ ]
+}

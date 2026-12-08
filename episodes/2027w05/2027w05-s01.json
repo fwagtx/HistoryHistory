@@ -1,0 +1,318 @@
+{
+ "id": "2027w05-s01",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "Neither Holy, Nor Roman, Nor an Empire",
+ "hook": "NOT HOLY. NOT ROMAN.",
+ "topic": "Holy Roman Empire",
+ "youtube_title": "Neither Holy, Nor Roman, Nor an Empire #shorts",
+ "music": "playful",
+ "tags": [
+  "holy roman empire",
+  "voltaire",
+  "neither holy nor roman",
+  "european history",
+  "history shorts"
+ ],
+ "cast": {
+  "voltaire": {
+   "outfit": "coat",
+   "color": "#6A3E2A",
+   "hair": "curly",
+   "hairColor": "#E8E4DC",
+   "skin": "light",
+   "hold": "pen",
+   "name": "Voltaire"
+  },
+  "charles4": {
+   "preset": "king",
+   "beard": "full",
+   "hairColor": "#5A3E2A",
+   "color": "#2A4A7A",
+   "color2": "#E8C25A",
+   "skin": "light",
+   "name": "Charles IV"
+  },
+  "gregory": {
+   "preset": "pope",
+   "hairColor": "#8A8A8A",
+   "stubble": true,
+   "name": "Pope Gregory VII"
+  },
+  "prince": {
+   "outfit": "robe",
+   "color": "#3A6A3A",
+   "color2": "#E8C25A",
+   "hat": "beret",
+   "hatColor": "#8E2A2A",
+   "beard": "full",
+   "hairColor": "#6A4A2A",
+   "skin": "light"
+  }
+ },
+ "voices": {
+  "voltaire": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A famous writer said the Holy Roman Empire got every word of its name wrong.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "voltaire",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "place": "France · 1756",
+    "tag": {
+     "id": "voltaire",
+     "text": "Voltaire, French writer"
+    },
+    "stickers": [
+     {
+      "text": "EVERY WORD WRONG?",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Voltaire, a French writer who loved poking fun at the powerful.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "voltaire",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In a giant history book from 1756, he joked it was neither holy, nor Roman, nor an empire.",
+   "show": {
+    "k": "card",
+    "label": "Voltaire, 1756",
+    "big": "NOT HOLY, NOT ROMAN, NOT AN EMPIRE",
+    "sub": "His famous joke about the Holy Roman Empire"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not holy? Its emperors and the popes fought for centuries over who was boss.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "charles4",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "gregory",
+      "x": 0.7,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.5,
+      "s": 0.2,
+      "y": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NOT HOLY",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not Roman? Its heartland was Germany, a long way from Rome.",
+   "show": {
+    "k": "map",
+    "lon": 11,
+    "lat": 47,
+    "z0": 1.4,
+    "z1": 1.8,
+    "date": "1700s",
+    "labels": [
+     [
+      "Germany",
+      10,
+      51,
+      0
+     ],
+     [
+      "Rome",
+      12.48,
+      41.9,
+      0
+     ]
+    ],
+    "route": [
+     [
+      10,
+      51
+     ],
+     [
+      12.48,
+      41.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not an empire? It was hundreds of separate states, each with its own ruler.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "prince",
+      "x": 0.35,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.62,
+      "s": 0.35
+     },
+     {
+      "k": "castle",
+      "x": 0.85,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HUNDREDS OF STATES",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "voltaire",
+   "say": "Three words, three mistakes. Impressive.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "voltaire",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.35,
+      "text": "HOLY? ROMAN? EMPIRE?"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Still, the empire lasted about a thousand years, until 1806. Not bad for a mistake.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "prince",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "800 → 1806",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with a twist.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "voltaire",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "prince",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Voltaire roasted an empire in five words.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #holyromanempire #voltaire #historytok #funnyhistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+  "https://www.thecollector.com/neither-holy-roman-empire-voltaire/",
+  "https://en.wikiquote.org/wiki/Holy_Roman_Empire",
+  "https://www.britannica.com/place/Holy-Roman-Empire"
+ ]
+}

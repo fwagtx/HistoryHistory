@@ -1,0 +1,294 @@
+{
+ "id": "2027w05-s02",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "The Empire Made of Hundreds of Mini-States",
+ "hook": "HUNDREDS OF MINI-STATES",
+ "topic": "Holy Roman Empire",
+ "youtube_title": "The Empire Made of Hundreds of Mini-States #shorts",
+ "music": "playful",
+ "tags": [
+  "holy roman empire",
+  "german states",
+  "history of germany",
+  "european history",
+  "history shorts"
+ ],
+ "cast": {
+  "prince": {
+   "outfit": "robe",
+   "color": "#3A6A3A",
+   "color2": "#E8C25A",
+   "hat": "beret",
+   "hatColor": "#8E2A2A",
+   "beard": "full",
+   "hairColor": "#6A4A2A",
+   "skin": "light"
+  },
+  "merchant": {
+   "outfit": "coat",
+   "color": "#8A5A34",
+   "hat": "beret",
+   "hatColor": "#3A2A1E",
+   "stache": "bush",
+   "hairColor": "#4A3322",
+   "skin": "light",
+   "hold": "moneybag"
+  },
+  "guard": {
+   "outfit": "coat",
+   "color": "#8E2A2A",
+   "hat": "morion",
+   "stubble": true,
+   "skin": "light",
+   "hold": "spear"
+  },
+  "knight": {
+   "preset": "knight",
+   "skin": "light"
+  }
+ },
+ "voices": {
+  "merchant": "am_puck",
+  "guard": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Imagine one country chopped into about three hundred little countries. That was the Holy Roman Empire.",
+   "show": {
+    "k": "map",
+    "lon": 11,
+    "lat": 50,
+    "z0": 1.6,
+    "z1": 2.0,
+    "date": "1700s",
+    "labels": [
+     [
+      "Germany",
+      10,
+      51,
+      0
+     ],
+     [
+      "Austria",
+      15,
+      47.6,
+      0
+     ],
+     [
+      "Bohemia",
+      14.5,
+      50,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      11,
+      50,
+      5,
+      "rgba(214,58,47,0.22)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1700s, it covered today's Germany, Austria, the Czech Republic and more.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "merchant",
+      "x": 0.35,
+      "pose": "walk",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.35
+     },
+     {
+      "k": "castle",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ],
+    "place": "Holy Roman Empire · 1700s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On top sat an emperor. Under him were duchies, church lands and free cities, each with its own ruler.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "prince",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.4
+     },
+     {
+      "k": "crown",
+      "x": 0.75,
+      "s": 0.2,
+      "y": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ABOUT 300 STATES",
+      "at": 1.2,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Many made their own laws, and some even made their own coins.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "merchant",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.65,
+      "s": 0.35
+     },
+     {
+      "k": "goldpile",
+      "x": 0.82,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "merchant",
+   "say": "Another border? That's my fifth today!",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "merchant",
+      "x": 0.3,
+      "pose": "facepalm",
+      "mood": "shock"
+     },
+     {
+      "id": "guard",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "gate",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "guard",
+   "say": "Different state, different rules. Welcome!"
+  },
+  {
+   "who": "N",
+   "say": "And that's just the big ones. Knights owned well over a thousand tiny lands, some only a few villages.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "knight",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "MY LAND"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1,000+ TINY LANDS",
+      "at": 1.0,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Germany only became one country in 1871, sixty-five years after the empire ended.",
+   "show": {
+    "k": "card",
+    "label": "Germany unified",
+    "big": "1871",
+    "sub": "65 years after the empire ended in 1806"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "merchant",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "guard",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "One empire, about 300 rulers.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #holyromanempire #germany #historytok #europe",
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_states_in_the_Holy_Roman_Empire",
+  "https://britannica.com/place/Germany/Territorial-states-in-the-age-of-absolutism",
+  "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+  "https://en.wikipedia.org/wiki/Unification_of_Germany"
+ ]
+}

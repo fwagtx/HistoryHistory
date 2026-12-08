@@ -1,0 +1,273 @@
+{
+ "id": "2027w05-s07",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "The Emperor Sleeping Inside a Mountain (Legend)",
+ "hook": "SLEEPING IN A MOUNTAIN",
+ "topic": "Frederick Barbarossa",
+ "youtube_title": "The Emperor Sleeping Inside a Mountain (Legend) #shorts",
+ "music": "playful",
+ "tags": [
+  "frederick barbarossa",
+  "kyffhauser",
+  "german legend",
+  "holy roman empire",
+  "history shorts"
+ ],
+ "cast": {
+  "barbarossa": {
+   "preset": "king",
+   "beard": "full",
+   "hairColor": "#C8502A",
+   "color": "#8E2A2A",
+   "color2": "#E8C25A",
+   "skin": "light",
+   "name": "Frederick Barbarossa"
+  },
+  "shepherd": {
+   "preset": "peasant",
+   "skin": "light",
+   "hold": "lantern"
+  }
+ },
+ "voices": {
+  "barbarossa": "bm_george",
+  "shepherd": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "German legend says an emperor sleeps inside a mountain.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "barbarossa",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "place": "Kyffhäuser, Germany · legend",
+    "stickers": [
+     {
+      "text": "LEGEND",
+      "at": 0.8,
+      "color": "#6A3E8E"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He's Frederick Barbarossa, which means Red Beard. He ruled the Holy Roman Empire in the 1100s.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "barbarossa",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "barbarossa",
+     "text": "Frederick Barbarossa, Holy Roman Emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1190, on his way to a crusade, he drowned in a river in what's now Turkey.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "barbarossa",
+      "x": 0.4,
+      "pose": "walk",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1190",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Later legends said he never died. He sleeps at a stone table under the Kyffhäuser hills.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "barbarossa",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.65,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LEGEND",
+      "at": 0.6,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His beard keeps growing. Some versions say right through the table.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "barbarossa",
+      "x": 0.45,
+      "pose": "sit",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.7,
+      "s": 0.4
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "barbarossa",
+   "say": "Shepherd, are the ravens still flying around the mountain?",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "shepherd",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "scared"
+     },
+     {
+      "id": "barbarossa",
+      "x": 0.68,
+      "pose": "sit",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.9,
+      "s": 0.4
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "shepherd",
+   "say": "Yes, they are."
+  },
+  {
+   "who": "barbarossa",
+   "say": "Then I must sleep another hundred years."
+  },
+  {
+   "who": "N",
+   "say": "The Brothers Grimm, the fairy-tale collectors, wrote this version down. When the ravens stop, he'll wake. He's running late.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "shepherd",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "GRIMM BROTHERS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more legends from history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "barbarossa",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "shepherd",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He's been asleep for over 800 years. Allegedly.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #barbarossa #legend #historytok #germany",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kyffh%C3%A4user",
+  "https://en.wikipedia.org/wiki/Frederick_Barbarossa",
+  "https://sites.pitt.edu/~dash/barbarossa.html",
+  "https://www.gutenberg.org/ebooks/76558"
+ ]
+}

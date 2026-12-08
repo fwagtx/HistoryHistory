@@ -1,0 +1,312 @@
+{
+ "id": "2027w05-s09",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "A King Waited 3 Days in the Snow to Say Sorry",
+ "hook": "3 DAYS IN THE SNOW",
+ "topic": "Walk to Canossa",
+ "youtube_title": "A King Waited 3 Days in the Snow to Say Sorry #shorts",
+ "music": "playful",
+ "tags": [
+  "walk to canossa",
+  "henry iv",
+  "pope gregory vii",
+  "holy roman empire",
+  "history shorts"
+ ],
+ "cast": {
+  "henry4": {
+   "outfit": "robe",
+   "color": "#8A8478",
+   "color2": "#5A554C",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "beard": "full",
+   "skin": "light",
+   "name": "Henry IV"
+  },
+  "gregory": {
+   "preset": "pope",
+   "hairColor": "#8A8A8A",
+   "stubble": true,
+   "name": "Pope Gregory VII"
+  }
+ },
+ "voices": {
+  "henry4": "am_fenrir",
+  "gregory": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1077, one of Europe's most powerful men stood in the snow for three days to say sorry.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "henry4",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "place": "Canossa, Italy · January 1077",
+    "fx": [
+     "snow"
+    ],
+    "stickers": [
+     {
+      "text": "3 DAYS",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Henry the Fourth, king of Germany and a future Holy Roman Emperor.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "henry4",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.72,
+      "s": 0.25
+     }
+    ],
+    "tag": {
+     "id": "henry4",
+     "text": "Henry IV, King of Germany"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was fighting Pope Gregory the Seventh over who got to choose bishops.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "henry4",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "gregory",
+      "x": 0.68,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.5,
+      "s": 0.3,
+      "text": "BISHOPS"
+     }
+    ],
+    "tag": {
+     "id": "gregory",
+     "text": "Pope Gregory VII"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The pope excommunicated him, throwing him out of the Church. Henry's nobles began turning on him.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "henry4",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "EXCOMMUNICATED",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Henry crossed the Alps in winter to Canossa, a castle where the pope was staying.",
+   "show": {
+    "k": "map",
+    "lon": 9.5,
+    "lat": 46.8,
+    "z0": 2.2,
+    "z1": 2.8,
+    "date": "1077",
+    "labels": [
+     [
+      "Speyer",
+      8.43,
+      49.32,
+      0
+     ],
+     [
+      "Canossa",
+      10.4,
+      44.58,
+      0
+     ]
+    ],
+    "route": [
+     [
+      8.43,
+      49.32
+     ],
+     [
+      9.2,
+      47.5
+     ],
+     [
+      9.6,
+      46.4
+     ],
+     [
+      10.4,
+      44.58
+     ]
+    ]
+   }
+  },
+  {
+   "who": "henry4",
+   "say": "Holy Father, I'm sorry! And very cold!",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "henry4",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "sad"
+     },
+     {
+      "id": "gregory",
+      "x": 0.7,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "gate",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "gregory",
+   "say": "Wait a little longer."
+  },
+  {
+   "who": "N",
+   "say": "After three days, Gregory let him in and forgave him. Germans still call a humiliating apology going to Canossa.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "gregory",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "neutral"
+     },
+     {
+      "id": "henry4",
+      "x": 0.65,
+      "pose": "sit",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "GOING TO CANOSSA",
+      "at": 1.5,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history in under a minute.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "henry4",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "gregory",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Three days in the snow for one apology.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #medieval #canossa #historytok #holyromanempire",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_to_Canossa",
+  "https://www.britannica.com/video/180036/power-struggle-Henry-IV-Gregory-VII",
+  "https://www.medievalists.net/2017/08/walk-canossa-tale-emperor-pope/",
+  "https://origins.osu.edu/read/investiture-controversy"
+ ]
+}

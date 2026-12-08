@@ -1,0 +1,242 @@
+{
+ "id": "2027w05-s35",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "Germany's First Renaissance Building Was a Banker's Chapel",
+ "hook": "GERMANY'S FIRST RENAISSANCE BUILDING",
+ "topic": "Fugger Chapel",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "clerk": {
+   "preset": "merchant",
+   "name": "Fugger clerk"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "clerk": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Germany's first Renaissance building was a rich banker's family chapel.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "column",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "place": "St. Anne's Church, Augsburg · 1509",
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Renaissance was a style that brought back the look of ancient Rome, with columns, arches and clean lines.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.3,
+      "s": 0.6
+     },
+     {
+      "k": "column",
+      "x": 0.7,
+      "s": 0.6
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ANCIENT ROME STYLE",
+      "at": 0.8,
+      "color": "#2F5A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It started in Italy. Jakob Fugger, a banker from Augsburg, had spent years in Venice and loved it.",
+   "show": {
+    "k": "map",
+    "lon": 11.6,
+    "lat": 46.9,
+    "z0": 2.3,
+    "z1": 2.6,
+    "date": "1509",
+    "labels": [
+     [
+      "Venice",
+      12.33,
+      45.44,
+      14
+     ],
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ]
+    ],
+    "route": [
+     [
+      12.33,
+      45.44
+     ],
+     [
+      11.6,
+      46.5
+     ],
+     [
+      11.39,
+      47.27
+     ],
+     [
+      10.9,
+      48.37
+     ]
+    ]
+   }
+  },
+  {
+   "who": "clerk",
+   "say": "A chapel in the Italian style? In Augsburg?",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.3,
+      "mood": "shock"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.88,
+      "s": 0.35,
+      "text": "PLANS"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Exactly. Make it look like Venice."
+  },
+  {
+   "who": "N",
+   "say": "He and his brothers paid for a family chapel in Saint Anne's Church, built from 1509 to 1512.",
+   "show": {
+    "k": "card",
+    "label": "The Fugger Chapel",
+    "big": "1509–1512",
+    "sub": "often called Germany's first Renaissance building"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Designs by the famous artist Albrecht Dürer were used for some of the chapel's tombs.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.35,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.7,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Jakob is buried there today, in the building that brought the Renaissance to Germany."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "clerk",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Germany's first Renaissance building was a banker's family chapel.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #renaissance #augsburg #architecture #historytok",
+ "youtube_title": "Germany's First Renaissance Building Was a Banker's Chapel #shorts",
+ "tags": [
+  "fugger chapel",
+  "st anne's church augsburg",
+  "renaissance",
+  "durer",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/St._Anne%27s_Church,_Augsburg",
+  "https://www.fugger.de/en/foundations/representation-to-honour-the-deceased",
+  "https://www.sonntagsblatt.de/artikel/kultur/fuggerkapelle-augsburg-wird-500",
+  "https://en.wikipedia.org/wiki/Jakob_Fugger"
+ ]
+}

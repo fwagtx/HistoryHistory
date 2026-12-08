@@ -1,0 +1,278 @@
+{
+ "id": "2027w05-s13",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "He Won the Olympic Marathon by Car",
+ "hook": "HE RODE IN A CAR",
+ "topic": "Fred Lorz",
+ "music": "playful",
+ "cast": {
+  "lorz": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "outfit": "tunic",
+   "color": "#F2F2EE",
+   "name": "Fred Lorz"
+  },
+  "official": {
+   "preset": "businessman",
+   "hat": "bowler",
+   "stache": "brush",
+   "hairColor": "#4A3A2A",
+   "name": "Race official"
+  }
+ },
+ "voices": {
+  "lorz": "am_puck",
+  "official": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The first runner to finish the 1904 Olympic marathon rode part of the way in a car.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.3,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.65,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BY CAR?!",
+      "at": 1.2,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The race was in St. Louis, Missouri, on a ninety-degree day.",
+   "show": {
+    "k": "map",
+    "lon": -88.0,
+    "lat": 33.0,
+    "z0": 1.4,
+    "z1": 1.8,
+    "date": "1904",
+    "labels": [
+     [
+      "ST. LOUIS",
+      -90.2,
+      38.63,
+      0
+     ],
+     [
+      "MISSOURI",
+      -92.5,
+      38.4,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -90.2,
+      38.63,
+      1.2,
+      "rgba(200,60,40,0.35)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "An American named Fred Lorz quit after about nine miles, worn out.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "place": "St. Louis, USA · August 30, 1904",
+    "tag": {
+     "id": "lorz",
+     "text": "Fred Lorz"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then he hopped into a car and rode along for about ten miles.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.25,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.55,
+      "s": 0.55,
+      "move": [
+       0.3,
+       0.8
+      ]
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "When the car broke down, he jogged into the stadium first. The crowd cheered.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "official",
+   "say": "Wait. Didn't you quit at mile nine?",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "official",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "lorz",
+      "x": 0.7,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "official"
+   }
+  },
+  {
+   "who": "lorz",
+   "say": "Okay, okay. I rode in a car. It was a joke!",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "lorz"
+   }
+  },
+  {
+   "who": "N",
+   "say": "His lifetime ban was soon lifted, and the next year he won the Boston Marathon. On foot.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "BOSTON 1905"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "lorz",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He 'won' the Olympic marathon after riding 10 miles in a car.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #marathon #funnyhistory #historytok",
+ "youtube_title": "He Won the Olympic Marathon by Car #shorts",
+ "tags": [
+  "fred lorz",
+  "1904 olympics",
+  "olympic marathon",
+  "funny history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+  "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/",
+  "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
+  "https://en.wikipedia.org/wiki/Frederick_Lorz",
+  "https://www.olympedia.org/results/56131"
+ ]
+}

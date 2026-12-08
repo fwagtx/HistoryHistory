@@ -1,0 +1,173 @@
+{
+ "id": "2027w05-s33",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "Luther Wanted to Put a Bridle on the Fuggers",
+ "hook": "BRIDLE THE FUGGERS",
+ "topic": "Martin Luther",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "luther": {
+   "preset": "monk",
+   "name": "Martin Luther"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "luther": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1520, Martin Luther wrote that the Fugger family needed a bridle, like a horse.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "luther",
+      "x": 0.3,
+      "hold": "pen",
+      "pose": "point"
+     },
+     {
+      "id": "horse",
+      "x": 0.7
+     }
+    ],
+    "place": "Wittenberg · 1520",
+    "tag": {
+     "id": "luther",
+     "text": "Martin Luther"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Luther was a German monk and professor whose ideas started the Protestant Reformation."
+  },
+  {
+   "who": "N",
+   "say": "The Fuggers were a banking family from Augsburg, led by Jakob Fugger, who lent money to emperors.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "hold": "moneybag",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.72,
+      "s": 0.4
+     },
+     {
+      "k": "goldpile",
+      "x": 0.87,
+      "s": 0.35
+     }
+    ],
+    "place": "Augsburg · 1520",
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Many Germans felt giant trading companies like theirs were too powerful and pushed prices up."
+  },
+  {
+   "who": "N",
+   "say": "So in a famous 1520 pamphlet, Luther called for a bridle on the Fuggers and similar companies.",
+   "show": {
+    "k": "card",
+    "label": "Luther's 1520 pamphlet",
+    "big": "A BRIDLE FOR THE FUGGERS",
+    "sub": "To the Christian Nobility of the German Nation"
+   }
+  },
+  {
+   "who": "luther",
+   "say": "No one should pile up that much wealth in one lifetime.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "luther",
+      "x": 0.35,
+      "pose": "fist"
+     },
+     {
+      "id": "jakob",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Have you tried asking nicely?"
+  },
+  {
+   "who": "N",
+   "say": "Fugger kept his business. But the fight over how big companies should get never really ended."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "luther",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "jakob",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Luther thought one banking family had grown far too powerful.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #martinluther #jakobfugger #moneyhistory #historytok",
+ "youtube_title": "Luther Wanted to Put a Bridle on the Fuggers #shorts",
+ "tags": [
+  "martin luther",
+  "fugger",
+  "monopolies",
+  "1520",
+  "history shorts"
+ ],
+ "sources": [
+  "https://journals.openedition.org/rhr/10892?lang=en",
+  "https://germanhistory-intersections.org/en/germanness/ghis:document-253",
+  "https://sourcebooks.web.fordham.edu/mod/luther-nobility.asp",
+  "https://en.wikipedia.org/wiki/Jakob_Fugger"
+ ]
+}

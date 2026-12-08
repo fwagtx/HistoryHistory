@@ -1,0 +1,259 @@
+{
+ "id": "2027w05-s10",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "The Meeting That Lasted 143 Years",
+ "hook": "A 143-YEAR MEETING",
+ "topic": "Perpetual Diet",
+ "youtube_title": "The Meeting That Lasted 143 Years #shorts",
+ "music": "playful",
+ "tags": [
+  "perpetual diet",
+  "regensburg",
+  "imperial diet",
+  "holy roman empire",
+  "history shorts"
+ ],
+ "cast": {
+  "delegate1": {
+   "outfit": "coat",
+   "color": "#2A4A7A",
+   "hair": "curly",
+   "hairColor": "#E8E4DC",
+   "skin": "light",
+   "hold": "scroll"
+  },
+  "delegate2": {
+   "outfit": "coat",
+   "color": "#6A2A4A",
+   "hair": "curly",
+   "hairColor": "#D8D2C4",
+   "skin": "light",
+   "hold": "pen"
+  }
+ },
+ "voices": {
+  "delegate1": "bm_daniel",
+  "delegate2": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1663, a meeting started in Germany that never officially ended. It ran for a hundred and forty-three years.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "delegate1",
+      "x": 0.3,
+      "pose": "sit",
+      "mood": "neutral"
+     },
+     {
+      "id": "delegate2",
+      "x": 0.65,
+      "pose": "sit",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ],
+    "place": "Regensburg, Germany · 1663",
+    "stickers": [
+     {
+      "text": "143 YEARS",
+      "at": 1.2,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was the Imperial Diet, the parliament of the Holy Roman Empire, meeting in the city of Regensburg.",
+   "show": {
+    "k": "map",
+    "lon": 11,
+    "lat": 49.5,
+    "z0": 2.0,
+    "z1": 2.6,
+    "date": "1663",
+    "labels": [
+     [
+      "Regensburg",
+      12.1,
+      49.01,
+      0
+     ],
+     [
+      "Vienna",
+      16.37,
+      48.21,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was called to deal with a threat from the Ottoman Empire, the Turkish empire to the southeast.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "delegate1",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "OTTOMAN THREAT",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But the members got stuck in an argument over the rules, and never closed the meeting.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "delegate1",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "delegate2",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "delegate1",
+   "say": "Shall we wrap this up?",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "delegate1",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "happy"
+     },
+     {
+      "id": "delegate2",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "delegate2",
+   "say": "We still don't agree. Let's just keep going."
+  },
+  {
+   "who": "N",
+   "say": "So it became a permanent meeting of ambassadors from all the empire's states.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "delegate2",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "STILL IN SESSION"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It only ended when the empire itself ended, in 1806.",
+   "show": {
+    "k": "card",
+    "label": "The Perpetual Diet",
+    "big": "1663–1806",
+    "sub": "Regensburg, Germany"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "delegate1",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "delegate2",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A meeting that lasted 143 years.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #regensburg #holyromanempire #historytok #germany",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Perpetual_Diet_of_Regensburg",
+  "https://www.deutschlandmuseum.de/en/history/calendar/1663-01-20-the-perpetual-diet-of-regensburg",
+  "https://en.wikipedia.org/wiki/Diet_of_Regensburg"
+ ]
+}

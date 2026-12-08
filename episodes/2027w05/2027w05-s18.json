@@ -1,0 +1,267 @@
+{
+ "id": "2027w05-s18",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "The Olympics Once Had Live Pigeon Shooting",
+ "hook": "LIVE PIGEON SHOOTING",
+ "topic": "Paris 1900 Olympics",
+ "music": "playful",
+ "cast": {
+  "lunden": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#5A4632",
+   "stache": "handlebar",
+   "outfit": "coat",
+   "color": "#5A6A4A",
+   "hat": "cap",
+   "hatColor": "#4A4A3A",
+   "name": "Léon de Lunden"
+  },
+  "coubertin": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#2A1E16",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#2A2A34",
+   "tie": true,
+   "name": "Pierre de Coubertin"
+  }
+ },
+ "voices": {
+  "lunden": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "At the 1900 Olympics in Paris, one event used real, live pigeons as targets.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "lunden",
+      "x": 0.4,
+      "pose": "aim",
+      "mood": "smug",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "cam": "still",
+    "place": "Paris, France · 1900"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The 1900 Games were glued onto a giant World's Fair, and they dragged on for about five months.",
+   "show": {
+    "k": "map",
+    "lon": 2.35,
+    "lat": 48.0,
+    "z0": 1.8,
+    "z1": 2.6,
+    "date": "1900",
+    "labels": [
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      2.35,
+      48.85,
+      0.7,
+      "rgba(40,90,200,0.35)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Lots of strange events got in. And live pigeon shooting was a popular sport for rich gentlemen back then.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.45,
+      "flag": "france"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Birds were released, and shooters tried to hit them before they got away.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "lunden",
+      "x": 0.4,
+      "pose": "aim",
+      "mood": "angry",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "lunden",
+   "say": "Steady. Steady.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "lunden",
+      "x": 0.45,
+      "pose": "aim",
+      "mood": "smug",
+      "hold": "rifle"
+     }
+    ],
+    "cam": "close",
+    "focus": "lunden"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The winner was Léon de Lunden from Belgium. He hit twenty-one birds.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "lunden",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "lunden",
+     "text": "Léon de Lunden"
+    },
+    "stickers": [
+     {
+      "text": "21",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's the only time animals were killed on purpose at the Olympics.",
+   "show": {
+    "k": "card",
+    "label": "Times the Olympics did this",
+    "big": "1",
+    "sub": "Paris, 1900",
+    "cast": [
+     {
+      "id": "lunden",
+      "x": 0.75,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It never came back, and today it isn't even counted as an official Olympic event.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "NOT OFFICIAL"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "lunden",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The 1900 Olympics had an event with live pigeons as targets.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #paris #weirdhistory #historytok",
+ "youtube_title": "The Olympics Once Had Live Pigeon Shooting #shorts",
+ "tags": [
+  "pigeon shooting",
+  "1900 olympics",
+  "paris olympics",
+  "weird olympic events",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.npr.org/2012/07/27/157493816/live-pigeon-shooting-and-other-odd-olympic-games",
+  "https://en.wikipedia.org/wiki/L%C3%A9on_de_Lunden",
+  "https://www.guinnessworldrecords.com/world-records/91107-last-olympic-pigeon-shoot",
+  "https://www.britannica.com/event/Paris-1900-Olympic-Games"
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "id": "2027w05-s15",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "He Napped During the Olympic Marathon and Still Came Fourth",
+ "hook": "HE NAPPED MID-RACE",
+ "topic": "Félix Carvajal",
+ "music": "playful",
+ "cast": {
+  "carvajal": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "stache": "thin",
+   "outfit": "tunic",
+   "color": "#EDE6D6",
+   "hat": "beret",
+   "hatColor": "#3A3A44",
+   "name": "Félix Carvajal"
+  }
+ },
+ "voices": {
+  "carvajal": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One runner at the 1904 Olympic marathon stopped for a nap. And he still finished fourth.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "Zzz",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Félix Carvajal was a mailman from Cuba who loved to run.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "place": "Havana, Cuba · 1904",
+    "tag": {
+     "id": "carvajal",
+     "text": "Félix Carvajal"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "On his way to the Olympics in St. Louis, he lost all his money gambling in New Orleans.",
+   "show": {
+    "k": "map",
+    "lon": -86.0,
+    "lat": 31.0,
+    "z0": 1.4,
+    "z1": 1.8,
+    "date": "1904",
+    "labels": [
+     [
+      "CUBA",
+      -79.5,
+      22.0,
+      0
+     ],
+     [
+      "NEW ORLEANS",
+      -90.07,
+      29.95,
+      0
+     ],
+     [
+      "ST. LOUIS",
+      -90.2,
+      38.63,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -82.36,
+      23.13
+     ],
+     [
+      -90.07,
+      29.95
+     ],
+     [
+      -90.2,
+      38.63
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So he hitchhiked the rest of the way.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wagon",
+      "x": 0.65,
+      "s": 0.5,
+      "move": [
+       0.9,
+       0.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "During the race, he got hungry and stopped at an orchard to grab some apples.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.15,
+      "s": 0.55
+     },
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.55
+     }
+    ],
+    "place": "St. Louis, USA · August 30, 1904"
+   }
+  },
+  {
+   "who": "carvajal",
+   "say": "Free snacks! Best race ever.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "carvajal"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The apples were rotten. His stomach cramped, so he lay down and took a nap.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.45,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ROTTEN!",
+      "at": 0.8,
+      "color": "#B8502A"
+     },
+     {
+      "text": "NAP TIME",
+      "at": 2.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then he got up, hit the road again, and still finished fourth.",
+   "show": {
+    "k": "card",
+    "label": "Where Carvajal finished",
+    "big": "4TH",
+    "sub": "after a nap",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.75,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "carvajal",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He ate rotten apples, took a nap, and still came 4th in the Olympic marathon.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #cuba #funnyhistory #historytok",
+ "youtube_title": "He Napped During the Olympic Marathon and Still Came Fourth #shorts",
+ "tags": [
+  "felix carvajal",
+  "andarin carvajal",
+  "1904 olympics",
+  "olympic marathon",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+  "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/",
+  "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
+  "https://en.wikipedia.org/wiki/Andar%C3%ADn_Carvajal",
+  "https://www.britannica.com/topic/Felix-Carvajal-How-to-Make-Friends-at-a-Marathon-1795606"
+ ]
+}

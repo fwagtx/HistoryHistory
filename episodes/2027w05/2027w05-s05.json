@@ -1,0 +1,321 @@
+{
+ "id": "2027w05-s05",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "The Sun Never Set on His Empire... Almost",
+ "hook": "THE SUN NEVER SET?",
+ "topic": "Charles V",
+ "youtube_title": "The Sun Never Set on His Empire... Almost #shorts",
+ "music": "playful",
+ "tags": [
+  "charles v",
+  "sun never sets",
+  "habsburg",
+  "holy roman empire",
+  "history shorts"
+ ],
+ "cast": {
+  "charlesv": {
+   "hat": "beret",
+   "hatColor": "#1E1C1B",
+   "outfit": "robe",
+   "color": "#1E1C1B",
+   "color2": "#E8C25A",
+   "beard": "full",
+   "hairColor": "#5A3E2A",
+   "skin": "light",
+   "name": "Charles V"
+  },
+  "courtier": {
+   "hat": "beret",
+   "hatColor": "#2A4A7A",
+   "outfit": "coat",
+   "color": "#2A4A7A",
+   "stache": "thin",
+   "hairColor": "#3A2A1E",
+   "skin": "light"
+  }
+ },
+ "voices": {
+  "charlesv": "bm_george",
+  "courtier": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "People said the sun never set on Charles the Fifth's lands. Not quite.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "charlesv",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "Europe · 1520s",
+    "tag": {
+     "id": "charlesv",
+     "text": "Charles V, Holy Roman Emperor"
+    },
+    "stickers": [
+     {
+      "text": "NOT QUITE",
+      "at": 1.4,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Charles came from the Habsburgs, a powerful Austrian family. At nineteen, he was elected Holy Roman Emperor.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "charlesv",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "austria_habsburg"
+     },
+     {
+      "k": "crown",
+      "x": 0.4,
+      "s": 0.2,
+      "y": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1519",
+      "at": 0.8,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Through family marriages, he also ruled Spain, the Netherlands and Spain's lands in the Americas.",
+   "show": {
+    "k": "map",
+    "lon": -30,
+    "lat": 35,
+    "z0": 0.9,
+    "z1": 1.0,
+    "date": "1520s",
+    "labels": [
+     [
+      "Spain",
+      -3.7,
+      40.4,
+      0
+     ],
+     [
+      "Netherlands",
+      4.35,
+      50.85,
+      0
+     ],
+     [
+      "Austria",
+      16.37,
+      48.21,
+      0
+     ],
+     [
+      "Mexico",
+      -99.13,
+      19.43,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -3.7,
+      40.2,
+      4,
+      "rgba(214,58,47,0.25)"
+     ],
+     [
+      -99,
+      20,
+      6,
+      "rgba(214,58,47,0.25)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "courtier",
+   "say": "Majesty, the sun never sets on your lands!",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "courtier",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "charlesv",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.35,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "charlesv",
+   "say": "Well, it does over the Pacific. But keep saying it."
+  },
+  {
+   "who": "N",
+   "say": "His lands ran from Europe to the Americas. But at some hours, it was night on all of them.",
+   "show": {
+    "k": "scene",
+    "bg": "ocean",
+    "cast": [
+     {
+      "id": "courtier",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.68,
+      "s": 0.45,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ALL DARK",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It only became literally true under his son Philip, after Spain took the Philippines in 1565.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "charlesv",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.7,
+      "s": 0.45,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1565",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then it really was always daytime somewhere.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "courtier",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with a twist.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "charlesv",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "courtier",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The sun never set on his lands... except when it did.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #charlesv #habsburg #historytok #spain",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+  "https://en.wikipedia.org/wiki/The_empire_on_which_the_sun_never_sets",
+  "https://www.britannica.com/place/Philippines/The-Spanish-period",
+  "https://www.history.com/this-day-in-history/june-28/charles-elected-holy-roman-emperor"
+ ]
+}

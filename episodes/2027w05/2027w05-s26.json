@@ -1,0 +1,217 @@
+{
+ "id": "2027w05-s26",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "The Banker Who Wrote His Own Epitaph",
+ "hook": "HE WROTE HIS OWN EPITAPH",
+ "topic": "Jakob Fugger",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "clerk": {
+   "preset": "merchant",
+   "name": "Fugger clerk"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "clerk": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of history's richest bankers wrote his own epitaph, the words for his grave. He did not hold back.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "hold": "pen",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "place": "Augsburg · 1520s",
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Jakob Fugger, from Augsburg, lent money to emperors and popes.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.7,
+      "s": 0.4
+     },
+     {
+      "k": "goldpile",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Write this down. Second to none in wealth.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "pose": "point"
+     },
+     {
+      "id": "clerk",
+      "x": 0.68,
+      "hold": "pen",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "clerk",
+   "say": "Sir, it's a gravestone, not an advertisement."
+  },
+  {
+   "who": "N",
+   "say": "His real epitaph calls him second to none in the acquisition of extraordinary wealth.",
+   "show": {
+    "k": "card",
+    "label": "From Fugger's own epitaph",
+    "big": "SECOND TO NONE",
+    "sub": "in the acquisition of extraordinary wealth"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It also praises his generosity and his pure life. Modest, it was not."
+  },
+  {
+   "who": "N",
+   "say": "He died on December 30, 1525, leaving company assets of over two million guilders.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.4,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Augsburg · 1525"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Richest person ever? Some say so, but comparing old fortunes to today's is very rough.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.4,
+      "text": "???"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "clerk",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He wrote his own epitaph. Modest, it was not.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #jakobfugger #moneyhistory #renaissance #historytok",
+ "youtube_title": "The Banker Who Wrote His Own Epitaph #shorts",
+ "tags": [
+  "jakob fugger",
+  "epitaph",
+  "richest man",
+  "augsburg",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jakob_Fugger",
+  "https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p25",
+  "https://www.fugger.de/en/history/just-how-rich-was-jakob-fugger-really",
+  "https://en.wikipedia.org/wiki/Fugger_family"
+ ]
+}

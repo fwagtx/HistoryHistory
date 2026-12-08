@@ -1,0 +1,2258 @@
+{
+ "id": "2027w05-l3",
+ "format": "long",
+ "date": "2027-02-05",
+ "title": "Jakob Fugger: The Banker Who Bought an Emperor",
+ "music": "playful",
+ "cast": {
+  "host": {
+   "preset": "host",
+   "name": "Host"
+  },
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "charles": {
+   "hat": "beret",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#1E1E22",
+   "color2": "#D4A52A",
+   "hair": "short",
+   "hairColor": "#B08A4A",
+   "skin": "light",
+   "name": "Emperor Charles V"
+  },
+  "max": {
+   "hat": "beret",
+   "hatColor": "#1E1E22",
+   "outfit": "robe",
+   "color": "#6A2A2A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#8A7A6A",
+   "skin": "light",
+   "name": "Emperor Maximilian I"
+  },
+  "francis": {
+   "hat": "beret",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2F4A8A",
+   "color2": "#D4A52A",
+   "hair": "short",
+   "hairColor": "#2A1E16",
+   "beard": "full",
+   "skin": "light",
+   "name": "King Francis I of France"
+  },
+  "elector": {
+   "preset": "noble",
+   "beard": "full",
+   "name": "Prince-elector"
+  },
+  "sigismund": {
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#2A4A3A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#6A4A2A",
+   "skin": "light",
+   "name": "Archduke Sigismund of Tyrol"
+  },
+  "albrecht": {
+   "hat": "mitre",
+   "outfit": "robe",
+   "color": "#8A2A2A",
+   "color2": "#D4A52A",
+   "hair": "short",
+   "hairColor": "#5A3A22",
+   "skin": "light",
+   "name": "Albrecht of Brandenburg"
+  },
+  "luther": {
+   "preset": "monk",
+   "name": "Martin Luther"
+  },
+  "leo": {
+   "preset": "pope",
+   "name": "Pope Leo X"
+  },
+  "hans": {
+   "preset": "peasant",
+   "beard": "full",
+   "name": "Hans Fugger"
+  },
+  "clerk": {
+   "preset": "merchant",
+   "name": "Fugger clerk"
+  },
+  "venetian": {
+   "preset": "merchant",
+   "hat": "beret",
+   "hatColor": "#8A2A2A",
+   "beard": "goatee",
+   "name": "Venetian merchant"
+  },
+  "resident": {
+   "preset": "peasantW",
+   "name": "Fuggerei resident"
+  },
+  "thurzo": {
+   "preset": "merchant",
+   "beard": "full",
+   "hat": "beret",
+   "hatColor": "#3A2A1A",
+   "name": "Johann Thurzo"
+  },
+  "mozart": {
+   "preset": "worker",
+   "hat": "cap",
+   "stubble": true,
+   "name": "Franz Mozart"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "charles": "am_liam",
+  "max": "bm_george",
+  "francis": "am_fenrir",
+  "elector": "am_echo",
+  "sigismund": "bm_daniel",
+  "albrecht": "am_puck",
+  "venetian": "am_eric",
+  "resident": "bf_emma",
+  "clerk": "am_echo",
+  "thurzo": "am_fenrir",
+  "mozart": "am_puck",
+  "hans": "am_eric",
+  "leo": "bm_george",
+  "luther": "bm_daniel"
+ },
+ "description": "Jakob Fugger, the grandson of an Augsburg weaver, lent money to princes, popes and emperors, and helped pay for Charles V's election in 1519. Then he wrote to remind the emperor who paid. Silver, copper, an archbishop's loan, and housing that still costs 88 cents a year, all in plain words.\n\nChapters are added automatically.\n\n#history #jakobfugger #moneyhistory #animatedhistory #funnyhistory",
+ "thumbnail": {
+  "style": "faces",
+  "title": "BOUGHT AN EMPEROR",
+  "bg": "palace",
+  "faces": [
+   {
+    "id": "jakob",
+    "mood": "smug"
+   },
+   {
+    "id": "charles",
+    "mood": "shock"
+   }
+  ],
+  "grade": "warm"
+ },
+ "youtube_title": "Jakob Fugger: The Banker Who Bought an Emperor",
+ "tags": [
+  "jakob fugger",
+  "fugger",
+  "charles v",
+  "holy roman empire",
+  "1519 imperial election",
+  "fuggerei",
+  "maximilian i",
+  "renaissance banking",
+  "augsburg",
+  "money history",
+  "history",
+  "animated history"
+ ],
+ "beats": [
+  {
+   "who": "N",
+   "say": "April 1523. The most powerful ruler in Europe opens a letter from a businessman.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "charles",
+      "x": 0.45,
+      "hold": "letter",
+      "mood": "neutral",
+      "enter": "left"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.78,
+      "s": 0.8
+     },
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.8,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "APRIL 1523",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Spain · April 1523",
+    "tag": {
+     "id": "charles",
+     "text": "Emperor Charles V"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Charles the Fifth rules Spain, Austria, the Netherlands, parts of Italy and huge lands in the Americas.",
+   "show": {
+    "k": "map",
+    "lon": 6,
+    "lat": 46,
+    "z0": 1.0,
+    "z1": 1.15,
+    "date": "1523",
+    "labels": [
+     [
+      "Spain",
+      -4.0,
+      40.0,
+      14
+     ],
+     [
+      "Austria",
+      14.5,
+      47.6,
+      14
+     ],
+     [
+      "Netherlands",
+      5.0,
+      51.8,
+      14
+     ],
+     [
+      "Naples",
+      14.3,
+      40.9,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -4.0,
+      40.0,
+      4.5,
+      "rgba(212,165,42,.45)"
+     ],
+     [
+      14.5,
+      47.6,
+      2.5,
+      "rgba(212,165,42,.45)"
+     ],
+     [
+      5.0,
+      51.3,
+      1.6,
+      "rgba(212,165,42,.45)"
+     ],
+     [
+      15.5,
+      40.0,
+      2.0,
+      "rgba(212,165,42,.45)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The letter comes from Jakob Fugger, a banker in Augsburg, a rich city in southern Germany.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "hold": "pen",
+      "mood": "smug",
+      "pose": "hold"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.68,
+      "s": 0.45
+     },
+     {
+      "k": "chest",
+      "x": 0.85,
+      "s": 0.4,
+      "label": "GOLD"
+     }
+    ],
+    "place": "Augsburg · 1523",
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger, banker"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "That makes him one of the most powerful people on the planet. And the letter says, more or less: remember who paid for your crown?"
+  },
+  {
+   "who": "N",
+   "say": "It is well known that Your Imperial Majesty could not have obtained the Roman Crown without my help.",
+   "show": {
+    "k": "quote",
+    "text": "It is well known that Your Imperial Majesty could not have obtained the Roman Crown without my help.",
+    "who": "Jakob Fugger, letter to Emperor Charles V, 24 April 1523 (English translation; wording varies)"
+   }
+  },
+  {
+   "who": "charles",
+   "say": "Did my banker just... send me a bill?",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "charles",
+      "x": 0.5,
+      "mood": "shock",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.2,
+      "s": 0.5
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Not a bill, Your Majesty. A friendly reminder.",
+   "show": {
+    "k": "compare",
+    "bg": "palace",
+    "left": {
+     "label": "THE EMPEROR",
+     "cast": [
+      {
+       "id": "charles",
+       "mood": "angry"
+      }
+     ]
+    },
+    "right": {
+     "label": "THE BANKER",
+     "cast": [
+      {
+       "id": "jakob",
+       "mood": "smug",
+       "hold": "moneybag"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So how did the grandson of a weaver end up talking to an emperor like that? Let's find out.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.5,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.18,
+      "s": 0.5
+     },
+     {
+      "k": "crown",
+      "x": 0.82,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "title",
+    "text": "Jakob Fugger: The Banker Who Bought an Emperor",
+    "sub": "and then sent him the bill",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.86,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1367",
+    "title": "The Weaver's Grandson",
+    "bg": "town"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Our story starts in 1367, when a weaver named Hans Fugger moved from a small village into Augsburg.",
+   "show": {
+    "k": "map",
+    "lon": 10.85,
+    "lat": 48.3,
+    "z0": 2.8,
+    "z1": 3.2,
+    "date": "1367",
+    "labels": [
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ],
+     [
+      "Graben (village)",
+      10.8,
+      48.19,
+      14
+     ]
+    ],
+    "route": [
+     [
+      10.8,
+      48.19
+     ],
+     [
+      10.85,
+      48.28
+     ],
+     [
+      10.9,
+      48.37
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Augsburg was a busy trading city in the Holy Roman Empire, a patchwork of mostly German-speaking lands under one emperor.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "hans",
+      "x": 0.35,
+      "mood": "happy",
+      "enter": "left",
+      "walk": [
+       0.15,
+       0.35
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.7,
+      "s": 0.6
+     },
+     {
+      "k": "crate",
+      "x": 0.85,
+      "s": 0.4,
+      "label": "CLOTH"
+     }
+    ],
+    "place": "Augsburg · 1367",
+    "tag": {
+     "id": "hans",
+     "text": "Hans Fugger, weaver"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The city's tax book even noted his arrival, in Latin: Fugger has arrived.",
+   "show": {
+    "k": "card",
+    "label": "Augsburg tax book, 1367",
+    "big": "FUGGER HAS ARRIVED",
+    "sub": "two Latin words, translated"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Hans made and sold cloth, his sons traded it, and the family slowly got richer.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "hans",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "clerk",
+      "x": 0.65,
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.85,
+      "s": 0.4,
+      "label": "CLOTH"
+     },
+     {
+      "k": "goldpile",
+      "x": 0.12,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His grandson Jakob was born in 1459, the youngest son of a big merchant family.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "s": 0.8,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.78,
+      "s": 0.6
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BORN 1459",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Augsburg · 1459"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Families often sent younger sons into the church, and that was the plan for Jakob.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "s": 0.8,
+      "hold": "book",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "MEANT FOR THE CHURCH",
+      "at": 0.8,
+      "color": "#2F5A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But by about age fourteen, he was working for the family business instead."
+  },
+  {
+   "who": "N",
+   "say": "They sent him over the Alps to Venice, one of the richest trading cities in Europe.",
+   "show": {
+    "k": "map",
+    "lon": 11.6,
+    "lat": 46.9,
+    "z0": 2.3,
+    "z1": 2.6,
+    "date": "1473",
+    "labels": [
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ],
+     [
+      "Alps",
+      11.4,
+      47.0,
+      14
+     ],
+     [
+      "Venice",
+      12.33,
+      45.44,
+      14
+     ]
+    ],
+    "route": [
+     [
+      10.9,
+      48.37
+     ],
+     [
+      11.39,
+      47.27
+     ],
+     [
+      11.6,
+      46.5
+     ],
+     [
+      12.33,
+      45.44
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "For years he worked at the house of the German merchants there, learning trade and careful bookkeeping.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "hold": "book"
+     },
+     {
+      "id": "venetian",
+      "x": 0.65
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.8,
+      "s": 0.5
+     },
+     {
+      "k": "barrel",
+      "x": 0.12,
+      "s": 0.35
+     }
+    ],
+    "place": "Venice · 1470s–1480s"
+   }
+  },
+  {
+   "who": "venetian",
+   "say": "Write down what you own, and what you owe. Every single coin.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "venetian",
+      "x": 0.35,
+      "pose": "point"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "hold": "book",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "So the book always knows where the money is? I love it."
+  },
+  {
+   "who": "N",
+   "say": "Lesson learned: whoever keeps the best books, wins. Jakob would keep careful books for the rest of his life."
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1487",
+    "title": "The Silver Prince",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back home, Jakob found a big customer: Archduke Sigismund, ruler of Tyrol, a mountain land in the Alps.",
+   "show": {
+    "k": "map",
+    "lon": 11.4,
+    "lat": 47.25,
+    "z0": 3.2,
+    "z1": 3.6,
+    "date": "1487",
+    "labels": [
+     [
+      "Innsbruck",
+      11.39,
+      47.27,
+      14
+     ],
+     [
+      "Schwaz silver mines",
+      11.71,
+      47.35,
+      14
+     ],
+     [
+      "Hall mint",
+      11.5,
+      47.28,
+      -14
+     ],
+     [
+      "Tyrol",
+      11.2,
+      46.9,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      11.71,
+      47.35,
+      0.25,
+      "rgba(180,180,190,.6)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Tyrol had rich silver mines, and Sigismund minted so many coins that people nicknamed him rich in coin.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "sigismund",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.72,
+      "s": 0.4
+     },
+     {
+      "k": "goldpile",
+      "x": 0.86,
+      "s": 0.4
+     }
+    ],
+    "place": "Innsbruck, Tyrol · 1487",
+    "tag": {
+     "id": "sigismund",
+     "text": "Archduke Sigismund"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "But he spent money faster than he made it, and in 1487 he had a war against Venice to pay for."
+  },
+  {
+   "who": "sigismund",
+   "say": "I need money. Fast.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "sigismund",
+      "x": 0.3,
+      "mood": "scared"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Happy to help. I'll just take your silver as security."
+  },
+  {
+   "who": "sigismund",
+   "say": "My silver? Sure. What could go wrong?"
+  },
+  {
+   "who": "N",
+   "say": "Security means the lender gets paid from something valuable. Here, that was Tyrol's silver.",
+   "show": {
+    "k": "card",
+    "label": "Fugger's loan to Sigismund, 1487",
+    "big": "23,627 florins",
+    "sub": "backed by silver from the Schwaz mines"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So silver from the Schwaz mines started flowing to the Fuggers, and they sold it for a profit.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.25,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.55,
+      "s": 0.7
+     },
+     {
+      "k": "cart",
+      "x": 0.8,
+      "s": 0.55,
+      "load": "gold",
+      "label": "SILVER"
+     }
+    ],
+    "place": "Schwaz silver mines · 1488"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1490, Sigismund handed Tyrol over to his relative Maximilian, from the Habsburgs, the family that ruled Austria.",
+   "show": {
+    "k": "flag",
+    "flag": "austria_habsburg",
+    "label": "THE HABSBURGS",
+    "sub": "Austria's ruling family · 1490",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Maximilian loved wars and big projects, and he was almost always short of money. Perfect customer.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "max",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "banner",
+      "x": 0.12,
+      "s": 0.5,
+      "flag": "austria_habsburg"
+     }
+    ],
+    "place": "Innsbruck · 1490",
+    "tag": {
+     "id": "max",
+     "text": "Maximilian I"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Over the years, Fugger lent Maximilian money again and again, and often got paid back in silver, copper or land."
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1495",
+    "title": "Copper and Counties",
+    "bg": "field"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Next, Jakob went after copper, a metal people needed for cannons, pots and coins.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "crate",
+      "x": 0.85,
+      "s": 0.4,
+      "label": "COPPER"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Around 1495 he teamed up with a mining expert, Johann Thurzo, to run copper mines at Neusohl in Hungary.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "thurzo",
+      "x": 0.35,
+      "pose": "point"
+     },
+     {
+      "id": "jakob",
+      "x": 0.65,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "place": "Neusohl, Kingdom of Hungary · 1495",
+    "tag": {
+     "id": "thurzo",
+     "text": "Johann Thurzo"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today that town is Banská Bystrica, in Slovakia. Fugger copper went to Antwerp, then on to Lisbon.",
+   "show": {
+    "k": "map",
+    "lon": 5,
+    "lat": 47,
+    "z0": 1.15,
+    "z1": 1.3,
+    "date": "1500s",
+    "labels": [
+     [
+      "Neusohl",
+      19.15,
+      48.74,
+      14
+     ],
+     [
+      "Antwerp",
+      4.4,
+      51.22,
+      14
+     ],
+     [
+      "Lisbon",
+      -9.14,
+      38.72,
+      14
+     ],
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ]
+    ],
+    "route": [
+     [
+      19.15,
+      48.74
+     ],
+     [
+      14.0,
+      50.5
+     ],
+     [
+      8.5,
+      51.5
+     ],
+     [
+      4.4,
+      51.22
+     ],
+     [
+      -2.0,
+      48.5
+     ],
+     [
+      -9.5,
+      43.0
+     ],
+     [
+      -9.14,
+      38.72
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "From Lisbon, some sailed on Portuguese ships all the way to India.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.6,
+      "s": 0.7,
+      "move": [
+       0.45,
+       0.8
+      ]
+     },
+     {
+      "k": "crate",
+      "x": 0.15,
+      "s": 0.4,
+      "label": "COPPER"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TO INDIA",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ],
+    "place": "Lisbon · 1500s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Fugger came close to a monopoly on Europe's copper, meaning hardly anyone could compete with him."
+  },
+  {
+   "who": "N",
+   "say": "Silver from Tyrol, copper from Hungary. Metal meant money, and money meant rulers kept knocking on his door."
+  },
+  {
+   "who": "max",
+   "say": "Fugger, I'm short on cash again.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "max",
+      "x": 0.3,
+      "mood": "sad"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.1,
+      "s": 0.7,
+      "flag": "austria_habsburg"
+     }
+    ],
+    "place": "Holy Roman Empire · 1507",
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Then sell me some land, Your Majesty."
+  },
+  {
+   "who": "max",
+   "say": "Fine. Kirchberg and Weissenhorn are yours."
+  },
+  {
+   "who": "N",
+   "say": "In 1507, Maximilian sold him the county of Kirchberg and the lordship of Weissenhorn, two pieces of land near Ulm.",
+   "show": {
+    "k": "card",
+    "label": "Price of Kirchberg and Weissenhorn, 1507",
+    "big": "50,000 guilders",
+    "sub": "sold by Maximilian to Jakob Fugger"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1514, the weaver's grandson became an imperial count. Titles cost an emperor nothing. Loans cost him a lot.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.8,
+      "s": 0.5
+     },
+     {
+      "k": "crown",
+      "x": 0.15,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "COUNT FUGGER",
+      "at": 0.8,
+      "color": "#B8862A"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1514",
+    "title": "The Archbishop's Loan",
+    "bg": "church"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Fugger also did banking for the Catholic Church. For years, his company even ran the Pope's mint in Rome.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "leo",
+      "x": 0.35,
+      "mood": "happy"
+     },
+     {
+      "id": "clerk",
+      "x": 0.68,
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.88,
+      "s": 0.5
+     },
+     {
+      "k": "goldpile",
+      "x": 0.12,
+      "s": 0.35
+     }
+    ],
+    "place": "Rome · 1510s",
+    "tag": {
+     "id": "leo",
+     "text": "Pope Leo X"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1514, a young nobleman in his twenties, Albrecht of Brandenburg, wanted to become Archbishop of Mainz.",
+   "show": {
+    "k": "map",
+    "lon": 10.5,
+    "lat": 47.5,
+    "z0": 1.5,
+    "z1": 1.7,
+    "date": "1514",
+    "labels": [
+     [
+      "Mainz",
+      8.27,
+      50.0,
+      14
+     ],
+     [
+      "Rome",
+      12.5,
+      41.9,
+      14
+     ],
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ],
+     [
+      "Wittenberg",
+      12.65,
+      51.87,
+      14
+     ]
+    ],
+    "route": [
+     [
+      8.27,
+      50.0
+     ],
+     [
+      10.9,
+      48.37
+     ],
+     [
+      11.5,
+      45.5
+     ],
+     [
+      12.5,
+      41.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He already held two other top church jobs, so he needed the Pope's special permission, and that cost huge fees.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "albrecht",
+      "x": 0.4,
+      "mood": "scared",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.5,
+      "text": "FEES"
+     }
+    ],
+    "place": "Mainz · 1514",
+    "tag": {
+     "id": "albrecht",
+     "text": "Albrecht of Brandenburg"
+    }
+   }
+  },
+  {
+   "who": "albrecht",
+   "say": "I need a loan to pay Rome.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "albrecht",
+      "x": 0.3
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "And how will you pay me back?"
+  },
+  {
+   "who": "albrecht",
+   "say": "The Pope has allowed an indulgence campaign in my lands."
+  },
+  {
+   "who": "N",
+   "say": "An indulgence was a church document that, Catholics were taught, reduced the punishment for sins after death.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "leo",
+      "x": 0.3,
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.62,
+      "s": 0.6,
+      "text": "INDULGENCE"
+     },
+     {
+      "k": "chest",
+      "x": 0.86,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Britannica describes the deal: half the money went to Albrecht to repay Fugger, and half to Rome for the new Saint Peter's Basilica.",
+   "show": {
+    "k": "card",
+    "label": "How the money was split",
+    "big": "HALF AND HALF",
+    "sub": "Albrecht's debts to Fugger · Saint Peter's in Rome"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Many accounts say a Fugger agent traveled with the preachers to keep an eye on the cash box.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.35,
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.6,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FUGGER AGENT",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Near Wittenberg · 1517"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1517, a monk and professor named Martin Luther wrote ninety-five theses, or arguments, criticizing how indulgences were sold.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "luther",
+      "x": 0.42,
+      "hold": "pen",
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.55,
+      "text": "95 THESES"
+     }
+    ],
+    "place": "Wittenberg · 1517",
+    "tag": {
+     "id": "luther",
+     "text": "Martin Luther"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "That debate grew into the Reformation, which split Western Christianity into Catholic and Protestant churches."
+  },
+  {
+   "who": "N",
+   "say": "Fugger himself stayed a Catholic for the rest of his life."
+  },
+  {
+   "who": "N",
+   "say": "And quietly in the background sat a bank loan from Augsburg.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "mood": "neutral",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1519",
+    "title": "Buying an Emperor",
+    "bg": "palace"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In January 1519, Emperor Maximilian died. Someone new had to get the crown.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.5,
+      "s": 0.9
+     },
+     {
+      "k": "crown",
+      "x": 0.5,
+      "s": 0.4,
+      "y": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "JANUARY 1519",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Holy Roman Empire · 1519"
+   }
+  },
+  {
+   "who": "N",
+   "say": "This emperor wasn't born into the job. Seven powerful princes, called electors, voted for him.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "elector",
+      "x": 0.3
+     },
+     {
+      "id": "elector",
+      "x": 0.5
+     },
+     {
+      "id": "elector",
+      "x": 0.7
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.1,
+      "s": 0.5,
+      "flag": "austria_habsburg"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "7 ELECTORS",
+      "at": 0.8,
+      "color": "#2F5A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "And the electors expected gifts. Big ones."
+  },
+  {
+   "who": "N",
+   "say": "Two kings wanted the crown: Francis the First of France, and Maximilian's grandson Charles, the nineteen-year-old King of Spain.",
+   "show": {
+    "k": "compare",
+    "bg": "palace",
+    "left": {
+     "label": "FRANCE",
+     "cast": [
+      {
+       "id": "francis",
+       "mood": "smug",
+       "hold": "flag",
+       "flag": "france_royal"
+      }
+     ]
+    },
+    "right": {
+     "label": "SPAIN",
+     "cast": [
+      {
+       "id": "charles",
+       "mood": "happy",
+       "hold": "flag",
+       "flag": "spain_burgundy"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "elector",
+   "say": "So, gentlemen. Who's offering more?",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "francis",
+      "x": 0.2
+     },
+     {
+      "id": "elector",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "hips"
+     },
+     {
+      "id": "charles",
+      "x": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.35,
+      "s": 0.35
+     }
+    ],
+    "cam": "still",
+    "tag": {
+     "id": "francis",
+     "text": "Francis I of France"
+    }
+   }
+  },
+  {
+   "who": "francis",
+   "say": "French gold! And yearly payments!"
+  },
+  {
+   "who": "charles",
+   "say": "Whatever he offers, my banker can beat it."
+  },
+  {
+   "who": "N",
+   "say": "Fugger picked Charles. The Habsburgs already owed him a lot, so a Habsburg emperor was his best chance of getting paid back."
+  },
+  {
+   "who": "N",
+   "say": "Fugger led a group of lenders who raised about eight hundred fifty thousand florins.",
+   "show": {
+    "k": "card",
+    "label": "Money raised for Charles's election",
+    "big": "850,000 florins",
+    "sub": "about 543,000 of it from Fugger"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On the twenty-eighth of June, 1519, in Frankfurt, the electors chose Charles.",
+   "show": {
+    "k": "map",
+    "lon": 8.0,
+    "lat": 49.0,
+    "z0": 2.2,
+    "z1": 2.5,
+    "date": "1519",
+    "labels": [
+     [
+      "Frankfurt",
+      8.68,
+      50.11,
+      14
+     ],
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ],
+     [
+      "Mainz",
+      8.27,
+      50.0,
+      -14
+     ]
+    ],
+    "route": [
+     [
+      10.9,
+      48.37
+     ],
+     [
+      9.8,
+      49.3
+     ],
+     [
+      8.68,
+      50.11
+     ]
+    ],
+    "areas": [
+     [
+      8.68,
+      50.11,
+      0.4,
+      "rgba(212,165,42,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians still argue how much the bribes decided it. But one thing is clear: Charles now owed Fugger a mountain of money.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "charles",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "cheer"
+     },
+     {
+      "id": "jakob",
+      "x": 0.72,
+      "mood": "smug",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.4,
+      "s": 0.35,
+      "y": 0.42
+     }
+    ],
+    "stickers": [
+     {
+      "text": "EMPEROR CHARLES V",
+      "at": 0.8,
+      "color": "#B8862A"
+     }
+    ],
+    "place": "Frankfurt · 28 June 1519",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1516",
+    "title": "Rent: Less Than a Euro",
+    "bg": "village"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Here's the twist. The man who bankrolled emperors also built homes for poor families.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.62,
+      "s": 0.55
+     },
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.55
+     }
+    ],
+    "place": "Augsburg · 1516"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1516 he began building the Fuggerei, a small walled neighborhood for hard-working Augsburg families in need.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "resident",
+      "x": 0.3,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "gate",
+      "x": 0.6,
+      "s": 0.6
+     },
+     {
+      "k": "sign",
+      "x": 0.85,
+      "s": 0.4,
+      "text": "FUGGEREI"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its founding deed was signed in 1521. The rent: one Rhenish guilder a year, an old gold coin."
+  },
+  {
+   "who": "N",
+   "say": "That rent has never gone up. Today it's eighty-eight euro cents a year.",
+   "show": {
+    "k": "card",
+    "label": "Fuggerei rent today",
+    "big": "€0.88 a year",
+    "sub": "the same one guilder since 1521"
+   }
+  },
+  {
+   "who": "resident",
+   "say": "Less than one euro? What's the catch?",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "resident",
+      "x": 0.3,
+      "mood": "shock"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Three prayers a day, for me and my family."
+  },
+  {
+   "who": "resident",
+   "say": "Honestly? Fair enough."
+  },
+  {
+   "who": "N",
+   "say": "Those rules still stand, and the gates still lock at ten every night.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [],
+    "objects": [
+     {
+      "k": "gate",
+      "x": 0.5,
+      "s": 0.7
+     }
+    ],
+    "stickers": [
+     {
+      "text": "GATES LOCK AT 10 PM",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1681, a mason named Franz Mozart moved in. He was the great-grandfather of the composer Wolfgang Amadeus Mozart.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "mozart",
+      "x": 0.4,
+      "hold": "hammer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "place": "Fuggerei, Augsburg · 1681",
+    "tag": {
+     "id": "mozart",
+     "text": "Franz Mozart, mason"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Five hundred years later, it's the oldest social housing complex in the world that's still in use."
+  },
+  {
+   "who": "N",
+   "say": "Jakob also paid, with his brothers, for a family chapel in Saint Anne's Church, built from 1509 to 1512. It's often called the first Renaissance building in Germany.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "column",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1509–1512",
+      "at": 0.8,
+      "color": "#B8862A"
+     }
+    ],
+    "place": "St. Anne's Church, Augsburg · 1512"
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1520–1525",
+    "title": "Too Big to Stop",
+    "bg": "courtroom"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By the 1520s, many Germans felt giant trading companies like Fugger's were getting too powerful.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "elector",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "jakob",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.5,
+      "s": 0.4,
+      "text": "MONOPOLIES?"
+     }
+    ],
+    "place": "Nuremberg · 1523"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1520, Luther wrote that someone should put a bridle on the Fuggers, like on a horse.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "luther",
+      "x": 0.3,
+      "hold": "book",
+      "pose": "point"
+     },
+     {
+      "id": "horse",
+      "x": 0.7
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BRIDLE THE FUGGERS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Wittenberg · 1520"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1523, the empire's assembly, called a Diet, debated limits on big companies. That's when Fugger sent his famous letter.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "hold": "letter",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In it, he says he backed Charles without chasing a profit, and asks, politely but firmly, to be paid back."
+  },
+  {
+   "who": "N",
+   "say": "Charles backed his banker, and Fugger's business kept going. Britannica gives his motto as: I want to gain while I can."
+  },
+  {
+   "who": "N",
+   "say": "Jakob Fugger died on the thirtieth of December, 1525. He had no children, so his nephew Anton took over.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.4,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Augsburg · December 1525"
+   }
+  },
+  {
+   "who": "N",
+   "say": "At his death, the company assets came to just over two million guilders. Anton kept the firm going for decades.",
+   "show": {
+    "k": "card",
+    "label": "Fugger company assets, left to nephew Anton",
+    "big": "2,032,652 guilders",
+    "sub": "one of the biggest fortunes of its time"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So was he the richest person ever? Some writers say yes. But comparing old money to today's is really tricky.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.5,
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.2,
+      "s": 0.45
+     },
+     {
+      "k": "scrollbig",
+      "x": 0.8,
+      "s": 0.4,
+      "text": "???"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One popular estimate puts his fortune at about two percent of Europe's whole economy. Other methods give other answers."
+  },
+  {
+   "who": "N",
+   "say": "What we know for sure is what he wrote for his own tomb: second to none in the acquisition of extraordinary wealth.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SECOND TO NONE",
+      "at": 0.8,
+      "color": "#B8862A"
+     }
+    ],
+    "place": "St. Anne's Church, Augsburg"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not bad for a family whose big news in 1367 was: Fugger has arrived."
+  },
+  {
+   "who": "N",
+   "say": "A weaver's grandson who lent to princes, paid for an emperor, and still houses families for under a euro a year.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "resident",
+      "x": 0.65,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Subscribe, and next time: the entire history of the Mali Empire in ten minutes.",
+   "show": {
+    "k": "end",
+    "next": "The ENTIRE History of the Mali Empire in 10 Minutes",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.78,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "charles",
+      "x": 0.9,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jakob_Fugger",
+  "https://en.wikipedia.org/wiki/Fugger_family",
+  "https://www.britannica.com/money/Fugger-family",
+  "https://www.britannica.com/biography/Jakob-Fugger-II-the-Rich",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jakob-fugger",
+  "https://www.deutsche-biographie.de/118694022.html",
+  "https://www.emperorcharlesv.com/?p=618",
+  "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/year/2018/docId/40104",
+  "https://en.wikipedia.org/wiki/1519_imperial_election",
+  "https://www.dhm.de/mediathek/en/ida/frankfurt-en",
+  "https://www.atlasobscura.com/articles/3973",
+  "https://www.habsburger.net/en/chapter/sponsored-fugger-trading-houses-financial-backers",
+  "https://coinsweekly.com/?p=60153",
+  "https://en.wikipedia.org/wiki/Thurz%C3%B3_family",
+  "https://britannica.com/biography/Albert-German-cardinal-margrave-of-Brandenburg-and-elector-of-Mainz",
+  "https://en.wikipedia.org/wiki/Albert_of_Brandenburg",
+  "https://theconversation.com/the-man-who-gave-us-the-reformation-and-it-wasnt-martin-luther-85196",
+  "https://www.britannica.com/biography/Martin-Luther/The-indulgences-controversy",
+  "https://journals.openedition.org/rhr/10892?lang=en",
+  "https://en.wikipedia.org/wiki/Fuggerei",
+  "https://www.smithsonianmag.com/travel/after-almost-500-years-german-utopia-is-still-going-strong-180973787/",
+  "https://blogs.loc.gov/law/2021/08/500-year-anniversary-of-the-fuggerei-the-oldest-social-housing-complex-in-the-world/",
+  "https://en.wikipedia.org/wiki/Franz_Mozart",
+  "https://www.fugger.de/en/history/just-how-rich-was-jakob-fugger-really",
+  "https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p25",
+  "https://www.fugger.de/en/history/history-of-the-fugger-family-since-1367"
+ ]
+}

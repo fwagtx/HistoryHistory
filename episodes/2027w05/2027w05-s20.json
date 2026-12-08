@@ -1,0 +1,268 @@
+{
+ "id": "2027w05-s20",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "The First Woman to Win at the Olympics Never Raced",
+ "hook": "SHE WON WITHOUT RACING",
+ "topic": "Kyniska of Sparta",
+ "music": "playful",
+ "cast": {
+  "kyniska": {
+   "skin": "light",
+   "hair": "long",
+   "hairColor": "#3A2A1E",
+   "outfit": "dress",
+   "color": "#8A2A3A",
+   "hat": "tiara",
+   "name": "Kyniska of Sparta"
+  },
+  "driver": {
+   "preset": "greek",
+   "hair": "curly",
+   "hairColor": "#2A1E16",
+   "outfit": "tunic",
+   "color": "#C9A240",
+   "name": "Chariot driver"
+  }
+ },
+ "voices": {
+  "kyniska": "bf_emma",
+  "driver": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The first woman to win at the Olympics never ran, jumped or even drove.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "kyniska",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In ancient Greece, women weren't allowed to compete at the Olympics.",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "driver",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.8,
+      "s": 0.5
+     },
+     {
+      "k": "sign",
+      "x": 0.15,
+      "s": 0.35,
+      "text": "MEN ONLY"
+     }
+    ],
+    "place": "Olympia, Greece · 396 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But in the chariot race, the winner was the owner of the horses, not the driver.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "objects": [
+     {
+      "k": "chariot",
+      "x": 0.5,
+      "s": 0.6,
+      "move": [
+       0.15,
+       0.8
+      ]
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "stickers": [
+     {
+      "text": "OWNER WINS",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Kyniska was a rich princess of Sparta, a tough Greek city, and she raised horses.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "kyniska",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "place": "Sparta, Greece · 396 BC",
+    "tag": {
+     "id": "kyniska",
+     "text": "Kyniska, princess of Sparta"
+    }
+   }
+  },
+  {
+   "who": "kyniska",
+   "say": "Take my horses to Olympia. And win.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "kyniska",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "driver",
+      "x": 0.68,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "kyniska"
+   }
+  },
+  {
+   "who": "driver",
+   "say": "Yes, Your Highness!",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "driver",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chariot",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "cam": "close",
+    "focus": "driver"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 396 BC, her horses won the four-horse chariot race. Then they won again four years later.",
+   "show": {
+    "k": "card",
+    "label": "Olympic wins for Kyniska's horses",
+    "big": "2",
+    "sub": "396 BC and 392 BC",
+    "cast": [
+     {
+      "id": "kyniska",
+      "x": 0.75,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So Kyniska became the first woman to win at the Olympics, and she put up a statue at Olympia to celebrate.",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "kyniska",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "kyniska",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Women couldn't compete at the ancient Olympics. Kyniska won anyway.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #sparta #olympics #womeninhistory #historytok",
+ "youtube_title": "The First Woman to Win at the Olympics Never Raced #shorts",
+ "tags": [
+  "kyniska",
+  "cynisca",
+  "ancient olympics",
+  "sparta",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cynisca",
+  "https://www.worldhistory.org/Cynisca_of_Sparta/",
+  "https://www.open.edu/openlearn/history-the-arts/world-changing-women-cynisca",
+  "https://en.wikipedia.org/wiki/Statues_of_Cynisca"
+ ]
+}

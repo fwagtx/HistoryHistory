@@ -1,0 +1,265 @@
+{
+ "id": "2027w05-s17",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "Police Won Every Olympic Tug-of-War Medal in 1908",
+ "hook": "POLICE WON TUG-OF-WAR",
+ "topic": "Olympic Tug-of-War",
+ "music": "playful",
+ "cast": {
+  "cop": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A5A3A",
+   "stache": "handlebar",
+   "outfit": "uniform",
+   "color": "#1E2A4A",
+   "hat": "cap",
+   "hatColor": "#1E2A4A",
+   "name": "Liverpool policeman"
+  },
+  "usman": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#5A4632",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "hat": "straw",
+   "hatColor": "#E8D8B0",
+   "tie": true,
+   "name": "American team official"
+  }
+ },
+ "voices": {
+  "cop": "bm_lewis",
+  "usman": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Tug-of-war was once an Olympic sport, and in 1908, police officers won every medal.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "smug"
+     },
+     {
+      "id": "usman",
+      "x": 0.7,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.5,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TUG-OF-WAR",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was held at five Games, from 1900 to 1920.",
+   "show": {
+    "k": "card",
+    "label": "Olympic Games with tug-of-war",
+    "big": "5",
+    "sub": "1900 to 1920",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.75,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1908, the Games were in London, and Britain entered three teams. All three were policemen.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.4,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "place": "London, England · 1908",
+    "tag": {
+     "id": "cop",
+     "text": "Liverpool police team"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The American team's first pull was against the Liverpool police. Liverpool won it easily.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "smug"
+     },
+     {
+      "id": "usman",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ]
+   }
+  },
+  {
+   "who": "usman",
+   "say": "Those boots are illegal! They've got iron on the heels!",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "usman",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "usman"
+   }
+  },
+  {
+   "who": "cop",
+   "say": "They're our normal work boots, mate. We'll pull barefoot if you like.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "cop"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Americans said no, and quit.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "usman",
+      "x": 0.4,
+      "pose": "walk",
+      "mood": "angry",
+      "exit": "left",
+      "exitAt": 1.5
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "EXIT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "British police teams took gold, silver and bronze. And after 1920, tug-of-war left the Olympics for good.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "cop",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Tug-of-war was an Olympic sport, and police teams swept it in 1908.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #tugofwar #funnyhistory #historytok",
+ "youtube_title": "Police Won Every Olympic Tug-of-War Medal in 1908 #shorts",
+ "tags": [
+  "tug of war",
+  "1908 olympics",
+  "london olympics",
+  "olympics",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics",
+  "https://www.olympedia.org/editions/5/sports/TOW",
+  "https://www.britannica.com/one-good-fact/why-was-a-tug-of-war-team-suspected-of-cheating-at-the-olympics",
+  "https://en.wikipedia.org/wiki/Tug_of_war_at_the_Olympics"
+ ]
+}

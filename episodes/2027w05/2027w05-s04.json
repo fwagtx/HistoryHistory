@@ -1,0 +1,303 @@
+{
+ "id": "2027w05-s04",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "Thrown Out a Castle Window, and They Survived",
+ "hook": "THROWN OUT A WINDOW",
+ "topic": "Defenestration of Prague",
+ "youtube_title": "Thrown Out a Castle Window, and They Survived #shorts",
+ "music": "playful",
+ "tags": [
+  "defenestration of prague",
+  "prague castle",
+  "thirty years war",
+  "holy roman empire",
+  "history shorts"
+ ],
+ "cast": {
+  "rebel": {
+   "outfit": "coat",
+   "color": "#4A6A3A",
+   "hat": "beret",
+   "hatColor": "#2A2522",
+   "beard": "goatee",
+   "hairColor": "#2A1E16",
+   "skin": "light",
+   "hold": "sword"
+  },
+  "martinic": {
+   "outfit": "coat",
+   "color": "#6A2A4A",
+   "stache": "handlebar",
+   "beard": "goatee",
+   "hairColor": "#3A2A1E",
+   "skin": "light",
+   "name": "Jaroslav Martinic"
+  },
+  "slavata": {
+   "outfit": "coat",
+   "color": "#2A3A6A",
+   "beard": "goatee",
+   "hairColor": "#6A4A2A",
+   "skin": "light",
+   "name": "Vilém Slavata"
+  }
+ },
+ "voices": {
+  "rebel": "am_eric",
+  "martinic": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1618, three men were thrown out of a castle window, and all three survived.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "martinic",
+      "x": 0.45,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "place": "Prague Castle · 23 May 1618",
+    "cam": "shake",
+    "stickers": [
+     {
+      "text": "ALL 3 SURVIVED",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Prague was in Bohemia, part of the Holy Roman Empire. Protestant nobles there were furious at their Catholic rulers.",
+   "show": {
+    "k": "map",
+    "lon": 14.4,
+    "lat": 50.1,
+    "z0": 2.2,
+    "z1": 3.0,
+    "date": "1618",
+    "labels": [
+     [
+      "Prague",
+      14.42,
+      50.09,
+      0
+     ],
+     [
+      "Vienna",
+      16.37,
+      48.21,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They believed royal officials were breaking promises about religious freedom.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "rebel",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "angry"
+     },
+     {
+      "id": "rebel",
+      "x": 0.55,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "rebel",
+   "say": "You broke our agreement!",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "rebel",
+      "x": 0.28,
+      "pose": "point",
+      "mood": "shout"
+     },
+     {
+      "id": "martinic",
+      "x": 0.68,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.9,
+      "s": 0.3
+     }
+    ],
+    "tag": {
+     "id": "martinic",
+     "text": "Jaroslav Martinic, royal official"
+    },
+    "cam": "close"
+   }
+  },
+  {
+   "who": "martinic",
+   "say": "Wait. Why are you opening the window?"
+  },
+  {
+   "who": "N",
+   "say": "Out went two officials and their secretary, a fall of around seventeen to twenty-one metres.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "slavata",
+      "x": 0.45,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "slavata",
+     "text": "Vilém Slavata, royal official"
+    },
+    "stickers": [
+     {
+      "text": "17–21 M",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Catholics said angels saved them. Protestants said they landed on a pile of dung.",
+   "show": {
+    "k": "compare",
+    "bg": "castle",
+    "left": {
+     "label": "ANGELS?",
+     "cast": [
+      {
+       "id": "martinic",
+       "x": 0.5,
+       "pose": "cheer",
+       "mood": "happy"
+      }
+     ]
+    },
+    "right": {
+     "label": "DUNG?",
+     "cast": [
+      {
+       "id": "slavata",
+       "x": 0.5,
+       "pose": "facepalm",
+       "mood": "sad"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Either way, the revolt grew into the Thirty Years' War, one of the deadliest wars in European history.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "rebel",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "stickers": [
+     {
+      "text": "1618–1648",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "martinic",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "slavata",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Thrown from a castle window. All three walked away.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #prague #thirtyyearswar #historytok #czech",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+  "https://britannica.com/event/Defenestration-of-Prague-1618",
+  "https://origins.osu.edu/milestones/may-2018-out-window-religion-politics-and-defenestration-prague",
+  "https://english.radio.cz/node/8159929"
+ ]
+}

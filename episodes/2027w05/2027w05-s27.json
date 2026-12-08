@@ -1,0 +1,240 @@
+{
+ "id": "2027w05-s27",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "The Prince Nicknamed 'Rich' Who Kept Borrowing",
+ "hook": "'RICH' BUT BROKE",
+ "topic": "Sigismund of Tyrol",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "sigismund": {
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#2A4A3A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#6A4A2A",
+   "skin": "light",
+   "name": "Archduke Sigismund of Tyrol"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "sigismund": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A prince nicknamed rich in coin kept running out of money.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "sigismund",
+      "x": 0.4,
+      "mood": "scared",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "EMPTY"
+     }
+    ],
+    "place": "Innsbruck, Tyrol · 1487",
+    "tag": {
+     "id": "sigismund",
+     "text": "Archduke Sigismund of Tyrol"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Archduke Sigismund ruled Tyrol, a mountain land in the Alps with rich silver mines.",
+   "show": {
+    "k": "map",
+    "lon": 11.4,
+    "lat": 47.25,
+    "z0": 3.2,
+    "z1": 3.5,
+    "date": "1487",
+    "labels": [
+     [
+      "Innsbruck",
+      11.39,
+      47.27,
+      14
+     ],
+     [
+      "Schwaz mines",
+      11.71,
+      47.35,
+      14
+     ],
+     [
+      "Hall mint",
+      11.5,
+      47.28,
+      -14
+     ]
+    ],
+    "areas": [
+     [
+      11.71,
+      47.35,
+      0.25,
+      "rgba(180,180,190,.6)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His mint at Hall made big silver coins, early ancestors of the thaler, which later gave us the word dollar.",
+   "show": {
+    "k": "card",
+    "label": "Hall mint, Tyrol",
+    "big": "BIG SILVER COINS",
+    "sub": "ancestors of the thaler, and the word 'dollar'"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But he spent faster than he minted. So in 1487, he borrowed from a young banker, Jakob Fugger.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "sigismund",
+      "x": 0.3,
+      "mood": "sad"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "sigismund",
+   "say": "Lend me money, and you get my silver."
+  },
+  {
+   "who": "jakob",
+   "say": "Deal. Until you pay me back.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.5,
+      "mood": "happy"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The loan was twenty-three thousand six hundred twenty-seven florins, backed by Schwaz silver.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.55,
+      "s": 0.6
+     },
+     {
+      "k": "cart",
+      "x": 0.8,
+      "s": 0.5,
+      "load": "gold",
+      "label": "SILVER"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "23,627 FLORINS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Schwaz · 1488"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1490, under pressure from his nobles, Sigismund handed Tyrol to his relative Maximilian. Fugger's silver deals kept growing."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "sigismund",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "His nickname meant 'rich in coin.' He still needed a loan.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #tyrol #jakobfugger #moneyhistory #historytok",
+ "youtube_title": "The Prince Nicknamed 'Rich' Who Kept Borrowing #shorts",
+ "tags": [
+  "sigismund of tyrol",
+  "jakob fugger",
+  "schwaz silver",
+  "thaler",
+  "history shorts"
+ ],
+ "sources": [
+  "https://coinsweekly.com/?p=60153",
+  "https://coingallery.de/KarlV/Sigismund_E.htm",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jakob-fugger",
+  "https://www.habsburger.net/en/chapter/sponsored-fugger-trading-houses-financial-backers",
+  "https://en.wikipedia.org/wiki/Jakob_Fugger"
+ ]
+}

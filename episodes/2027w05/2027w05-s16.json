@@ -1,0 +1,299 @@
+{
+ "id": "2027w05-s16",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "The Olympics' Founder Secretly Won Gold for a Poem",
+ "hook": "HE WON GOLD FOR A POEM",
+ "topic": "Pierre de Coubertin",
+ "music": "playful",
+ "cast": {
+  "coubertin": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#2A1E16",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#2A2A34",
+   "tie": true,
+   "name": "Pierre de Coubertin"
+  },
+  "juror": {
+   "preset": "noble",
+   "beard": "full",
+   "hairColor": "#D8D4CC",
+   "glasses": "round",
+   "name": "Art judge"
+  }
+ },
+ "voices": {
+  "coubertin": "am_eric",
+  "juror": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The man who started the modern Olympics secretly won an Olympic gold medal. For a poem.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "POEM"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "From 1912 to 1948, the Olympics gave real medals for art.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.25,
+      "s": 0.45
+     },
+     {
+      "k": "statue",
+      "x": 0.72,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1912–1948",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The idea came from Pierre de Coubertin, the French baron who founded the modern Games.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "france"
+     }
+    ],
+    "place": "Paris, France · 1912",
+    "tag": {
+     "id": "coubertin",
+     "text": "Pierre de Coubertin"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1912, the Games were in Stockholm, Sweden. He sent in a poem called Ode to Sport.",
+   "show": {
+    "k": "map",
+    "lon": 10.0,
+    "lat": 54.0,
+    "z0": 1.6,
+    "z1": 2.0,
+    "date": "1912",
+    "labels": [
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ],
+     [
+      "STOCKHOLM",
+      18.07,
+      59.33,
+      0
+     ]
+    ],
+    "route": [
+     [
+      2.35,
+      48.85
+     ],
+     [
+      9.0,
+      54.5
+     ],
+     [
+      18.07,
+      59.33
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But he signed it with two fake names: Georges Hohrod and Martin Eschbach.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HOHROD",
+      "at": 1.0,
+      "color": "#B8502A"
+     },
+     {
+      "text": "ESCHBACH",
+      "at": 2.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "juror",
+   "say": "Magnificent poem, Monsieur Hohrod! Gold medal!",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "juror",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "medal"
+     },
+     {
+      "id": "coubertin",
+      "x": 0.7,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.35,
+      "flag": "sweden"
+     }
+    ],
+    "place": "Stockholm, Sweden · 1912"
+   }
+  },
+  {
+   "who": "coubertin",
+   "say": "Merci. I'll be sure to tell him.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "coubertin"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So the boss of the Olympics won gold at his own Olympics, and the judges didn't know it was him.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "coubertin",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The founder of the Olympics won gold for a poem under two fake names.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #poetry #funnyhistory #historytok",
+ "youtube_title": "The Olympics' Founder Secretly Won Gold for a Poem #shorts",
+ "tags": [
+  "pierre de coubertin",
+  "olympic art competitions",
+  "1912 olympics",
+  "ode to sport",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics",
+  "https://www.olympedia.org/results/920001",
+  "https://www.smithsonianmag.com/arts-culture/when-the-olympics-gave-out-medals-for-art-6878965/",
+  "https://www.smithsonianmag.com/history/poetry-was-an-official-olympic-event-for-nearly-40-years-what-happened-180984838/"
+ ]
+}

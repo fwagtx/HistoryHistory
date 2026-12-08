@@ -1,0 +1,270 @@
+{
+ "id": "2027w05-s21",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "This Olympic Marathon Took 54 Years",
+ "hook": "54 YEARS TO FINISH",
+ "topic": "Shizo Kanakuri",
+ "music": "playful",
+ "cast": {
+  "kanakuri": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "stache": "thin",
+   "outfit": "tunic",
+   "color": "#F2F2EE",
+   "name": "Shizo Kanakuri"
+  },
+  "kanaold": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#D8D4CC",
+   "outfit": "suit",
+   "color": "#3A3A44",
+   "tie": true,
+   "name": "Shizo Kanakuri, age 75"
+  },
+  "official": {
+   "preset": "businessman",
+   "hat": "bowler",
+   "stache": "brush",
+   "hairColor": "#4A3A2A",
+   "name": "Race official"
+  }
+ },
+ "voices": {
+  "kanaold": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One Olympic marathon runner took fifty-four years to cross the finish line.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "kanaold",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "stickers": [
+     {
+      "text": "54 YEARS",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Shizo Kanakuri was one of Japan's first two Olympic athletes, at the 1912 Games.",
+   "show": {
+    "k": "scene",
+    "bg": "japan",
+    "cast": [
+     {
+      "id": "kanakuri",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "japan"
+     }
+    ],
+    "place": "Japan · 1912",
+    "tag": {
+     "id": "kanakuri",
+     "text": "Shizo Kanakuri"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "After an eighteen-day trip by ship and train, he reached Stockholm, Sweden.",
+   "show": {
+    "k": "map",
+    "lon": 18.0,
+    "lat": 59.0,
+    "z0": 2.0,
+    "z1": 2.6,
+    "date": "1912",
+    "labels": [
+     [
+      "STOCKHOLM",
+      18.07,
+      59.33,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Race day was super hot. He got sick, and a local family invited him in to rest.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "kanakuri",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Near Stockholm · July 14, 1912"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Embarrassed, he went home without telling officials.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "kanakuri",
+      "x": 0.3,
+      "pose": "walk",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.68,
+      "s": 0.5,
+      "flag": "japan"
+     }
+    ]
+   }
+  },
+  {
+   "who": "official",
+   "say": "Has anyone seen the runner from Japan?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "official",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "MISSING?"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1967, Swedish TV found him and invited him back. At seventy-five, he jogged to the finish.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "kanaold",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "sweden"
+     }
+    ],
+    "place": "Stockholm · March 20, 1967"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Final time: fifty-four years, eight months and six days. A Guinness world record.",
+   "show": {
+    "k": "card",
+    "label": "Kanakuri's marathon time",
+    "big": "54 YEARS",
+    "sub": "8 months, 6 days, 5 hours, 32 minutes",
+    "cast": [
+     {
+      "id": "kanaold",
+      "x": 0.75,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "kanaold",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He quit the 1912 Olympic marathon and came back 54 years later to finish it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #japan #marathon #historytok",
+ "youtube_title": "This Olympic Marathon Took 54 Years #shorts",
+ "tags": [
+  "shizo kanakuri",
+  "olympic marathon",
+  "1912 olympics",
+  "stockholm",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Shizo_Kanakuri",
+  "https://www.guinnessworldrecords.com/world-records/585341-longest-time-to-complete-a-marathon",
+  "https://www.olympedia.org/athletes/72486",
+  "https://www.mentalfloss.com/article/647661/shizo-kanakuri-father-japanese-marathon",
+  "https://en.wikipedia.org/wiki/Japan_at_the_1912_Summer_Olympics"
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "2027w05-s34",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "The Richest Banker's Family Began With a Weaver",
+ "hook": "IT STARTED WITH A WEAVER",
+ "topic": "Fugger family",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "hans": {
+   "preset": "peasant",
+   "beard": "full",
+   "name": "Hans Fugger"
+  },
+  "clerk": {
+   "preset": "merchant",
+   "name": "Fugger clerk"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "clerk": "am_echo",
+  "hans": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of the richest families in European history started with a weaver walking into town.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "hans",
+      "x": 0.3,
+      "walk": [
+       0.15,
+       0.45
+      ],
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Near Augsburg · 1367",
+    "tag": {
+     "id": "hans",
+     "text": "Hans Fugger, weaver"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1367, Hans Fugger left the village of Graben and moved to Augsburg, a trading city.",
+   "show": {
+    "k": "map",
+    "lon": 10.85,
+    "lat": 48.3,
+    "z0": 2.8,
+    "z1": 3.1,
+    "date": "1367",
+    "labels": [
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ],
+     [
+      "Graben",
+      10.8,
+      48.19,
+      14
+     ]
+    ],
+    "route": [
+     [
+      10.8,
+      48.19
+     ],
+     [
+      10.85,
+      48.28
+     ],
+     [
+      10.9,
+      48.37
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The city's tax book noted it in two Latin words: Fugger has arrived.",
+   "show": {
+    "k": "card",
+    "label": "Augsburg tax book, 1367",
+    "big": "FUGGER HAS ARRIVED",
+    "sub": "translated from Latin"
+   }
+  },
+  {
+   "who": "clerk",
+   "say": "Name?",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.32,
+      "hold": "book"
+     },
+     {
+      "id": "hans",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.12,
+      "s": 0.35
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "hans",
+   "say": "Fugger. Weaver. Remember the name."
+  },
+  {
+   "who": "N",
+   "say": "Hans wove and sold cloth, his sons traded it, and the business kept growing.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "hans",
+      "x": 0.35,
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "CLOTH"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His grandson, Jakob Fugger, lent money to emperors and helped pay for Charles the Fifth's election.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "hold": "moneybag",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.72,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger, grandson"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "All from one weaver who decided to move to the big city."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "hans",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "jakob",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "It started with a weaver walking into town in 1367.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #fugger #augsburg #moneyhistory #historytok",
+ "youtube_title": "The Richest Banker's Family Began With a Weaver #shorts",
+ "tags": [
+  "fugger family",
+  "hans fugger",
+  "augsburg",
+  "1367",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.fugger.de/en/history/history-of-the-fugger-family-since-1367",
+  "https://en.wikipedia.org/wiki/Fugger_family",
+  "https://muse.jhu.edu/book/14735",
+  "https://www.britannica.com/money/Fugger-family"
+ ]
+}

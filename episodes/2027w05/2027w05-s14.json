@@ -1,0 +1,286 @@
+{
+ "id": "2027w05-s14",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "He Won Olympic Gold on Rat Poison",
+ "hook": "RAT POISON TO WIN",
+ "topic": "Thomas Hicks",
+ "music": "playful",
+ "cast": {
+  "hicks": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#2A1E16",
+   "outfit": "tunic",
+   "color": "#F2F2EE",
+   "name": "Thomas Hicks"
+  },
+  "lucas": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#6A5A48",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#3A3A44",
+   "hat": "bowler",
+   "hatColor": "#2A2A2A",
+   "tie": true,
+   "name": "Charles Lucas"
+  }
+ },
+ "voices": {
+  "hicks": "am_echo",
+  "lucas": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1904, a man won Olympic gold after his helpers gave him rat poison.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "hicks",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "RAT POISON?!",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Thomas Hicks, an American runner, was leading the Olympic marathon in St. Louis.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "hicks",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "place": "St. Louis, USA · August 30, 1904",
+    "tag": {
+     "id": "hicks",
+     "text": "Thomas Hicks"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "But it was ninety degrees and super dusty, and he was fading fast.",
+   "show": {
+    "k": "map",
+    "lon": -88.0,
+    "lat": 33.0,
+    "z0": 1.4,
+    "z1": 1.8,
+    "date": "1904",
+    "labels": [
+     [
+      "ST. LOUIS",
+      -90.2,
+      38.63,
+      0
+     ],
+     [
+      "MISSOURI",
+      -92.5,
+      38.4,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -90.2,
+      38.63,
+      1.2,
+      "rgba(200,60,40,0.35)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So his helpers gave him strychnine, a rat poison thought to perk you up in tiny doses.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "lucas",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "bottle"
+     },
+     {
+      "id": "hicks",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "car",
+      "x": 0.9,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "STRYCHNINE",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "hicks",
+   "say": "Please. I just want to lie down.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "hicks",
+      "x": 0.45,
+      "pose": "scared",
+      "mood": "sad"
+     }
+    ],
+    "cam": "close",
+    "focus": "hicks"
+   }
+  },
+  {
+   "who": "lucas",
+   "say": "No lying down! Have some brandy. And more strychnine.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "lucas",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "bottle"
+     }
+    ],
+    "cam": "close",
+    "focus": "lucas"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Hicks started seeing things, and helpers practically carried him over the line.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "lucas",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "scared"
+     },
+     {
+      "id": "hicks",
+      "x": 0.6,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ],
+    "cam": "shake"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He won gold. Back then, the Olympics had no rules against drugs. Today, he'd be banned on the spot.",
+   "show": {
+    "k": "card",
+    "label": "Rules against drugs in 1904",
+    "big": "0",
+    "sub": "St. Louis Olympics",
+    "cast": [
+     {
+      "id": "hicks",
+      "x": 0.75,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "hicks",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "His coaches gave him rat poison and brandy. He won Olympic gold.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #marathon #weirdhistory #historytok",
+ "youtube_title": "He Won Olympic Gold on Rat Poison #shorts",
+ "tags": [
+  "thomas hicks",
+  "1904 olympic marathon",
+  "strychnine",
+  "olympics",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+  "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/",
+  "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
+  "https://en.wikipedia.org/wiki/Thomas_Hicks_(athlete)",
+  "https://www.popsci.com/health/olympic-runner-rat-poison-thomas-hicks/"
+ ]
+}

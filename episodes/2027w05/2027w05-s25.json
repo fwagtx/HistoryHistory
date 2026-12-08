@@ -1,0 +1,245 @@
+{
+ "id": "2027w05-s25",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "The Bank Loan Behind the Indulgence Sales",
+ "hook": "A LOAN BEHIND IT",
+ "topic": "Jakob Fugger",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "albrecht": {
+   "hat": "mitre",
+   "outfit": "robe",
+   "color": "#8A2A2A",
+   "color2": "#D4A52A",
+   "hair": "short",
+   "hairColor": "#5A3A22",
+   "skin": "light",
+   "name": "Albrecht of Brandenburg"
+  },
+  "luther": {
+   "preset": "monk",
+   "name": "Martin Luther"
+  },
+  "clerk": {
+   "preset": "merchant",
+   "name": "Fugger clerk"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "albrecht": "am_puck",
+  "clerk": "am_echo",
+  "luther": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1517, a famous church fundraiser in Germany was also paying off a bank loan.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.35,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.62,
+      "s": 0.45
+     },
+     {
+      "k": "scrollbig",
+      "x": 0.82,
+      "s": 0.4,
+      "text": "LOAN"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1517",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ],
+    "place": "Holy Roman Empire · 1517"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Albrecht of Brandenburg, a young archbishop, wanted a third top church job, in Mainz.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "albrecht",
+      "x": 0.45,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.78,
+      "s": 0.6
+     }
+    ],
+    "tag": {
+     "id": "albrecht",
+     "text": "Albrecht of Brandenburg"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Pope's permission cost huge fees, so he borrowed from Jakob Fugger, Europe's top banker.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "albrecht",
+      "x": 0.3
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "hold": "moneybag",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "albrecht",
+   "say": "I'll pay you back. Promise."
+  },
+  {
+   "who": "jakob",
+   "say": "With what, exactly?",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.5,
+      "mood": "smug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "With indulgences: church papers that, Catholics were taught, reduced punishment for sins after death.",
+   "show": {
+    "k": "card",
+    "label": "How the money was split",
+    "big": "HALF AND HALF",
+    "sub": "Albrecht's debts · Saint Peter's in Rome"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Half the money went to repay Fugger, half to Rome to rebuild Saint Peter's Basilica."
+  },
+  {
+   "who": "N",
+   "say": "A monk named Martin Luther objected to how indulgences were sold, and wrote his ninety-five theses.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "luther",
+      "x": 0.4,
+      "hold": "pen",
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "95 THESES"
+     }
+    ],
+    "place": "Wittenberg · 1517",
+    "tag": {
+     "id": "luther",
+     "text": "Martin Luther"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So a bank loan sat quietly behind one of the biggest debates in history."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "albrecht",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A famous church fundraiser was also paying off a bank loan.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #jakobfugger #reformation #moneyhistory #historytok",
+ "youtube_title": "The Bank Loan Behind the Indulgence Sales #shorts",
+ "tags": [
+  "jakob fugger",
+  "albrecht of brandenburg",
+  "indulgences",
+  "reformation",
+  "history shorts"
+ ],
+ "sources": [
+  "https://britannica.com/biography/Albert-German-cardinal-margrave-of-Brandenburg-and-elector-of-Mainz",
+  "https://en.wikipedia.org/wiki/Albert_of_Brandenburg",
+  "https://en.wikipedia.org/wiki/Jakob_Fugger",
+  "https://theconversation.com/the-man-who-gave-us-the-reformation-and-it-wasnt-martin-luther-85196",
+  "https://www.britannica.com/biography/Martin-Luther/The-indulgences-controversy"
+ ]
+}

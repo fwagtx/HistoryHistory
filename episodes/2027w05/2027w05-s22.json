@@ -1,0 +1,290 @@
+{
+ "id": "2027w05-s22",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "He Finished First but Lost Olympic Gold for Getting Help",
+ "hook": "HELPED, THEN DISQUALIFIED",
+ "topic": "Dorando Pietri",
+ "music": "playful",
+ "cast": {
+  "pietri": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "stache": "handlebar",
+   "outfit": "tunic",
+   "color": "#F2F2EE",
+   "name": "Dorando Pietri"
+  },
+  "steward": {
+   "preset": "businessman",
+   "hat": "bowler",
+   "stache": "walrus",
+   "hairColor": "#6A5A48",
+   "name": "Race official"
+  },
+  "alexandra": {
+   "preset": "queen",
+   "name": "Queen Alexandra"
+  }
+ },
+ "voices": {
+  "steward": "bm_george",
+  "pietri": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1908, the first man across the Olympic marathon finish line lost, because he got help.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "steward",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "scared"
+     },
+     {
+      "id": "pietri",
+      "x": 0.6,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Dorando Pietri, a small Italian runner, was leading the Olympic marathon in London.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "pietri",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "italy_kingdom"
+     }
+    ],
+    "place": "London, England · July 24, 1908",
+    "tag": {
+     "id": "pietri",
+     "text": "Dorando Pietri"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the stadium, he was so exhausted he ran the wrong way and fell.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "pietri",
+      "x": 0.45,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "cam": "shake",
+    "stickers": [
+     {
+      "text": "WRONG WAY",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "steward",
+   "say": "Up you get, lad! The finish is this way!",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "steward",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "shock"
+     },
+     {
+      "id": "pietri",
+      "x": 0.68,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.15,
+      "s": 0.35,
+      "text": "FINISH"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Officials helped him to his feet and guided him over the finish line.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "steward",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "happy"
+     },
+     {
+      "id": "pietri",
+      "x": 0.55,
+      "pose": "walk",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But getting help wasn't allowed. The American team protested, and Pietri was disqualified.",
+   "show": {
+    "k": "card",
+    "label": "Pietri's official result",
+    "big": "DQ",
+    "sub": "disqualified for getting help",
+    "cast": [
+     {
+      "id": "pietri",
+      "x": 0.75,
+      "mood": "sad",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The crowd loved him anyway. The next day, Queen Alexandra gave him a special gilded silver cup.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "alexandra",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "goblet"
+     },
+     {
+      "id": "pietri",
+      "x": 0.68,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.35,
+      "flag": "uk"
+     }
+    ],
+    "tag": {
+     "id": "alexandra",
+     "text": "Queen Alexandra"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He lost the gold, but became a worldwide celebrity.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "pietri",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "goblet"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "DORANDO!"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "pietri",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He crossed the line first, but helpers cost him Olympic gold.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #marathon #italy #historytok",
+ "youtube_title": "He Finished First but Lost Olympic Gold for Getting Help #shorts",
+ "tags": [
+  "dorando pietri",
+  "1908 olympics",
+  "olympic marathon",
+  "london olympics",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dorando_Pietri",
+  "https://en.wikipedia.org/wiki/Athletics_at_the_1908_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+  "https://www.britannica.com/biography/1908-Olympic-Games-Falling-at-the-Finish-1367949",
+  "https://olympics.com/en/news/marathon-man-pietri-wins-hearts-but-no-gold"
+ ]
+}

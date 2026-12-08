@@ -1,0 +1,255 @@
+{
+ "id": "2027w05-s28",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "Europe's Richest Banker Was Meant for the Church",
+ "hook": "MEANT FOR THE CHURCH",
+ "topic": "Jakob Fugger",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "leo": {
+   "preset": "pope",
+   "name": "Pope Leo X"
+  },
+  "barbara": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#3A2A4A",
+   "name": "Barbara Fugger"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "barbara": "bf_alice",
+  "leo": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of the richest bankers in history was supposed to work for the church.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "s": 0.85,
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "place": "Augsburg · 1470s",
+    "tag": {
+     "id": "jakob",
+     "text": "young Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Jakob Fugger was born in Augsburg in 1459, the youngest son of a merchant family.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "barbara",
+      "x": 0.35
+     },
+     {
+      "id": "jakob",
+      "x": 0.62,
+      "s": 0.8,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.85,
+      "s": 0.35,
+      "label": "CLOTH"
+     }
+    ],
+    "tag": {
+     "id": "barbara",
+     "text": "his mother, Barbara"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Families often sent younger sons into the church. Older accounts say he even got a church post, though newer research questions that.",
+   "show": {
+    "k": "card",
+    "label": "The plan for Jakob",
+    "big": "THE CHURCH",
+    "sub": "the usual path for a youngest son"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But by about age fourteen, the family business needed him."
+  },
+  {
+   "who": "barbara",
+   "say": "Jakob, put down the prayer book. We need you in Venice.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "barbara",
+      "x": 0.3,
+      "pose": "point"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "s": 0.85,
+      "mood": "shock",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Venice? I'm on my way!"
+  },
+  {
+   "who": "N",
+   "say": "In Venice he learned trade and careful bookkeeping, and he turned out to be brilliant at it.",
+   "show": {
+    "k": "map",
+    "lon": 11.6,
+    "lat": 46.9,
+    "z0": 2.3,
+    "z1": 2.6,
+    "date": "1473",
+    "labels": [
+     [
+      "Augsburg",
+      10.9,
+      48.37,
+      14
+     ],
+     [
+      "Venice",
+      12.33,
+      45.44,
+      14
+     ]
+    ],
+    "route": [
+     [
+      10.9,
+      48.37
+     ],
+     [
+      11.39,
+      47.27
+     ],
+     [
+      11.6,
+      46.5
+     ],
+     [
+      12.33,
+      45.44
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So instead of serving popes, he ended up lending them money.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "leo",
+      "x": 0.35
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "hold": "moneybag",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "barbara",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The plan was the church. He ended up lending to popes instead.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #jakobfugger #renaissance #venice #historytok",
+ "youtube_title": "Europe's Richest Banker Was Meant for the Church #shorts",
+ "tags": [
+  "jakob fugger",
+  "venice",
+  "augsburg",
+  "renaissance",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jakob_Fugger",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jakob-fugger",
+  "https://www.deutsche-biographie.de/118694022.html",
+  "https://www.britannica.com/biography/Jakob-Fugger-II-the-Rich"
+ ]
+}

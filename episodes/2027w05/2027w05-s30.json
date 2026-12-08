@@ -1,0 +1,249 @@
+{
+ "id": "2027w05-s30",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "The Banker Who Nearly Cornered Europe's Copper",
+ "hook": "HE CORNERED COPPER",
+ "topic": "Jakob Fugger",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "thurzo": {
+   "preset": "merchant",
+   "beard": "full",
+   "hat": "beret",
+   "hatColor": "#3A2A1A",
+   "name": "Johann Thurzo"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "thurzo": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Around 1500, one banker came close to controlling Europe's copper.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.65,
+      "s": 0.45
+     },
+     {
+      "k": "crate",
+      "x": 0.85,
+      "s": 0.35,
+      "label": "COPPER"
+     }
+    ],
+    "place": "Holy Roman Empire · 1500",
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Copper was the metal for cannons, church bells, pots and coins. Everybody needed it."
+  },
+  {
+   "who": "N",
+   "say": "Jakob Fugger, a banker from Augsburg, teamed up with a mining expert, Johann Thurzo.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "thurzo",
+      "x": 0.3,
+      "pose": "point"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "place": "Neusohl, Hungary · 1495",
+    "tag": {
+     "id": "thurzo",
+     "text": "Johann Thurzo"
+    }
+   }
+  },
+  {
+   "who": "thurzo",
+   "say": "I know how to pump the water out of these mines."
+  },
+  {
+   "who": "jakob",
+   "say": "And I know how to sell what comes out."
+  },
+  {
+   "who": "N",
+   "say": "Around 1495 they ran copper mines at Neusohl, today Banská Bystrica in Slovakia.",
+   "show": {
+    "k": "map",
+    "lon": 9,
+    "lat": 47.5,
+    "z0": 1.2,
+    "z1": 1.35,
+    "date": "1500",
+    "labels": [
+     [
+      "Neusohl",
+      19.15,
+      48.74,
+      14
+     ],
+     [
+      "Antwerp",
+      4.4,
+      51.22,
+      14
+     ],
+     [
+      "Lisbon",
+      -9.14,
+      38.72,
+      14
+     ]
+    ],
+    "route": [
+     [
+      19.15,
+      48.74
+     ],
+     [
+      14.0,
+      50.5
+     ],
+     [
+      8.5,
+      51.5
+     ],
+     [
+      4.4,
+      51.22
+     ],
+     [
+      -2.0,
+      48.5
+     ],
+     [
+      -9.5,
+      43.0
+     ],
+     [
+      -9.14,
+      38.72
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Fugger copper went to Antwerp, then Lisbon, and some sailed on to India.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.6,
+      "s": 0.7,
+      "move": [
+       0.45,
+       0.8
+      ]
+     },
+     {
+      "k": "crate",
+      "x": 0.15,
+      "s": 0.4,
+      "label": "COPPER"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TO INDIA",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ],
+    "place": "Lisbon · 1500s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Add his Tyrol copper, and he had a near monopoly, meaning almost nobody could compete."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "thurzo",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He came close to owning Europe's copper trade.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #jakobfugger #copper #moneyhistory #historytok",
+ "youtube_title": "The Banker Who Nearly Cornered Europe's Copper #shorts",
+ "tags": [
+  "jakob fugger",
+  "copper",
+  "banska bystrica",
+  "thurzo",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jakob_Fugger",
+  "https://en.wikipedia.org/wiki/Thurz%C3%B3_family",
+  "https://en.wikipedia.org/wiki/J%C3%A1nos_Thurz%C3%B3",
+  "https://spectator.sme.sk/c/20016435/mineral-and-political-wealth-of-banska-bystrica-mining-region-has-flown.html",
+  "https://www.britannica.com/money/Fugger-family"
+ ]
+}

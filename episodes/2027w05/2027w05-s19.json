@@ -1,0 +1,266 @@
+{
+ "id": "2027w05-s19",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "A Mom Snuck Into the Ancient Olympics in Disguise",
+ "hook": "SHE SNUCK IN DISGUISED",
+ "topic": "Kallipateira",
+ "music": "playful",
+ "cast": {
+  "kalli": {
+   "preset": "greek",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "outfit": "tunic",
+   "color": "#9A7A52",
+   "hat": "hood",
+   "hatColor": "#7A5A3A",
+   "name": "Kallipateira of Rhodes"
+  },
+  "judge": {
+   "preset": "greek",
+   "beard": "full",
+   "hairColor": "#8A8A88",
+   "outfit": "robe",
+   "color": "#6A3A7A",
+   "name": "Olympic judge"
+  }
+ },
+ "voices": {
+  "kalli": "af_heart",
+  "judge": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In ancient Greece, a mom snuck into the Olympics disguised as a man.",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "kalli",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "place": "Olympia, Greece · about 400 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "At the ancient Olympics, married women weren't even allowed to watch.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "NO WIVES"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Pausanias, a Greek travel writer, tells the story of Kallipateira of Rhodes, whose son was competing.",
+   "show": {
+    "k": "map",
+    "lon": 24.5,
+    "lat": 37.5,
+    "z0": 2.4,
+    "z1": 2.8,
+    "date": "about 400 BC",
+    "labels": [
+     [
+      "OLYMPIA",
+      21.63,
+      37.64,
+      0
+     ],
+     [
+      "RHODES",
+      28.0,
+      36.2,
+      0
+     ]
+    ],
+    "route": [
+     [
+      28.0,
+      36.2
+     ],
+     [
+      24.0,
+      36.6
+     ],
+     [
+      21.63,
+      37.64
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So she dressed as a man and pretended to be his trainer.",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "kalli",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "kalli",
+     "text": "Kallipateira of Rhodes"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "When her son won, she jumped over the trainers' fence, and her disguise came off.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "kalli",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "enter": "drop"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "cam": "shake"
+   }
+  },
+  {
+   "who": "judge",
+   "say": "That trainer is a woman!",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shout"
+     }
+    ],
+    "cam": "close",
+    "focus": "judge"
+   }
+  },
+  {
+   "who": "kalli",
+   "say": "My father, my brothers and my son are all Olympic champions!",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "kalli",
+      "x": 0.45,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "kalli"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The judges let her go. But from then on, trainers had to show up naked, so nobody could pull that trick again.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "NEW RULE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "kalli",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Married women couldn't even watch the ancient Olympics. One mom snuck in anyway.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ancientgreece #olympics #womeninhistory #historytok",
+ "youtube_title": "A Mom Snuck Into the Ancient Olympics in Disguise #shorts",
+ "tags": [
+  "kallipateira",
+  "ancient olympics",
+  "ancient greece",
+  "women in history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kallipateira_of_Rhodes",
+  "https://www.worldhistory.org/article/72/pherenike-the-female-olympic-trainer/",
+  "https://www.penn.museum/sites/olympics/olympicsexism.shtml",
+  "https://en.wikipedia.org/wiki/Diagoras_of_Rhodes"
+ ]
+}

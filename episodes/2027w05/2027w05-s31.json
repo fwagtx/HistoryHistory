@@ -1,0 +1,224 @@
+{
+ "id": "2027w05-s31",
+ "format": "short",
+ "date": "2027-02-05",
+ "slot": "09:00",
+ "title": "An Emperor Sold a County to His Banker",
+ "hook": "EMPEROR SOLD HIS BANKER LAND",
+ "topic": "Maximilian I",
+ "music": "playful",
+ "cast": {
+  "jakob": {
+   "hat": "beret",
+   "hatColor": "#C9A23A",
+   "outfit": "coat",
+   "color": "#2A2A2E",
+   "color2": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "skin": "light",
+   "name": "Jakob Fugger"
+  },
+  "max": {
+   "hat": "beret",
+   "hatColor": "#1E1E22",
+   "outfit": "robe",
+   "color": "#6A2A2A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#8A7A6A",
+   "skin": "light",
+   "name": "Emperor Maximilian I"
+  }
+ },
+ "voices": {
+  "jakob": "bm_lewis",
+  "max": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1507, an emperor sold a chunk of his land to his banker.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "max",
+      "x": 0.35,
+      "mood": "sad"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "place": "Holy Roman Empire · 1507",
+    "tag": {
+     "id": "max",
+     "text": "Maximilian I"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Maximilian the First, from the Habsburg family, loved wars and grand plans, and was almost always broke.",
+   "show": {
+    "k": "flag",
+    "flag": "austria_habsburg",
+    "label": "THE HABSBURGS",
+    "sub": "Maximilian I · 1507",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "His favorite lender was Jakob Fugger, a banker from Augsburg.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.4,
+      "hold": "moneybag",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "jakob",
+     "text": "Jakob Fugger"
+    }
+   }
+  },
+  {
+   "who": "max",
+   "say": "Fugger, I'm short on cash. Again.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "max",
+      "x": 0.3,
+      "mood": "sad"
+     },
+     {
+      "id": "jakob",
+      "x": 0.68
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.1,
+      "s": 0.6,
+      "flag": "austria_habsburg"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "jakob",
+   "say": "Then sell me some land, Your Majesty."
+  },
+  {
+   "who": "N",
+   "say": "So Maximilian sold him the county of Kirchberg and the lordship of Weissenhorn, near Ulm.",
+   "show": {
+    "k": "card",
+    "label": "Kirchberg and Weissenhorn, 1507",
+    "big": "50,000 guilders",
+    "sub": "sold by the emperor to his banker"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1514, Maximilian also made Fugger an imperial count.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.45,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "COUNT FUGGER",
+      "at": 0.8,
+      "color": "#B8862A"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "A weaver's grandson, now a count. Titles were cheap for an emperor. Loans were not."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jakob",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "max",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "An emperor short on cash sold land to his banker.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #habsburgs #jakobfugger #moneyhistory #historytok",
+ "youtube_title": "An Emperor Sold a County to His Banker #shorts",
+ "tags": [
+  "maximilian i",
+  "jakob fugger",
+  "kirchberg",
+  "weissenhorn",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jakob_Fugger",
+  "https://en.wikipedia.org/wiki/Fugger_family",
+  "https://www.deutsche-biographie.de/118694022.html",
+  "https://www.habsburger.net/en/chapter/sponsored-fugger-trading-houses-financial-backers"
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "id": "2027w05-s06",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "How a 1,000-Year-Old Empire Ended",
+ "hook": "A 1,000-YEAR EMPIRE ENDS",
+ "topic": "Holy Roman Empire",
+ "youtube_title": "How a 1,000-Year-Old Empire Ended #shorts",
+ "music": "playful",
+ "tags": [
+  "holy roman empire",
+  "napoleon",
+  "francis ii",
+  "1806",
+  "history shorts"
+ ],
+ "cast": {
+  "francis2": {
+   "outfit": "uniform",
+   "color": "#F2EEE4",
+   "hair": "short",
+   "hairColor": "#5A4A3A",
+   "skin": "light",
+   "name": "Francis II"
+  },
+  "napoleon": {
+   "preset": "napoleon",
+   "name": "Napoleon Bonaparte"
+  },
+  "prince": {
+   "outfit": "robe",
+   "color": "#3A6A3A",
+   "color2": "#E8C25A",
+   "hat": "beret",
+   "hatColor": "#8E2A2A",
+   "beard": "full",
+   "hairColor": "#6A4A2A",
+   "skin": "light"
+  }
+ },
+ "voices": {
+  "francis2": "am_eric",
+  "napoleon": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1806, an empire that had lasted about a thousand years ended with a signature.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "francis2",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "sad",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "place": "Vienna · 6 August 1806",
+    "stickers": [
+     {
+      "text": "1,000 YEARS",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was the Holy Roman Empire, a patchwork of German states, ruled by Francis the Second of Austria.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "francis2",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "austria_habsburg"
+     }
+    ],
+    "tag": {
+     "id": "francis2",
+     "text": "Francis II, Holy Roman Emperor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "But in 1805, Napoleon, the emperor of France, crushed Austria at the Battle of Austerlitz.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "napoleon",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.15,
+      "s": 0.35
+     },
+     {
+      "k": "flag",
+      "x": 0.82,
+      "s": 0.45,
+      "flag": "france"
+     }
+    ],
+    "tag": {
+     "id": "napoleon",
+     "text": "Napoleon Bonaparte, Emperor of the French"
+    },
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In July 1806, sixteen German rulers quit the empire and joined Napoleon's side.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "prince",
+      "x": 0.35,
+      "pose": "walk",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.45,
+      "flag": "france"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "16 RULERS LEAVE",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "napoleon",
+   "say": "Give up that old crown.",
+   "show": {
+    "k": "scene",
+    "bg": "warroom",
+    "cast": [
+     {
+      "id": "napoleon",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "francis2",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "francis2",
+   "say": "Fine. But you're not getting it either."
+  },
+  {
+   "who": "N",
+   "say": "On 6 August 1806, Francis gave up the title and declared the empire over, partly so Napoleon could never claim it.",
+   "show": {
+    "k": "card",
+    "label": "The end of the Holy Roman Empire",
+    "big": "6 AUGUST 1806",
+    "sub": "Francis II gives up the imperial title"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So it ended not in battle, but with a letter.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "francis2",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "THE END"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history in under a minute.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "francis2",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "napoleon",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A thousand years, ended by one letter.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #napoleon #holyromanempire #historytok #austria",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire",
+  "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
+  "https://WWW.Britannica.com/place/Germany/End-of-the-Holy-Roman-Empire",
+  "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806"
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "id": "2027w05-s08",
+ "format": "short",
+ "date": "2027-02-01",
+ "slot": "09:00",
+ "title": "Charlemagne Was Crowned Emperor by Surprise?",
+ "hook": "A SURPRISE CROWNING?",
+ "topic": "Charlemagne",
+ "youtube_title": "Charlemagne Was Crowned Emperor by Surprise? #shorts",
+ "music": "playful",
+ "tags": [
+  "charlemagne",
+  "pope leo iii",
+  "christmas 800",
+  "holy roman empire",
+  "history shorts"
+ ],
+ "cast": {
+  "charlemagne": {
+   "preset": "king",
+   "beard": "full",
+   "hairColor": "#D8D2C4",
+   "color": "#2F4F9A",
+   "color2": "#E8C25A",
+   "skin": "light",
+   "name": "Charlemagne"
+  },
+  "leo3": {
+   "preset": "pope",
+   "hairColor": "#B8B8B8",
+   "name": "Pope Leo III"
+  }
+ },
+ "voices": {
+  "charlemagne": "bm_george",
+  "leo3": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "On Christmas Day in the year 800, a king went to church and came out an emperor.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "charlemagne",
+      "x": 0.45,
+      "pose": "sit",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.15,
+      "s": 0.4
+     },
+     {
+      "k": "column",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "place": "St Peter's Basilica, Rome · 25 December 800",
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Charlemagne, king of the Franks, who ruled much of western Europe.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "charlemagne",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "charlemagne",
+     "text": "Charlemagne, King of the Franks"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "While he knelt to pray, Pope Leo the Third put a crown on his head.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "leo3",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "charlemagne",
+      "x": 0.65,
+      "pose": "sit",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.65,
+      "s": 0.22,
+      "y": 0.45,
+      "enter": "pop"
+     }
+    ],
+    "tag": {
+     "id": "leo3",
+     "text": "Pope Leo III"
+    }
+   }
+  },
+  {
+   "who": "leo3",
+   "say": "Surprise! You're Emperor of the Romans!",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "leo3",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "charlemagne",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.88,
+      "s": 0.22
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "charlemagne",
+   "say": "I just came here to pray!"
+  },
+  {
+   "who": "N",
+   "say": "His biographer Einhard wrote that Charlemagne said he'd never have entered the church if he'd known.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "charlemagne",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "EINHARD'S BOOK"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians still argue whether that's true, or just Charlemagne acting modest.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "leo3",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HISTORIANS ARGUE",
+      "at": 0.8,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Either way, western Europe had an emperor again, for the first time in over three hundred years.",
+   "show": {
+    "k": "card",
+    "label": "Emperor in the west",
+    "big": "800 AD",
+    "sub": "The first in over 300 years"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "charlemagne",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "leo3",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He went to church a king. He left an emperor.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #charlemagne #medieval #historytok #christmas",
+ "sources": [
+  "https://www.britannica.com/biography/Charlemagne/Emperor-of-the-Romans",
+  "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-coronation-of-800-ce/",
+  "https://en.wikipedia.org/wiki/Charlemagne",
+  "https://websites.uta.edu/hunnicut/reading-list/readings-western-civilization/einhard-how-charlemagne-became-emperor"
+ ]
+}

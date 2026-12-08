@@ -1,0 +1,274 @@
+{
+ "id": "2027w05-s24",
+ "format": "short",
+ "date": "2027-02-03",
+ "slot": "09:00",
+ "title": "She Won at the Olympics and Never Knew It",
+ "hook": "SHE NEVER KNEW SHE WON",
+ "topic": "Margaret Abbott",
+ "music": "playful",
+ "cast": {
+  "abbott": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#3A2A1E",
+   "outfit": "dress",
+   "color": "#F2EEE6",
+   "hat": "straw",
+   "hatColor": "#E8D8B0",
+   "name": "Margaret Abbott"
+  },
+  "coubertin": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#2A1E16",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#2A2A34",
+   "tie": true,
+   "name": "Pierre de Coubertin"
+  },
+  "mary": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#8A8A88",
+   "outfit": "gown",
+   "color": "#4A3A5A",
+   "hat": "bonnet",
+   "hatColor": "#3A2A3A",
+   "name": "Mary Abbott"
+  }
+ },
+ "voices": {
+  "abbott": "af_bella",
+  "mary": "bf_alice"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The first American woman to win an Olympic event never found out she'd won.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO IDEA",
+      "at": 1.0,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Margaret Abbott was an American art student living in Paris in 1900.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "Paris, France · 1900",
+    "tag": {
+     "id": "abbott",
+     "text": "Margaret Abbott"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "That year, the Paris Olympics were glued onto a giant World's Fair. Lots of events weren't even called Olympic.",
+   "show": {
+    "k": "map",
+    "lon": 2.35,
+    "lat": 48.0,
+    "z0": 1.8,
+    "z1": 2.6,
+    "date": "1900",
+    "labels": [
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      2.35,
+      48.85,
+      0.7,
+      "rgba(40,90,200,0.35)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Margaret entered a women's golf tournament. Her mom, Mary, played in it too.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     },
+     {
+      "id": "mary",
+      "x": 0.68,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.15,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "mary",
+   "say": "Good luck, dear!",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "mary",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "mary"
+   }
+  },
+  {
+   "who": "abbott",
+   "say": "Thanks, Mother. It's just a little golf tournament.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "abbott"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Margaret won. Her prize wasn't a medal, but a porcelain bowl trimmed with gold.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "goblet"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "She died in 1955, never knowing it was the Olympics. Decades later, a researcher figured it out.",
+   "show": {
+    "k": "card",
+    "label": "First American woman to win an Olympic event",
+    "big": "1900",
+    "sub": "women's golf, Paris",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.75,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "abbott",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "She won at the 1900 Olympics and died without ever knowing it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #olympics #womeninhistory #golf #historytok",
+ "youtube_title": "She Won at the Olympics and Never Knew It #shorts",
+ "tags": [
+  "margaret abbott",
+  "1900 olympics",
+  "paris olympics",
+  "olympic golf",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Margaret_Abbott",
+  "https://olympics.com/en/news/margaret-abbott-the-olympic-golf-champion-who-died-without-knowing-it",
+  "https://www.history.com/articles/margaret-abbott-first-american-woman-olympic-win",
+  "https://www.womenshistory.org/education-resources/biographies/margaret-ives-abbott"
+ ]
+}
