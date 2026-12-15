@@ -30,7 +30,10 @@ function thumbFaces(c, o) {
     const words = String(o.title || '').split(' '), half = Math.ceil(words.length / 2), lines = words.length > 1 ? [words.slice(0, half).join(' '), words.slice(half).join(' ')] : words;
     c.save(); let size = o.titleSize || 230; c.font = `${size}px Anton`; while (lines.some(l => c.measureText(l).width > 900) && size > 90) { size -= 8; c.font = `${size}px Anton`; } c.restore();
     lines.forEach((l, i) => thumbText(c, l, 60, 300 + i * size * 1.02, size, { sw: .06, align: 'left' }));
-  } else thumbText(c, o.title || '', 960, 230, o.titleSize || 230, { sw: .06 });
+  } else { // shrink a long title until it fits the frame
+    const t = o.title || ''; c.save(); let size = o.titleSize || 230; c.font = `${size}px Anton`; while (c.measureText(t).width > 1780 && size > 90) { size -= 6; c.font = `${size}px Anton`; } c.restore();
+    thumbText(c, t, 960, 230 - (230 - size) * .4, size, { sw: .06 });
+  }
 }
 function thumbRedbox(c, o) {
   frameStart(.5); SCN[o.bg || 'field'](c, 1);
