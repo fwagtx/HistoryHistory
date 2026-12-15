@@ -843,7 +843,7 @@
   },
   {
    "who": "N",
-   "say": "A guinea was a gold coin worth a bit more than a pound. The house belonged to a woman named Mrs. Tottenham. Hook didn't even know her."
+   "say": "A guinea was a gold coin worth a bit more than a pound. The house belonged to a woman named Mrs. Tottenham. Hook may not even have known her."
   },
   {
    "who": "N",
@@ -1032,7 +1032,7 @@
   },
   {
    "who": "N",
-   "say": "Even powerful men showed up, including the Lord Mayor of London and the Governor of the Bank of England.",
+   "say": "Letters even went to powerful men, like the Governor of the Bank of England. And the Lord Mayor of London really showed up.",
    "show": {
     "k": "scene",
     "bg": "palace",
@@ -1065,7 +1065,7 @@
   },
   {
    "who": "N",
-   "say": "The street was jammed all day. And Hook? He watched the chaos from a window across the road. He was never punished for it."
+   "say": "The street was jammed all day. And Hook? Accounts say he watched the chaos from a window across the road. He was never punished for it."
   },
   {
    "who": "N",
@@ -1400,42 +1400,24 @@
   },
   {
    "who": "N",
-   "say": "Herschel really was in South Africa studying the stars. But he had no idea he was in the news.",
+   "say": "Herschel really was in South Africa, far from New York, studying the stars. He had no idea he was in the news.",
    "show": {
-    "k": "map",
-    "lon": -74.0,
-    "lat": 41.0,
-    "z0": 2.0,
-    "z1": 2.5,
-    "date": "1835",
-    "labels": [
-     [
-      "NEW YORK CITY",
-      -74.0,
-      40.7,
-      0
-     ],
-     [
-      "BOSTON",
-      -71.06,
-      42.36,
-      0
-     ],
-     [
-      "PHILADELPHIA",
-      -75.16,
-      39.95,
-      0
-     ]
+    "k": "scene",
+    "bg": "night",
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.8,
+      "s": 0.4
+     },
+     {
+      "k": "tent",
+      "x": 0.15,
+      "s": 0.4
+     }
     ],
-    "areas": [
-     [
-      -74.0,
-      40.7,
-      0.6,
-      "rgba(230,180,40,0.4)"
-     ]
-    ]
+    "place": "Cape of Good Hope, South Africa · 1835",
+    "cam": "push"
    }
   },
   {
@@ -1553,7 +1535,7 @@
   },
   {
    "who": "N",
-   "say": "The real author was a Sun reporter named Richard Adams Locke. He later said it was meant as a joke about silly science stories.",
+   "say": "The real author was a Sun reporter named Richard Adams Locke. He later said it was meant to make fun of wild writers who claimed the Moon was full of life.",
    "show": {
     "k": "scene",
     "bg": "office",
@@ -2115,7 +2097,7 @@
   },
   {
    "who": "N",
-   "say": "It was The War of the Worlds, a play based on a novel by the British writer H.G. Wells, about Martians attacking Earth. It was run by Orson Welles, who was just twenty-three.",
+   "say": "It was The War of the Worlds, a play based on a novel by the British writer H.G. Wells, about Martians attacking Earth. It was directed and narrated by Orson Welles, who was just twenty-three.",
    "show": {
     "k": "scene",
     "bg": "office",
@@ -2246,7 +2228,7 @@
   },
   {
    "who": "N",
-   "say": "Some listeners really were scared. But reporters found no proof of a nationwide stampede, and not one confirmed death.",
+   "say": "Some listeners really were scared. But historians have found no proof of a nationwide stampede, and not one confirmed death.",
    "show": {
     "k": "scene",
     "bg": "night",
@@ -2366,7 +2348,7 @@
    }
   }
  ],
- "description": "Spaghetti growing on trees, bat-people on the Moon, a ten-foot stone giant, fairy photos that fooled the creator of Sherlock Holmes, a fake missing link, and a radio panic that was mostly made up by newspapers. Here are the most insane hoaxes in history, counted down from seven to one. Chapters are added automatically.\n\n#history #hoax #aprilfools #funnyhistory #historypros",
+ "description": "Spaghetti growing on trees, bat-people on the Moon, a ten-foot stone giant, fairy photos that fooled the creator of Sherlock Holmes, a fake missing link, and a radio panic that newspapers blew way out of proportion. Here are the most insane hoaxes in history, counted down from seven to one. Chapters are added automatically.\n\n#history #hoax #aprilfools #funnyhistory #historypros",
  "thumbnail": {
   "style": "redbox",
   "title": "FAKE!",
