@@ -1,0 +1,212 @@
+{
+ "id": "2027w06-s31",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "A Failed Colony Helped Create a Big Bank",
+ "hook": "A BANK BORN FROM DISASTER",
+ "topic": "Royal Bank of Scotland",
+ "music": "playful",
+ "cast": {
+  "investor": {
+   "hat": "tricorn",
+   "hatColor": "#3A2A1E",
+   "outfit": "coat",
+   "color": "#6A4A2A",
+   "color2": "#C9A23A",
+   "hair": "long",
+   "hairColor": "#8A6A4A",
+   "skin": "peach",
+   "name": "Scottish investor"
+  },
+  "anne": {
+   "preset": "queen",
+   "name": "Queen Anne"
+  }
+ },
+ "voices": {
+  "investor": "am_eric",
+  "anne": "af_heart"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of Britain's big banks grew out of a disaster in a Panama jungle.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.6
+     },
+     {
+      "k": "sign",
+      "x": 0.88,
+      "s": 0.4,
+      "text": "ROYAL BANK"
+     }
+    ],
+    "place": "Edinburgh · 1727"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1690s, Scots poured money into a trading colony in Darien, in Panama. It failed, and the money was gone.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Darien, Panama · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1707, under Queen Anne, Scotland and England joined as Great Britain.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "GREAT BRITAIN",
+    "sub": "1707",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The deal included a payment called the Equivalent. Part of it repaid the colony's investors.",
+   "show": {
+    "k": "card",
+    "label": "The Equivalent, 1707",
+    "big": "£398,085",
+    "sub": "and ten shillings"
+   }
+  },
+  {
+   "who": "investor",
+   "say": "Wait, I'm getting paid back?",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.32,
+      "mood": "shock"
+     },
+     {
+      "id": "anne",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "cam": "still",
+    "tag": {
+     "id": "anne",
+     "text": "Queen Anne"
+    }
+   }
+  },
+  {
+   "who": "anne",
+   "say": "Partly. Some of it comes as paper promises."
+  },
+  {
+   "who": "N",
+   "say": "People holding those promises formed a group. In 1727, it became the Royal Bank of Scotland.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "hold": "scroll",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.45
+     },
+     {
+      "k": "chest",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1727",
+      "at": 0.8,
+      "color": "#2F5A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "That bank still exists today. Not bad for money from a failed colony."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "anne",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A bank you can still use today was born from a failed jungle colony.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #royalbankofscotland #darienscheme #moneyhistory #historytok",
+ "youtube_title": "A Failed Colony Helped Create a Big Bank #shorts",
+ "tags": [
+  "royal bank of scotland",
+  "the equivalent",
+  "darien scheme",
+  "act of union 1707",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.natwestgroup.com/heritage/companies/equivalent-company.html",
+  "https://archiveshub.ac.uk/search/archives/2d6ba413-db19-3944-936c-451bf66b41bb",
+  "https://en.wikipedia.org/wiki/Royal_Bank_of_Scotland",
+  "https://electricscotland.com/hiStory/banking/chapter4.htm",
+  "https://www.rbs.com/content/rbs_com/en_uk/heritage/introduction-to-our-history/1700-1740.html"
+ ]
+}

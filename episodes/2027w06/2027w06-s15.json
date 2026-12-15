@@ -1,0 +1,288 @@
+{
+ "id": "2027w06-s15",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "The BBC Said Spaghetti Grows on Trees",
+ "hook": "SPAGHETTI GROWS ON TREES",
+ "topic": "Spaghetti Tree Hoax",
+ "music": "playful",
+ "cast": {
+  "dimbleby": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#5A4632",
+   "outfit": "suit",
+   "color": "#2A2E3A",
+   "tie": true,
+   "name": "Richard Dimbleby"
+  },
+  "swiss": {
+   "preset": "peasantW",
+   "name": "Swiss farmer"
+  },
+  "caller": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#8A5A3A",
+   "outfit": "suit",
+   "color": "#6A5A48",
+   "tie": true,
+   "stache": "thin",
+   "name": "BBC viewer"
+  },
+  "operator": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#3A2A1E",
+   "outfit": "dress",
+   "color": "#2F6FC2",
+   "glasses": "square",
+   "name": "BBC operator"
+  }
+ },
+ "voices": {
+  "caller": "am_puck",
+  "operator": "af_heart"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1957, the BBC told Britain that spaghetti grows on trees.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "swiss",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.15,
+      "s": 0.55
+     },
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SPAGHETTI TREE",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was April Fools' Day, on Panorama, the BBC's most serious news show.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "dimbleby",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "London, England · April 1, 1957",
+    "tag": {
+     "id": "dimbleby",
+     "text": "Richard Dimbleby, BBC host"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its trusted host, Richard Dimbleby, showed a family in Switzerland picking their spaghetti harvest.",
+   "show": {
+    "k": "map",
+    "lon": 4.5,
+    "lat": 49.0,
+    "z0": 1.9,
+    "z1": 2.5,
+    "date": "1957",
+    "labels": [
+     [
+      "LONDON",
+      -0.12,
+      51.5,
+      0
+     ],
+     [
+      "SWITZERLAND",
+      8.2,
+      46.9,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -0.12,
+      51.5
+     ],
+     [
+      8.5,
+      46.3
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He said a mild winter and almost no spaghetti weevils meant a bumper crop.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "swiss",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "SPAGHETTI"
+     }
+    ],
+    "place": "Ticino, Switzerland · 1957",
+    "stickers": [
+     {
+      "text": "WEEVILS: GONE",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back then, spaghetti was still unusual in Britain, so plenty of people believed it."
+  },
+  {
+   "who": "caller",
+   "say": "How do I grow my own spaghetti tree?",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "caller",
+      "x": 0.45,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "phone",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "caller"
+   }
+  },
+  {
+   "who": "operator",
+   "say": "Place a sprig of spaghetti in a tin of tomato sauce, and hope for the best.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "operator",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "phone",
+      "x": 0.2,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "operator"
+   }
+  },
+  {
+   "who": "N",
+   "say": "That was the BBC's reported answer. Today it's called one of the best April Fools' jokes ever.",
+   "show": {
+    "k": "card",
+    "label": "Estimated viewers",
+    "big": "8 MILLION",
+    "sub": "BBC Panorama, April 1, 1957",
+    "cast": [
+     {
+      "id": "dimbleby",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "swiss",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "dimbleby",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The BBC told Britain spaghetti grows on trees. People called asking how to grow their own.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #aprilfools #bbc #historytok #funnyhistory",
+ "youtube_title": "The BBC Said Spaghetti Grows on Trees #shorts",
+ "tags": [
+  "spaghetti tree hoax",
+  "bbc panorama",
+  "april fools",
+  "richard dimbleby",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax",
+  "https://www.swissinfo.ch/eng/april-fool-s-day_swiss-spaghetti-hoax-still-tops-the-ratings/43062642",
+  "https://www.mentalfloss.com/article/49773/1957-spaghetti-harvest"
+ ]
+}

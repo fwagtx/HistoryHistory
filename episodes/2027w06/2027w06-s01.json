@@ -1,0 +1,319 @@
+{
+ "id": "2027w06-s01",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "The Hunchbacked Bride Who Became a Legend's Mother",
+ "hook": "THE BUFFALO WOMAN",
+ "topic": "Sundiata's Mother",
+ "youtube_title": "The Hunchbacked Bride Who Became a Legend's Mother #shorts",
+ "music": "playful",
+ "tags": [
+  "sogolon",
+  "sundiata keita",
+  "epic of sundiata",
+  "mali empire",
+  "history shorts"
+ ],
+ "cast": {
+  "sogolon": {
+   "skin": "dark",
+   "hat": "headscarf",
+   "hatColor": "#C8502A",
+   "outfit": "dress",
+   "color": "#C8502A",
+   "color2": "#F2C94C",
+   "name": "Sogolon"
+  },
+  "farmer": {
+   "skin": "dark",
+   "hat": "straw",
+   "outfit": "tunic",
+   "color": "#E8D8B0",
+   "hairColor": "#1E1C1B",
+   "name": "Mandinka farmer"
+  },
+  "griot": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#C8502A",
+   "outfit": "robe",
+   "color": "#C8502A",
+   "color2": "#F2C94C",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "A griot (jeli)"
+  },
+  "kid": {
+   "preset": "child",
+   "skin": "dark",
+   "hairColor": "#1E1C1B",
+   "outfit": "tunic",
+   "color": "#2F6A3A",
+   "name": "Young Sundiata"
+  }
+ },
+ "voices": {
+  "farmer": "am_liam",
+  "sogolon": "bf_emma"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Legend says a buffalo chose the mother of an emperor.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "sogolon",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Do, West Africa · around 1200",
+    "tag": {
+     "id": "sogolon",
+     "text": "Sogolon (legend)"
+    },
+    "stickers": [
+     {
+      "text": "LEGEND",
+      "at": 0.8,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's from the Epic of Sundiata, told by West African storytellers called griots.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "A giant buffalo was terrorizing the land of Do. Two hunter brothers went to stop it.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "aim",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "stickers": [
+     {
+      "text": "GIANT BUFFALO",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The buffalo was secretly an old woman. She revealed how to beat her, for one promise.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.7,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her price: they had to pick a plain, hunchbacked girl named Sogolon as their bride.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "sogolon",
+      "x": 0.66,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "farmer",
+   "say": "Her? Out of everyone?",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "facepalm",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "A prophecy had told the king of Manden that a woman like her would bear him a great son.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "sogolon",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "A PROPHECY",
+      "at": 1.0,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her son was Sundiata Keita, founder of the Mali Empire. Not bad for the girl nobody wanted.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "sogolon",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "kid",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.82,
+      "s": 0.22
+     }
+    ],
+    "stickers": [
+     {
+      "text": "MOTHER OF AN EMPIRE",
+      "at": 1.2,
+      "color": "#B8860B"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more legends.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "sogolon",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "griot",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "In the legend, a buffalo picked the mother of Mali's first emperor.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #sundiata #maliempire #africanhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sogolon_Cond%C3%A9",
+  "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
+  "https://www.thecollector.com/sundiata-epic/",
+  "https://www.litcharts.com/lit/sundiata/the-buffalo-woman"
+ ],
+ "thumbnail": {
+  "text": "CHOSEN BY A BUFFALO"
+ }
+}

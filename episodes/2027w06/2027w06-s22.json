@@ -1,0 +1,295 @@
+{
+ "id": "2027w06-s22",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "The War of the Worlds Panic Was Mostly a Myth",
+ "hook": "THE PANIC THAT WASN'T",
+ "topic": "War of the Worlds",
+ "music": "playful",
+ "cast": {
+  "harold": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#4A3A2A",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "tie": true,
+   "name": "Radio listener"
+  },
+  "martha": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#7A4A2A",
+   "outfit": "dress",
+   "color": "#4A7AB8",
+   "apron": true,
+   "name": "Radio listener"
+  },
+  "welles": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#2A1E16",
+   "outfit": "suit",
+   "color": "#262322",
+   "tie": true,
+   "name": "Orson Welles"
+  },
+  "reporter": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#4A3A2A",
+   "outfit": "suit",
+   "color": "#4A5A6A",
+   "tie": true,
+   "name": "Reporter"
+  }
+ },
+ "voices": {
+  "harold": "am_liam",
+  "martha": "af_bella"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "You've heard a 1938 radio play made America panic. That story is mostly a legend.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "harold",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LEGEND",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "On October 30th, Orson Welles, just twenty-three, aired The War of the Worlds, a play about Martians invading.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "welles",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "New York City · October 30, 1938",
+    "tag": {
+     "id": "welles",
+     "text": "Orson Welles, 23"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It sounded like real news, with Martians landing in New Jersey.",
+   "show": {
+    "k": "map",
+    "lon": -75.0,
+    "lat": 40.5,
+    "z0": 2.0,
+    "z1": 2.6,
+    "date": "1938",
+    "labels": [
+     [
+      "NEW YORK CITY",
+      -74.0,
+      40.7,
+      0
+     ],
+     [
+      "NEW JERSEY",
+      -74.6,
+      40.1,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -74.6,
+      40.3,
+      0.4,
+      "rgba(200,60,40,0.4)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "harold",
+   "say": "Martians! In New Jersey!",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "harold",
+      "x": 0.35,
+      "pose": "run",
+      "mood": "scared"
+     },
+     {
+      "id": "martha",
+      "x": 0.65,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "harold"
+   }
+  },
+  {
+   "who": "martha",
+   "say": "Harold, it's a play.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "martha",
+      "x": 0.45,
+      "pose": "facepalm",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "martha"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Next morning, newspapers claimed the whole country had panicked.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "reporter",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "shock",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "RADIO PANIC!"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But one ratings survey that night found only two percent of homes were listening.",
+   "show": {
+    "k": "card",
+    "label": "Homes tuned in to the play",
+    "big": "2%",
+    "sub": "Hooper survey of 5,000 homes",
+    "cast": [
+     {
+      "id": "martha",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Newspapers were losing ad money to radio, so making radio look dangerous helped them. Some people were scared, but the nationwide panic was mostly hype.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.3,
+      "s": 0.5
+     },
+     {
+      "k": "moneypile",
+      "x": 0.7,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "PAPERS VS RADIO",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "welles",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "martha",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The famous War of the Worlds panic? Mostly invented by newspapers.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #waroftheworlds #orsonwelles #historytok #mythbusting",
+ "youtube_title": "The War of the Worlds Panic Was Mostly a Myth #shorts",
+ "tags": [
+  "war of the worlds",
+  "orson welles",
+  "1938 radio",
+  "mass panic myth",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
+  "https://www.npr.org/sections/thetwo-way/2013/10/30/241797346/75-years-ago-war-of-the-worlds-started-a-panic-or-did-it",
+  "https://www.pbs.org/newshour/nation/the-legend-of-the-war-of-the-worlds",
+  "https://www.poynter.org/reporting-editing/2013/threatened-by-radio-newspapers-exaggerated-war-of-the-worlds-panic/",
+  "https://www.history.com/articles/inside-the-war-of-the-worlds-broadcast"
+ ]
+}

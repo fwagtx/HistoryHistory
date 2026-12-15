@@ -1,0 +1,316 @@
+{
+ "id": "2027w06-s07",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "The Gold Trade Where Nobody Saw Each Other",
+ "hook": "THE SILENT TRADE",
+ "topic": "Silent Gold Trade",
+ "youtube_title": "The Gold Trade Where Nobody Saw Each Other #shorts",
+ "music": "playful",
+ "tags": [
+  "silent trade",
+  "gold and salt trade",
+  "trans-saharan trade",
+  "mali empire",
+  "history shorts"
+ ],
+ "cast": {
+  "saltman": {
+   "skin": "tan",
+   "hat": "turban",
+   "hatColor": "#2A3A6A",
+   "outfit": "robe",
+   "color": "#2A3A6A",
+   "stubble": true,
+   "name": "Salt caravan trader"
+  },
+  "mali1": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#F2EEE4",
+   "color2": "#3A6A9A",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "Malian trader"
+  },
+  "saltcamel": {
+   "animal": "camel",
+   "load": "salt"
+  }
+ },
+ "voices": {
+  "saltman": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Old writers said West Africa's gold was traded by people who never met face to face.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "saltman",
+      "x": 0.35,
+      "pose": "walk",
+      "mood": "neutral"
+     },
+     {
+      "id": "saltcamel",
+      "x": 0.65
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ],
+    "place": "West Africa · 900s–1300s",
+    "tag": {
+     "id": "saltman",
+     "text": "Salt trader"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Here's the setup. Traders brought salt from the Sahara to the gold lands down south.",
+   "show": {
+    "k": "map",
+    "lon": -5,
+    "lat": 19,
+    "z0": 1.6,
+    "z1": 1.9,
+    "date": "1300s",
+    "route": [
+     [
+      -4.98,
+      23.6
+     ],
+     [
+      -3.0,
+      16.8
+     ],
+     [
+      -9.5,
+      12.8
+     ]
+    ],
+    "labels": [
+     [
+      "Taghaza (salt)",
+      -4.98,
+      23.6,
+      0
+     ],
+     [
+      "Timbuktu",
+      -3.0,
+      16.8,
+      0
+     ],
+     [
+      "Gold lands",
+      -9.5,
+      12.8,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "As the old accounts tell it, traders left their goods in piles, beat drums and walked away.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "saltman",
+      "x": 0.3,
+      "pose": "walk",
+      "mood": "neutral",
+      "exit": "left",
+      "exitAt": 2.5
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.6,
+      "s": 0.3,
+      "label": "SALT"
+     },
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.3,
+      "label": "SALT"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BOOM BOOM",
+      "at": 0.8,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then the gold miners came out, put some gold next to each pile, and left too.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "mali1",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "neutral",
+      "hold": "goldbar"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.6,
+      "s": 0.3,
+      "label": "SALT"
+     },
+     {
+      "k": "goldpile",
+      "x": 0.78,
+      "s": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "who": "saltman",
+   "say": "Hmm. Not enough gold. I'll just wait.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "saltman",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not enough gold? The traders waited until the miners added more. Nobody said a word.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "saltman",
+      "x": 0.3,
+      "pose": "cross",
+      "mood": "smug"
+     },
+     {
+      "id": "mali1",
+      "x": 0.7,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.5,
+      "s": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians argue about how often this really happened. But it shows how badly both sides wanted the deal.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "saltman",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "happy"
+     },
+     {
+      "id": "mali1",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.88,
+      "s": 0.25
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HISTORIANS ARGUE",
+      "at": 1.0,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history you didn't learn in school.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "saltman",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "mali1",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Gold for salt, and not one word spoken.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maliempire #africanhistory #goldtrade #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Silent_trade",
+  "https://www.cambridge.org/core/journals/history-in-africa/article/abs/silent-trade-myth-and-historical-evidence/1C4DAF0E56226C6DDE644158C7A89487",
+  "https://www.worldhistory.org/article/1342/the-salt-trade-of-ancient-west-africa/",
+  "https://www.worldhistory.org/article/1383/the-gold-trade-of-ancient--medieval-west-africa"
+ ],
+ "thumbnail": {
+  "text": "THEY TRADED GOLD WITHOUT MEETING"
+ }
+}

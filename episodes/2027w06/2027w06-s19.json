@@ -1,0 +1,315 @@
+{
+ "id": "2027w06-s19",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "Two Girls Fooled the Man Who Created Sherlock Holmes",
+ "hook": "FAIRIES FOOLED SHERLOCK'S CREATOR",
+ "topic": "Cottingley Fairies",
+ "music": "playful",
+ "cast": {
+  "elsie": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#6A4A2A",
+   "outfit": "dress",
+   "color": "#E8E0F0",
+   "name": "Elsie Wright"
+  },
+  "frances": {
+   "skin": "light",
+   "hair": "long",
+   "hairColor": "#8A5A2A",
+   "outfit": "dress",
+   "color": "#F2E8C8",
+   "name": "Frances Griffiths"
+  },
+  "arthur": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#4A3A2A",
+   "stache": "brush",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "hat": "cap",
+   "hatColor": "#5A4A3A",
+   "name": "Arthur Wright"
+  },
+  "doyle": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#6A4A2A",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#4A4A3A",
+   "tie": true,
+   "name": "Arthur Conan Doyle"
+  }
+ },
+ "voices": {
+  "elsie": "bf_alice",
+  "arthur": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Two girls with a camera fooled the man who created Sherlock Holmes.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "frances",
+      "x": 0.6,
+      "pose": "cheer",
+      "mood": "happy",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1917, cousins Elsie Wright, sixteen, and Frances Griffiths, nine, lived in a village in northern England.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "frances",
+      "x": 0.6,
+      "pose": "wave",
+      "mood": "happy",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "place": "Cottingley, England · 1917",
+    "tag": {
+     "id": "elsie",
+     "text": "Elsie Wright, 16"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "They said they played with fairies by the stream, and took photos to prove it.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "frances",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "tag": {
+     "id": "frances",
+     "text": "Frances Griffiths, 9"
+    }
+   }
+  },
+  {
+   "who": "arthur",
+   "say": "Those look like bits of paper to me.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "arthur",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "neutral",
+      "hold": "letter"
+     },
+     {
+      "id": "elsie",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "arthur",
+    "tag": {
+     "id": "arthur",
+     "text": "Elsie's dad"
+    }
+   }
+  },
+  {
+   "who": "elsie",
+   "say": "They're fairies, Dad.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "elsie"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1920, the photos reached Arthur Conan Doyle. He strongly believed in spirits, and he was thrilled.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "doyle",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "London, England · 1920",
+    "tag": {
+     "id": "doyle",
+     "text": "Arthur Conan Doyle"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He showed them in The Strand, a famous magazine, as proof. It sold out within days.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "doyle",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "THE STRAND"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SOLD OUT",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The fairies were paper cut-outs on hatpins. The cousins finally admitted it in 1983.",
+   "show": {
+    "k": "card",
+    "label": "Fairies in the photos",
+    "big": "PAPER",
+    "sub": "admitted in 1983",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "frances",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Two kids, a camera and some paper fairies fooled Arthur Conan Doyle.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #cottingleyfairies #sherlockholmes #historytok #weirdhistory",
+ "youtube_title": "Two Girls Fooled the Man Who Created Sherlock Holmes #shorts",
+ "tags": [
+  "cottingley fairies",
+  "arthur conan doyle",
+  "elsie wright",
+  "frances griffiths",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+  "https://www.history.com/articles/cottingley-fairies-altered-photos-hoax",
+  "https://time.com/4876824/cottingley-fairies-book/"
+ ]
+}

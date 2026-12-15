@@ -1,0 +1,241 @@
+{
+ "id": "2027w06-s14",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "A Fake Moon Story Beat Edgar Allan Poe",
+ "hook": "POE GOT SCOOPED",
+ "topic": "Edgar Allan Poe",
+ "music": "playful",
+ "cast": {
+  "newsboy": {
+   "preset": "child",
+   "hat": "cap",
+   "hatColor": "#6A5A48",
+   "outfit": "overalls",
+   "name": "Newsboy"
+  },
+  "poe": {
+   "skin": "light",
+   "hair": "curly",
+   "hairColor": "#1E1C1B",
+   "stache": "thin",
+   "outfit": "coat",
+   "color": "#262322",
+   "tie": true,
+   "name": "Edgar Allan Poe"
+  }
+ },
+ "voices": {
+  "poe": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Edgar Allan Poe lost to a fake Moon story. So he pulled his own hoax.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "poe",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SCOOPED!",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In June 1835, Poe, an American horror writer, published a tale about a balloon trip to the Moon.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "poe",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.4,
+      "text": "BALLOON TO THE MOON"
+     }
+    ],
+    "place": "Richmond, Virginia · June 1835",
+    "tag": {
+     "id": "poe",
+     "text": "Edgar Allan Poe, writer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Two months later, a New York paper, The Sun, claimed astronomers had seen bat-people there.",
+   "show": {
+    "k": "scene",
+    "bg": "moon",
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.5,
+      "s": 0.5,
+      "text": "MAN-BATS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE SUN, AUG 1835",
+      "at": 1.0,
+      "color": "#C9A240"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Everyone read The Sun's story. Hardly anyone read Poe's.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "newsboy",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "book",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.4,
+      "text": "SOLD OUT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "poe",
+   "say": "They stole my Moon! I went there first!",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "poe",
+      "x": 0.45,
+      "pose": "fist",
+      "mood": "shout"
+     }
+    ],
+    "cam": "close",
+    "focus": "poe"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Poe felt copied. The Sun's writer said he'd never read Poe's tale."
+  },
+  {
+   "who": "N",
+   "say": "In 1844, Poe struck back in that same paper: a balloon had crossed the Atlantic in three days!",
+   "show": {
+    "k": "card",
+    "label": "Poe's fake balloon crossing",
+    "big": "3 DAYS",
+    "sub": "The Sun, April 13, 1844",
+    "cast": [
+     {
+      "id": "poe",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Totally made up. The Sun took it back two days later.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "poe",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.72,
+      "s": 0.45
+     }
+    ],
+    "place": "New York · April 1844"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "poe",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Edgar Allan Poe lost to a fake Moon story. So he wrote his own.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #edgarallanpoe #hoax #historytok #weirdhistory",
+ "youtube_title": "A Fake Moon Story Beat Edgar Allan Poe #shorts",
+ "tags": [
+  "edgar allan poe",
+  "balloon hoax",
+  "great moon hoax",
+  "new york sun",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
+  "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall",
+  "https://en.wikipedia.org/wiki/The_Balloon-Hoax",
+  "https://www.mentalfloss.com/literature/authors/when-edgar-allan-poe-pranked-new-york-city-and-inspired-jules-verne",
+  "https://hoaxes.org/archive/permalink/the_great_balloon_hoax"
+ ],
+ "thumbnail": {
+  "text": "A FAKE MOON STORY BEAT POE"
+ }
+}

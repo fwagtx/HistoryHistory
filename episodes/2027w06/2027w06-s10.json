@@ -1,0 +1,301 @@
+{
+ "id": "2027w06-s10",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "Ibn Battuta Got the Worst Royal Gift Ever",
+ "hook": "THE WORST ROYAL GIFT",
+ "topic": "Ibn Battuta",
+ "youtube_title": "Ibn Battuta Got the Worst Royal Gift Ever #shorts",
+ "music": "playful",
+ "tags": [
+  "ibn battuta",
+  "mansa sulayman",
+  "mali empire",
+  "funny history",
+  "history shorts"
+ ],
+ "cast": {
+  "battuta": {
+   "skin": "olive",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#4A6A8A",
+   "color2": "#EDE6D6",
+   "beard": "full",
+   "hairColor": "#2A1E16",
+   "hold": "book",
+   "name": "Ibn Battuta"
+  },
+  "sulayman": {
+   "skin": "dark",
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#2F4A8A",
+   "color2": "#E8C25A",
+   "beard": "full",
+   "hairColor": "#1E1C1B",
+   "name": "Mansa Sulayman"
+  },
+  "herald": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#E8C25A",
+   "outfit": "robe",
+   "color": "#8A5A12",
+   "hairColor": "#1E1C1B",
+   "name": "Royal messenger"
+  }
+ },
+ "voices": {
+  "battuta": "bm_george",
+  "herald": "am_eric",
+  "sulayman": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A rich king once welcomed history's greatest traveller with bread and sour milk.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.75,
+      "s": 0.3,
+      "label": "SOUR MILK"
+     }
+    ],
+    "place": "The capital of Mali · 1352",
+    "tag": {
+     "id": "battuta",
+     "text": "Ibn Battuta, Moroccan traveller"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1352, Ibn Battuta crossed the Sahara to visit the Mali Empire, famous for its gold.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "walk",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its ruler was Mansa Sulayman, brother of the super-rich Mansa Musa.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "sulayman",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "sulayman",
+     "text": "Mansa Sulayman"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Ibn Battuta expected robes or gold. Then the gift arrived.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.78,
+      "s": 0.25
+     }
+    ],
+    "stickers": [
+     {
+      "text": "GOLD?",
+      "at": 1.0,
+      "color": "#B8860B"
+     }
+    ]
+   }
+  },
+  {
+   "who": "herald",
+   "say": "A gift from the mansa!",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "herald",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "battuta",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.5,
+      "s": 0.25
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Three loaves of bread, a piece of fried beef, and a gourd of sour milk.",
+   "show": {
+    "k": "card",
+    "label": "The royal welcome gift",
+    "big": "3 LOAVES",
+    "sub": "plus fried beef and sour milk",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.85,
+      "mood": "shock"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He wrote that he burst out laughing. Months later he complained, and finally got a house and some gold.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "happy"
+     },
+     {
+      "id": "sulayman",
+      "x": 0.68,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.9,
+      "s": 0.25
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FINALLY",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Even so, he praised Mali for one thing: travellers there were safe from robbers.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with a twist.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "sulayman",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He expected gold. He got bread and sour milk.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ibnbattuta #maliempire #funnyhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sulayman_of_Mali",
+  "https://sourcebooks.web.fordham.edu/source/1354-ibnbattuta.asp",
+  "https://faculty.tnstate.edu/tcorse/h120/ibn_battuta.htm",
+  "https://orias.berkeley.edu/node/176"
+ ]
+}

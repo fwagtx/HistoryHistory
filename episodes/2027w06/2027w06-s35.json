@@ -1,0 +1,234 @@
+{
+ "id": "2027w06-s35",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "Rescue Ships Sailed to an Empty Colony",
+ "hook": "THE COLONY WAS EMPTY",
+ "topic": "Darien Colony",
+ "music": "playful",
+ "cast": {
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  },
+  "settlerW": {
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#4A5A7A",
+   "apron": true,
+   "skin": "peach",
+   "name": "Scottish settler"
+  }
+ },
+ "voices": {
+  "settler": "bm_lewis",
+  "settlerW": "bf_alice"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1699, Scottish rescue ships crossed an ocean to a colony that no longer existed.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.72,
+      "s": 0.4
+     },
+     {
+      "k": "palm",
+      "x": 0.15,
+      "s": 0.5
+     }
+    ],
+    "place": "Caledonia Bay, Panama · August 1699",
+    "stickers": [
+     {
+      "text": "NOBODY HOME",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scotland had built a trading colony in Darien, in Panama. Back home, nobody knew how badly it was going.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "settlerW",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.68,
+      "s": 0.7
+     },
+     {
+      "k": "crate",
+      "x": 0.88,
+      "s": 0.35,
+      "label": "SUPPLIES"
+     }
+    ],
+    "place": "Scotland · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "News crossed the ocean by ship, and took months. The settlers had already left in June.",
+   "show": {
+    "k": "card",
+    "label": "Speed of news, 1699",
+    "big": "MONTHS",
+    "sub": "letters traveled by sailing ship"
+   }
+  },
+  {
+   "who": "settlerW",
+   "say": "Hello? We brought supplies!",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settlerW",
+      "x": 0.35,
+      "mood": "scared",
+      "pose": "shrug"
+     },
+     {
+      "id": "settler",
+      "x": 0.68,
+      "mood": "sad"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "settler",
+   "say": "I think we're the colony now."
+  },
+  {
+   "who": "N",
+   "say": "Then one of the supply ships caught fire and burned in the harbor. The rest sailed off to Jamaica.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.45,
+      "s": 0.75
+     },
+     {
+      "k": "fire",
+      "x": 0.45,
+      "s": 0.6,
+      "front": true
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SHIP ON FIRE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In November, about thirteen hundred more Scots arrived. They found burned huts, and tried all over again.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.7,
+      "s": 0.35
+     },
+     {
+      "k": "tent",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "place": "New Edinburgh · November 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Without fast news, you can keep paying for a plan long after it's dead."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "settlerW",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "settler",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland's rescue ships arrived to find nobody there.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #darienscheme #scotland #panama #historytok",
+ "youtube_title": "Rescue Ships Sailed to an Empty Colony #shorts",
+ "tags": [
+  "darien scheme",
+  "new caledonia",
+  "scotland",
+  "panama",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.historytoday.com/archive/founding-darien-colony",
+  "https://electricscotland.com/hiStory/darien/chapter06.htm",
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://www.nms.ac.uk/discover-catalogue/the-darien-scheme"
+ ]
+}

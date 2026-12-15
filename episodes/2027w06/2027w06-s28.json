@@ -1,0 +1,262 @@
+{
+ "id": "2027w06-s28",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "England's Colonies Were Ordered Not to Help Scotland",
+ "hook": "NO FOOD FOR THE SCOTS",
+ "topic": "Darien Scheme",
+ "music": "playful",
+ "cast": {
+  "beeston": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2F4A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#EFEFEF",
+   "skin": "light",
+   "name": "Sir William Beeston"
+  },
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  },
+  "william": {
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#6A2A5A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#3A2A1E",
+   "skin": "light",
+   "name": "King William III"
+  }
+ },
+ "voices": {
+  "beeston": "bm_george",
+  "settler": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1699, England's colonies were ordered not to sell even food to starving Scots.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "beeston",
+      "x": 0.4,
+      "hold": "scroll",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "NO TRADE WITH THE SCOTS"
+     }
+    ],
+    "place": "Jamaica · April 1699",
+    "tag": {
+     "id": "beeston",
+     "text": "Sir William Beeston, governor of Jamaica"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Scots had built a colony in Darien, in Panama. Fever was killing them, and food was running out.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "sit"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Darien, Panama · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scotland and England shared a king, William the Third. He needed Spain, which claimed Darien, as a partner against France.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "william",
+      "x": 0.42,
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.6,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "tag": {
+     "id": "william",
+     "text": "King William III"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So governors from Jamaica to New York announced it: no trade, no supplies, no help for the Scots.",
+   "show": {
+    "k": "map",
+    "lon": -75.0,
+    "lat": 25.0,
+    "z0": 1.2,
+    "z1": 1.35,
+    "date": "1699",
+    "labels": [
+     [
+      "New York",
+      -74.0,
+      40.7,
+      14
+     ],
+     [
+      "Caribbean Sea",
+      -72.0,
+      15.0,
+      14
+     ],
+     [
+      "Darien",
+      -77.65,
+      8.9,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -74.0,
+      40.7,
+      1.2,
+      "rgba(168,50,42,.4)"
+     ],
+     [
+      -77.3,
+      18.1,
+      1.0,
+      "rgba(168,50,42,.4)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "beeston",
+   "say": "By the king's order: no food, no guns, no trade.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "beeston",
+      "x": 0.3,
+      "hold": "scroll",
+      "mood": "angry"
+     },
+     {
+      "id": "settler",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "settler",
+   "say": "Not even a biscuit?"
+  },
+  {
+   "who": "N",
+   "say": "In June 1699, the survivors gave up and sailed away. Many Scots never forgave England.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.5,
+      "s": 0.8,
+      "move": [
+       0.35,
+       0.8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Sharing a king didn't mean sharing his help."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "beeston",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "England's colonies were told: don't even sell the Scots food.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #darienscheme #scotland #jamaica #historytok",
+ "youtube_title": "England's Colonies Were Ordered Not to Help Scotland #shorts",
+ "tags": [
+  "darien scheme",
+  "king william iii",
+  "jamaica",
+  "scottish history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://distantreader.org/stacks/earlyprint/txt/A76333.txt",
+  "https://prod.british-history.ac.uk/node/61732",
+  "https://www.historic-uk.com/HistoryUK/HistoryofScotland/The-Darien-Scheme/",
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://en.wikipedia.org/wiki/William_Beeston"
+ ]
+}

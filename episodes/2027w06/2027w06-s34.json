@@ -1,0 +1,194 @@
+{
+ "id": "2027w06-s34",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "Bought and Sold for English Gold?",
+ "hook": "BOUGHT AND SOLD?",
+ "topic": "Act of Union 1707",
+ "music": "playful",
+ "cast": {
+  "lord": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#3A2A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#E8E4DA",
+   "skin": "light",
+   "name": "Scottish lord"
+  },
+  "widow": {
+   "preset": "peasantW",
+   "name": "Scottish saver"
+  }
+ },
+ "voices": {
+  "lord": "bm_george",
+  "widow": "bf_emma"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A famous Scottish poem says Scotland's leaders were bought and sold for English gold.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "lord",
+      "x": 0.4,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "ACT OF UNION"
+     }
+    ],
+    "place": "Edinburgh · 1707"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1690s, Scots lost a fortune on a failed colony in Darien, in Panama.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "widow",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Darien, Panama · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1707, Scotland's parliament voted to join England as Great Britain. The deal paid back many Darien investors.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "GREAT BRITAIN",
+    "sub": "Scotland and England unite · 1707",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "widow",
+   "say": "So the lords got paid, and we got a new country?",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "widow",
+      "x": 0.32,
+      "mood": "angry",
+      "pose": "point"
+     },
+     {
+      "id": "lord",
+      "x": 0.68,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "lord",
+   "say": "It's called politics, madam."
+  },
+  {
+   "who": "N",
+   "say": "Records show London did send money north to some Scottish politicians. Decades later, Robert Burns wrote this:",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "lord",
+      "x": 0.4,
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "We're bought and sold for English gold. Such a parcel of rogues in a nation!",
+   "show": {
+    "k": "quote",
+    "text": "We're bought and sold for English gold — Such a parcel of rogues in a nation!",
+    "who": "Robert Burns, \"Such a Parcel of Rogues in a Nation\", 1791"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians still argue how much that money changed the vote."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "widow",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "lord",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Was Scotland really bought and sold for English gold?\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #scotland #robertburns #actofunion #historytok",
+ "youtube_title": "Bought and Sold for English Gold? #shorts",
+ "tags": [
+  "act of union 1707",
+  "robert burns",
+  "darien scheme",
+  "scottish history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Such_a_Parcel_of_Rogues_in_a_Nation",
+  "https://en.wikipedia.org/wiki/Acts_of_Union_1707",
+  "https://en.wikipedia.org/wiki/Treaty_of_Union",
+  "https://www.nls.uk/collections/rare-books/collections/union-of-parliaments",
+  "https://www.rbwf.org.uk/poems/such-a-parcel-of-rogues-in-a-nation-"
+ ],
+ "thumbnail": {
+  "text": "WAS SCOTLAND BOUGHT?"
+ }
+}

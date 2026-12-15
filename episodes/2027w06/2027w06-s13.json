@@ -1,0 +1,282 @@
+{
+ "id": "2027w06-s13",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "A Newspaper Said Bat-People Lived on the Moon",
+ "hook": "BAT-PEOPLE ON THE MOON",
+ "topic": "Great Moon Hoax",
+ "music": "playful",
+ "cast": {
+  "herschel": {
+   "skin": "light",
+   "hair": "curly",
+   "hairColor": "#5A4632",
+   "outfit": "coat",
+   "color": "#262322",
+   "hold": "telescope",
+   "name": "John Herschel"
+  },
+  "locke": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#6A4A2A",
+   "outfit": "coat",
+   "color": "#3A2A1E",
+   "hat": "tophat",
+   "hatColor": "#262322",
+   "name": "Richard Adams Locke"
+  },
+  "newsboy": {
+   "preset": "child",
+   "hat": "cap",
+   "hatColor": "#6A5A48",
+   "outfit": "overalls",
+   "name": "Newsboy"
+  },
+  "gent": {
+   "preset": "noble",
+   "color": "#2F5A3A",
+   "stache": "bush",
+   "name": "New York reader"
+  }
+ },
+ "voices": {
+  "newsboy": "am_eric",
+  "gent": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1835, a New York newspaper told readers that bat-people lived on the Moon.",
+   "show": {
+    "k": "scene",
+    "bg": "moon",
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.5,
+      "s": 0.55,
+      "text": "MAN-BATS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BAT-PEOPLE?!",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The paper was The Sun, a cheap new daily sold on the streets of New York City.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "newsboy",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "book",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "THE SUN"
+     }
+    ],
+    "place": "New York, USA · August 1835"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It claimed John Herschel, a famous British astronomer, had spotted life on the Moon with a giant telescope.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "herschel",
+      "x": 0.4,
+      "pose": "aim",
+      "mood": "happy",
+      "hold": "telescope"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "herschel",
+     "text": "John Herschel, astronomer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Over six days, it got wilder: Moon forests, one-horned blue goats, and beavers walking on two legs.",
+   "show": {
+    "k": "scene",
+    "bg": "moon",
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.25,
+      "s": 0.5
+     },
+     {
+      "k": "rock",
+      "x": 0.7,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WALKING BEAVERS",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "newsboy",
+   "say": "Extra! Extra! Bat-people on the Moon!",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "newsboy",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "book",
+      "s": 0.8
+     }
+    ],
+    "cam": "close",
+    "focus": "newsboy"
+   }
+  },
+  {
+   "who": "gent",
+   "say": "Bat-people? Give me two copies!",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.45,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "gent"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Herschel had no idea. The real writer was a Sun reporter named Richard Adams Locke.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "locke",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug",
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "locke",
+     "text": "Richard Adams Locke"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Even after the truth came out, readers mostly laughed, and kept buying The Sun.",
+   "show": {
+    "k": "card",
+    "label": "Days of fake Moon news",
+    "big": "6",
+    "sub": "The Sun, August 1835",
+    "cast": [
+     {
+      "id": "locke",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "newsboy",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "gent",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A newspaper told New York there were bat-people on the Moon. People bought it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #greatmoonhoax #hoax #historytok #funnyhistory",
+ "youtube_title": "A Newspaper Said Bat-People Lived on the Moon #shorts",
+ "tags": [
+  "great moon hoax",
+  "new york sun",
+  "richard adams locke",
+  "john herschel",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
+  "https://www.history.com/this-day-in-history/august-25/the-great-moon-hoax",
+  "https://www.smithsonianmag.com/history/the-great-moon-hoax-was-simply-a-sign-of-its-time-180955761/",
+  "https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/"
+ ]
+}

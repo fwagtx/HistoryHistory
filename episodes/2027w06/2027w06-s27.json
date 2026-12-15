@@ -1,0 +1,225 @@
+{
+ "id": "2027w06-s27",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "The Colony That Changed President Every Week",
+ "hook": "PRESIDENT FOR A WEEK",
+ "topic": "Darien Colony",
+ "music": "playful",
+ "cast": {
+  "councilA": {
+   "hat": "tricorn",
+   "hatColor": "#2A2A2A",
+   "outfit": "coat",
+   "color": "#2F5A3A",
+   "hair": "long",
+   "hairColor": "#B08A5A",
+   "skin": "light",
+   "name": "Land councillor"
+  },
+  "councilB": {
+   "preset": "captain",
+   "name": "Sea councillor"
+  },
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  }
+ },
+ "voices": {
+  "councilA": "am_eric",
+  "councilB": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Scotland's colony in Panama changed its president every single week.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "councilA",
+      "x": 0.3,
+      "mood": "smug",
+      "pose": "hips"
+     },
+     {
+      "id": "councilB",
+      "x": 0.7,
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.35
+     }
+    ],
+    "place": "New Caledonia, Panama · 1698",
+    "stickers": [
+     {
+      "text": "PRESIDENT: 1 WEEK",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1698, about twelve hundred Scots sailed to Darien, in Panama, to build a trading colony.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "A council of seven was in charge. One account written on the voyage says they agreed the president would last just one week.",
+   "show": {
+    "k": "card",
+    "label": "How Darien was run",
+    "big": "7 BOSSES",
+    "sub": "and a new president every week"
+   }
+  },
+  {
+   "who": "councilA",
+   "say": "I'm president this week, so we do my plan.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "councilA",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "point"
+     },
+     {
+      "id": "councilB",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "councilB",
+   "say": "Lovely. Next week I'm president, and we undo it."
+  },
+  {
+   "who": "N",
+   "say": "The writer warned it would make everything uncertain. The others went ahead anyway.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Meanwhile fever spread, food ran short, and the leaders kept quarreling. After about eight months, the survivors left.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Turns out a colony is hard to run like a group project."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "councilA",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland's jungle colony got a new president every week.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #darienscheme #scotland #funnyhistory #historytok",
+ "youtube_title": "The Colony That Changed President Every Week #shorts",
+ "tags": [
+  "darien scheme",
+  "new caledonia",
+  "scotland",
+  "funny history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://electricscotland.com/hiStory/darien/chapter06.htm",
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://www.ancient-origins.net/node/13714",
+  "https://www.historytoday.com/archive/founding-darien-colony"
+ ]
+}

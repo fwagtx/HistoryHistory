@@ -1,0 +1,303 @@
+{
+ "id": "2027w06-s20",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "They Waited 66 Years to Admit the Fairies Were Fake",
+ "hook": "66 YEARS TO CONFESS",
+ "topic": "Cottingley Fairies",
+ "music": "playful",
+ "cast": {
+  "elsie": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#6A4A2A",
+   "outfit": "dress",
+   "color": "#E8E0F0",
+   "name": "Elsie Wright"
+  },
+  "frances": {
+   "skin": "light",
+   "hair": "long",
+   "hairColor": "#8A5A2A",
+   "outfit": "dress",
+   "color": "#F2E8C8",
+   "name": "Frances Griffiths"
+  },
+  "doyle": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#6A4A2A",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#4A4A3A",
+   "tie": true,
+   "name": "Arthur Conan Doyle"
+  },
+  "reporter": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#4A3A2A",
+   "outfit": "suit",
+   "color": "#4A5A6A",
+   "tie": true,
+   "name": "Reporter"
+  }
+ },
+ "voices": {
+  "elsie": "bf_alice",
+  "reporter": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "It took sixty-six years for two cousins to admit their famous fairy photos were fake.",
+   "show": {
+    "k": "card",
+    "label": "Years to confess",
+    "big": "66",
+    "sub": "photos 1917, confession 1983",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1917, Elsie Wright and her little cousin Frances photographed 'fairies' by a stream in their English village.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     },
+     {
+      "id": "frances",
+      "x": 0.6,
+      "pose": "cheer",
+      "mood": "happy",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "place": "Cottingley, England · 1917",
+    "tag": {
+     "id": "elsie",
+     "text": "Elsie Wright"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Even Arthur Conan Doyle, the writer of Sherlock Holmes, said they were real.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "doyle",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "doyle",
+     "text": "Arthur Conan Doyle"
+    }
+   }
+  },
+  {
+   "who": "reporter",
+   "say": "Come on. Were the fairies real?",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "reporter",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "neutral"
+     },
+     {
+      "id": "elsie",
+      "x": 0.65,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "reporter"
+   }
+  },
+  {
+   "who": "elsie",
+   "say": "Let's just say we saw what we saw.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.45,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "elsie"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Finally, in 1983, they admitted it. Elsie had copied fairy drawings from a children's book.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "sad",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "England · 1983"
+   }
+  },
+  {
+   "who": "N",
+   "say": "She added wings, cut them out, and propped them up with hatpins.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "frances",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4,
+      "empty": true
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HATPINS",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But Frances held out on one thing. She insisted the last photo was real until she died in 1986.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "frances",
+      "x": 0.4,
+      "pose": "cross",
+      "mood": "smug",
+      "s": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "frances",
+     "text": "Frances Griffiths"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "elsie",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "frances",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The Cottingley fairy photos fooled the world for 66 years. Then the cousins confessed.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #cottingleyfairies #hoax #historytok #weirdhistory",
+ "youtube_title": "They Waited 66 Years to Admit the Fairies Were Fake #shorts",
+ "tags": [
+  "cottingley fairies",
+  "elsie wright",
+  "frances griffiths",
+  "fairy photos",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+  "https://www.history.com/articles/cottingley-fairies-altered-photos-hoax",
+  "https://time.com/4876824/cottingley-fairies-book/",
+  "https://bookriot.com/how-princess-marys-gift-book-sparked-a-belief-in-the-existence-of-fairies/"
+ ],
+ "thumbnail": {
+  "text": "THE FAIRY PHOTOS WERE PAPER"
+ }
+}

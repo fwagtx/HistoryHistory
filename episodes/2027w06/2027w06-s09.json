@@ -1,0 +1,328 @@
+{
+ "id": "2027w06-s09",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "This 700-Year-Old Mosque Is Made of Mud",
+ "hook": "MADE OF MUD",
+ "topic": "Djinguereber Mosque",
+ "youtube_title": "This 700-Year-Old Mosque Is Made of Mud #shorts",
+ "music": "playful",
+ "tags": [
+  "djinguereber mosque",
+  "timbuktu",
+  "mansa musa",
+  "mud architecture",
+  "history shorts"
+ ],
+ "cast": {
+  "musa": {
+   "skin": "dark",
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#D4A52A",
+   "color2": "#8A5A12",
+   "beard": "goatee",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "name": "Mansa Musa"
+  },
+  "sahili": {
+   "skin": "olive",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#EDE6D6",
+   "beard": "long",
+   "hairColor": "#6A6A6A",
+   "hold": "book",
+   "name": "Abu Ishaq al-Sahili"
+  },
+  "farmer": {
+   "skin": "dark",
+   "hat": "straw",
+   "outfit": "tunic",
+   "color": "#E8D8B0",
+   "hairColor": "#1E1C1B",
+   "name": "Mandinka farmer"
+  },
+  "mali1": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#F2EEE4",
+   "color2": "#3A6A9A",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "Malian trader"
+  }
+ },
+ "voices": {
+  "farmer": "am_liam",
+  "mali1": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of Africa's oldest mosques is made of mud, and it's nearly seven hundred years old.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.35,
+      "text": "DJINGUEREBER"
+     }
+    ],
+    "place": "Timbuktu, Mali · today",
+    "stickers": [
+     {
+      "text": "MUD",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's the Djinguereber Mosque in Timbuktu, a city on the edge of the Sahara Desert.",
+   "show": {
+    "k": "map",
+    "lon": -3,
+    "lat": 16.5,
+    "z0": 2.8,
+    "z1": 3.4,
+    "labels": [
+     [
+      "Timbuktu",
+      -3.0,
+      16.8,
+      0
+     ],
+     [
+      "Sahara Desert",
+      -3.5,
+      19.2,
+      0
+     ],
+     [
+      "Niger River",
+      -3.8,
+      15.6,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Around 1327, Mansa Musa, Mali's famously rich ruler, had it built after his trip to Mecca.",
+   "show": {
+    "k": "scene",
+    "bg": "islamic",
+    "cast": [
+     {
+      "id": "musa",
+      "x": 0.32,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "sahili",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.9,
+      "s": 0.25
+     }
+    ],
+    "place": "Timbuktu · 1327",
+    "tag": {
+     "id": "musa",
+     "text": "Mansa Musa, ruler of Mali"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its walls are mud mixed with straw, with wooden beams sticking out.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "sahili",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.8,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "MUD + STRAW + WOOD",
+      "at": 1.0,
+      "color": "#B8860B"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But mud has one problem: rain washes it away.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.78,
+      "s": 0.3,
+      "label": "MUD"
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "farmer",
+   "say": "Everybody grab a bucket!",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "mali1",
+      "x": 0.65,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So every year, the people of Timbuktu climb up and give it a fresh coat of mud, together.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "mali1",
+      "x": 0.6,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.82,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "EVERY YEAR",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "That teamwork is why a mud building has outlasted the empire that built it.",
+   "show": {
+    "k": "card",
+    "label": "Djinguereber Mosque",
+    "big": "1327 → TODAY",
+    "sub": "a UNESCO World Heritage Site"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history you didn't learn in school.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "musa",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "This mud building has stood for almost 700 years.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #timbuktu #maliempire #africanhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Djinguereber_Mosque",
+  "https://www.africanews.com/2025/10/13/timbuktu-marks-700-years-of-iconic-mosque-with-community-celebration-and-restoration/",
+  "https://artsandculture.google.com/story/pwWBjgmaagX5JA",
+  "https://whc.unesco.org/en/list/119/"
+ ],
+ "thumbnail": {
+  "text": "A 700-YEAR-OLD MUD MOSQUE"
+ }
+}

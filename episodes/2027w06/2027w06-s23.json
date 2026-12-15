@@ -1,0 +1,300 @@
+{
+ "id": "2027w06-s23",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "P.T. Barnum's Mermaid Was Half Monkey",
+ "hook": "BARNUM'S MONKEY MERMAID",
+ "topic": "Feejee Mermaid",
+ "music": "playful",
+ "cast": {
+  "barnum": {
+   "skin": "light",
+   "hair": "curly",
+   "hairColor": "#3A2A1E",
+   "outfit": "suit",
+   "color": "#1E1C1B",
+   "tie": "#A8322A",
+   "name": "P.T. Barnum"
+  },
+  "gent": {
+   "preset": "noble",
+   "color": "#2F5A3A",
+   "stache": "bush",
+   "name": "New York reader"
+  },
+  "lyman": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#6A4A2A",
+   "beard": "full",
+   "outfit": "coat",
+   "color": "#3A2A1E",
+   "hat": "tophat",
+   "hatColor": "#262322",
+   "glasses": "round",
+   "name": "Levi Lyman"
+  }
+ },
+ "voices": {
+  "barnum": "am_fenrir",
+  "lyman": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1842, P.T. Barnum showed New York a 'mermaid'. It was half monkey, half fish.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "barnum",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 0.45,
+      "label": "MERMAID"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HALF MONKEY",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Barnum was an American showman who ran a museum of oddities in New York City.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "barnum",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.4,
+      "flag": "usa1859"
+     }
+    ],
+    "place": "New York City · 1842",
+    "tag": {
+     "id": "barnum",
+     "text": "P.T. Barnum, showman"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He rented the mermaid from Moses Kimball, who ran a museum in Boston.",
+   "show": {
+    "k": "map",
+    "lon": -73.0,
+    "lat": 41.5,
+    "z0": 2.0,
+    "z1": 2.5,
+    "date": "1842",
+    "labels": [
+     [
+      "BOSTON",
+      -71.06,
+      42.36,
+      0
+     ],
+     [
+      "NEW YORK CITY",
+      -74.0,
+      40.7,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -71.06,
+      42.36
+     ],
+     [
+      -74.0,
+      40.7
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then a 'Doctor Griffin', a naturalist, toured claiming it was real. He was really Barnum's friend, Levi Lyman.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "lyman",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.4,
+      "text": "DR. GRIFFIN"
+     }
+    ],
+    "tag": {
+     "id": "lyman",
+     "text": "Levi Lyman, \"Dr. Griffin\""
+    }
+   }
+  },
+  {
+   "who": "barnum",
+   "say": "Make the posters beautiful! A lovely lady with a fish tail!",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "barnum",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "lyman",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "cam": "close",
+    "focus": "barnum"
+   }
+  },
+  {
+   "who": "lyman",
+   "say": "But it's a dried-up monkey!",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "lyman",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "lyman"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Inside, crowds found a shriveled monkey's top half sewn onto a fish's tail.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "MONKEY + FISH",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "People paid to see it anyway. Fake or not, it made Barnum even more famous.",
+   "show": {
+    "k": "card",
+    "label": "What the Feejee Mermaid really was",
+    "big": "MONKEY + FISH",
+    "sub": "shown by Barnum, 1842",
+    "cast": [
+     {
+      "id": "barnum",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "barnum",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "lyman",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Barnum's posters showed a beautiful mermaid. The real thing was a monkey sewn to a fish.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ptbarnum #mermaid #historytok #weirdhistory",
+ "youtube_title": "P.T. Barnum's Mermaid Was Half Monkey #shorts",
+ "tags": [
+  "feejee mermaid",
+  "p.t. barnum",
+  "levi lyman",
+  "moses kimball",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fiji_mermaid",
+  "https://www.livescience.com/56037-feejee-mermaid.html",
+  "https://lostmuseum.cuny.edu/archive/exhibit/mermaid",
+  "https://hoaxes.org/archive/permalink/the_feejee_mermaid"
+ ]
+}

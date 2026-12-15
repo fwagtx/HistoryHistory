@@ -1,0 +1,249 @@
+{
+ "id": "2027w06-s30",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "Scotland's One Win in the Panama Jungle",
+ "hook": "SCOTLAND'S ONE WIN",
+ "topic": "Battle of Toubacanti",
+ "music": "playful",
+ "cast": {
+  "campbell": {
+   "preset": "redcoat",
+   "hold": "sword",
+   "hair": "long",
+   "hairColor": "#6A3A22",
+   "skin": "light",
+   "name": "Captain Alexander Campbell of Fonab"
+  },
+  "kuna": {
+   "hair": "long",
+   "hairColor": "#1E1A16",
+   "outfit": "tunic",
+   "color": "#C9A23A",
+   "color2": "#A8322A",
+   "skin": "tan",
+   "name": "Kuna man"
+  },
+  "spanish": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#E8E4DA",
+   "color2": "#A8322A",
+   "hair": "long",
+   "hairColor": "#2A1E16",
+   "stache": "thin",
+   "skin": "light",
+   "name": "Spanish officer"
+  },
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  }
+ },
+ "voices": {
+  "campbell": "am_liam",
+  "kuna": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Scotland's Panama colony won exactly one real battle. Then it lost everything anyway.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "campbell",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.75,
+      "s": 0.55,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "place": "Toubacanti, Panama · 1700"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By 1700, about thirteen hundred new Scots were trying again at Darien. Spain, which claimed the land, wanted them out.",
+   "show": {
+    "k": "flag",
+    "flag": "spain_burgundy",
+    "label": "THE SPANISH EMPIRE",
+    "sub": "claimed Darien · 1700",
+    "bg": "jungle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then Captain Alexander Campbell of Fonab, a tough Scottish soldier, arrived.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "campbell",
+      "x": 0.42,
+      "pose": "salute",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "campbell",
+     "text": "Captain Campbell of Fonab"
+    }
+   }
+  },
+  {
+   "who": "campbell",
+   "say": "We don't wait for them. We go to them.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "campbell",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "shout"
+     },
+     {
+      "id": "kuna",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "kuna",
+   "say": "We know the way."
+  },
+  {
+   "who": "N",
+   "say": "With Kuna allies, his men attacked the Spanish fort at Toubacanti, and the Spanish fled.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "kuna",
+      "x": 0.3,
+      "mood": "angry"
+     },
+     {
+      "id": "campbell",
+      "x": 0.55,
+      "mood": "shout",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "stickers": [
+     {
+      "text": "VICTORY",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But Spanish warships soon surrounded Fort Saint Andrew. After about a month, the Scots surrendered and were allowed to leave.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.35,
+      "mood": "sad",
+      "hold": "flag",
+      "flag": "white"
+     },
+     {
+      "id": "spanish",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One brave win can't save a plan that's already broken."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "campbell",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "kuna",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland's jungle colony won one battle. It wasn't enough.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #darienscheme #scotland #panama #historytok",
+ "youtube_title": "Scotland's One Win in the Panama Jungle #shorts",
+ "tags": [
+  "battle of toubacanti",
+  "darien scheme",
+  "campbell of fonab",
+  "panama",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://www.nms.ac.uk/discover-catalogue/the-darien-scheme",
+  "https://www.historytoday.com/archive/founding-darien-colony",
+  "https://www.scotsman.com/arts-and-culture/the-darien-scheme-the-colonial-dream-that-altered-course-of-scotlands-history-1708279"
+ ]
+}

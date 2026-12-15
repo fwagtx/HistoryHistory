@@ -1,0 +1,227 @@
+{
+ "id": "2027w06-s32",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "London Pulled Out, So Scotland Went All In",
+ "hook": "SCOTLAND WENT ALL IN",
+ "topic": "Company of Scotland",
+ "music": "playful",
+ "cast": {
+  "investor": {
+   "hat": "tricorn",
+   "hatColor": "#3A2A1E",
+   "outfit": "coat",
+   "color": "#6A4A2A",
+   "color2": "#C9A23A",
+   "hair": "long",
+   "hairColor": "#8A6A4A",
+   "skin": "peach",
+   "name": "Scottish investor"
+  },
+  "widow": {
+   "preset": "peasantW",
+   "name": "Scottish saver"
+  },
+  "eic": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#8A2A2A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#D8D2C4",
+   "skin": "light",
+   "stache": "thin",
+   "name": "East India Company director"
+  }
+ },
+ "voices": {
+  "investor": "am_eric",
+  "widow": "bf_emma"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "When London refused to invest, a whole country decided to pay for the plan itself.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.35,
+      "hold": "pen",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "scrollbig",
+      "x": 0.85,
+      "s": 0.4,
+      "text": "SIGN HERE"
+     }
+    ],
+    "place": "Edinburgh · 26 February 1696"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1695, Scotland created the Company of Scotland to trade overseas, just like England did.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.3,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.68,
+      "s": 0.7
+     }
+    ],
+    "place": "Scotland · 1695"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Rich Londoners signed up too. But England's East India Company didn't want a rival, and the English money pulled out.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "eic",
+      "x": 0.4,
+      "mood": "angry",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "EAST INDIA CO."
+     }
+    ],
+    "tag": {
+     "id": "eic",
+     "text": "East India Company"
+    }
+   }
+  },
+  {
+   "who": "investor",
+   "say": "Fine. We'll do it ourselves.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.32,
+      "pose": "fist",
+      "mood": "angry"
+     },
+     {
+      "id": "widow",
+      "x": 0.68,
+      "mood": "happy",
+      "hold": "coin"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "widow",
+   "say": "Count me in. Here are my savings."
+  },
+  {
+   "who": "N",
+   "say": "Landowners, merchants, whole towns and ordinary savers signed. By August 1696, they had promised four hundred thousand pounds.",
+   "show": {
+    "k": "card",
+    "label": "Promised by August 1696",
+    "big": "£400,000",
+    "sub": "about a quarter of Scotland's spare cash was lost"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Most of it went on a colony in Panama that failed within two years.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "place": "Darien, Panama · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Going all in feels brave, until it's all gone."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "widow",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland put a huge part of its spare cash into one company.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #companyofscotland #darienscheme #moneyhistory #historytok",
+ "youtube_title": "London Pulled Out, So Scotland Went All In #shorts",
+ "tags": [
+  "company of scotland",
+  "darien scheme",
+  "east india company",
+  "scottish history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://nls.uk/exhibitions/scotland-and-darien/company-of-scotland-subscribers",
+  "https://nls.uk/exhibitions/scotland-and-darien",
+  "https://www.natwestgroup.com/heritage/history-100/objects-by-theme/shaping-our-future-together/subscription-list-1696.html",
+  "https://www.nms.ac.uk/discover-catalogue/the-darien-scheme",
+  "https://en.wikipedia.org/wiki/Company_of_Scotland"
+ ]
+}

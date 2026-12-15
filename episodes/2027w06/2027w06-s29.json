@@ -1,0 +1,247 @@
+{
+ "id": "2027w06-s29",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "A Sermon Saved Him From a Hurricane",
+ "hook": "SAVED BY A SERMON",
+ "topic": "Archibald Stobo",
+ "music": "playful",
+ "cast": {
+  "stobo": {
+   "outfit": "coat",
+   "color": "#1E1E22",
+   "color2": "#E8E4DA",
+   "hair": "long",
+   "hairColor": "#6A4A2A",
+   "skin": "light",
+   "name": "Archibald Stobo"
+  },
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  }
+ },
+ "voices": {
+  "stobo": "am_puck",
+  "settler": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1700, a Scottish minister skipped one night on his ship to preach, and that saved his life.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "stobo",
+      "x": 0.42,
+      "hold": "book",
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "Charleston, Carolina · September 1700",
+    "tag": {
+     "id": "stobo",
+     "text": "Archibald Stobo, minister"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Archibald Stobo had gone with Scotland's failed colony in Darien, in Panama.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "stobo",
+      "x": 0.4,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Heading home, his damaged ship, the Rising Sun, stopped off Charleston. It was too big to cross the sandbar into the harbor.",
+   "show": {
+    "k": "map",
+    "lon": -79.0,
+    "lat": 22.0,
+    "z0": 1.4,
+    "z1": 1.6,
+    "date": "1700",
+    "labels": [
+     [
+      "Darien",
+      -77.65,
+      8.9,
+      14
+     ],
+     [
+      "Charleston",
+      -79.93,
+      32.78,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -77.65,
+      8.9
+     ],
+     [
+      -80.0,
+      14.0
+     ],
+     [
+      -84.5,
+      21.5
+     ],
+     [
+      -80.0,
+      25.5
+     ],
+     [
+      -79.93,
+      32.78
+     ]
+    ]
+   }
+  },
+  {
+   "who": "settler",
+   "say": "Minister, the town wants you to come and preach!",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "stobo",
+      "x": 0.68,
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "stobo",
+   "say": "Then I'll go ashore. Back soon."
+  },
+  {
+   "who": "N",
+   "say": "Stobo, his wife and a few others went into town. That night, a hurricane hit.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.5,
+      "s": 0.8
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "cam": "shake",
+    "stickers": [
+     {
+      "text": "HURRICANE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Rising Sun sank. More than a hundred people on board died.",
+   "show": {
+    "k": "card",
+    "label": "The Rising Sun, 1700",
+    "big": "100+ lost",
+    "sub": "Stobo was ashore preaching"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Stobo stayed in South Carolina and became a well-known minister there."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "stobo",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "settler",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "One sermon kept this minister off a doomed ship.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #charleston #darienscheme #hurricane #historytok",
+ "youtube_title": "A Sermon Saved Him From a Hurricane #shorts",
+ "tags": [
+  "archibald stobo",
+  "rising sun",
+  "charleston",
+  "darien scheme",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.logcollegepress.com/archibald-stobo-c-16701741/",
+  "https://www.logcollegepress.com/blog/2020/5/2/a-letter-from-caledonia-and-more-by-archibald-stobo",
+  "https://www.usdeadlyevents.com/?p=141",
+  "https://www.ccpl.org/charleston-time-machine/lowcountry-hurricane-history",
+  "https://en.wikipedia.org/wiki/Darien_scheme"
+ ]
+}

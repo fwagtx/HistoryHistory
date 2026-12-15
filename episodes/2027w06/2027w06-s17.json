@@ -1,0 +1,274 @@
+{
+ "id": "2027w06-s17",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "The Fake Fossil That Fooled Science for 41 Years",
+ "hook": "THE FAKE MISSING LINK",
+ "topic": "Piltdown Man",
+ "music": "playful",
+ "cast": {
+  "dawson": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#6A5A48",
+   "hat": "bowler",
+   "hatColor": "#2A2A2A",
+   "name": "Charles Dawson"
+  },
+  "woodward": {
+   "skin": "light",
+   "hair": "bald",
+   "hairColor": "#8A8A8A",
+   "stache": "brush",
+   "beard": "goatee",
+   "outfit": "suit",
+   "color": "#262322",
+   "glasses": "round",
+   "name": "Arthur Smith Woodward"
+  }
+ },
+ "voices": {
+  "dawson": "bm_lewis",
+  "woodward": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "For forty-one years, one of the world's most famous fossils was a fake.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "woodward",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "PILTDOWN MAN"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FAKE!",
+      "at": 1.5,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1912, Charles Dawson, an amateur fossil hunter, said he'd found skull pieces in a gravel pit.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Piltdown, England · 1912",
+    "tag": {
+     "id": "dawson",
+     "text": "Charles Dawson"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He brought them to Arthur Smith Woodward at London's Natural History Museum.",
+   "show": {
+    "k": "map",
+    "lon": -0.3,
+    "lat": 51.3,
+    "z0": 3.0,
+    "z1": 3.6,
+    "date": "1912",
+    "labels": [
+     [
+      "PILTDOWN",
+      0.05,
+      50.98,
+      0
+     ],
+     [
+      "LONDON",
+      -0.12,
+      51.5,
+      0
+     ]
+    ],
+    "route": [
+     [
+      0.05,
+      50.98
+     ],
+     [
+      -0.12,
+      51.5
+     ]
+    ]
+   }
+  },
+  {
+   "who": "woodward",
+   "say": "A human skull with an ape's jaw. The missing link!",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "woodward",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shock"
+     },
+     {
+      "id": "dawson",
+      "x": 0.7,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "woodward",
+    "tag": {
+     "id": "woodward",
+     "text": "Arthur Smith Woodward"
+    }
+   }
+  },
+  {
+   "who": "dawson",
+   "say": "And an Englishman, no less!",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "dawson"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scientists thought it was a step between apes and humans, and it went into science books."
+  },
+  {
+   "who": "N",
+   "say": "In 1953, new chemical tests showed the bones weren't ancient. The jaw came from an orangutan, with filed-down teeth.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "woodward",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ORANGUTAN JAW",
+      "at": 1.0,
+      "color": "#C23A2A"
+     },
+     {
+      "text": "FILED TEETH",
+      "at": 2.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Someone had even stained the bones brown to make them look old.",
+   "show": {
+    "k": "card",
+    "label": "How long Piltdown Man fooled science",
+    "big": "41 YEARS",
+    "sub": "found 1912, exposed 1953",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.75,
+      "mood": "scared",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "woodward",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The 'missing link' in science books for 41 years was an orangutan jaw with filed teeth.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #piltdownman #hoax #historytok #science",
+ "youtube_title": "The Fake Fossil That Fooled Science for 41 Years #shorts",
+ "tags": [
+  "piltdown man",
+  "charles dawson",
+  "missing link",
+  "fossil hoax",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Piltdown_Man",
+  "https://www.nhm.ac.uk/discover/news/2016/august/piltdown-man-charles-dawson-likely-fraudster.html",
+  "https://www.pbs.org/wgbh/aso/databank/entries/do53pi.html",
+  "https://www.sciencenews.org/article/notorious-ape-man-fossil-hoax-pinned-one-wrongdoer"
+ ]
+}

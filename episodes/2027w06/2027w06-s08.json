@@ -1,0 +1,304 @@
+{
+ "id": "2027w06-s08",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "Ibn Battuta Thought Hippos Were Elephants",
+ "hook": "ELEPHANTS? NOPE.",
+ "topic": "Ibn Battuta",
+ "youtube_title": "Ibn Battuta Thought Hippos Were Elephants #shorts",
+ "music": "playful",
+ "tags": [
+  "ibn battuta",
+  "hippos",
+  "niger river",
+  "mali empire",
+  "history shorts"
+ ],
+ "cast": {
+  "battuta": {
+   "skin": "olive",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#4A6A8A",
+   "color2": "#EDE6D6",
+   "beard": "full",
+   "hairColor": "#2A1E16",
+   "hold": "book",
+   "name": "Ibn Battuta"
+  },
+  "merchant2": {
+   "skin": "olive",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#6A8A4A",
+   "beard": "full",
+   "hairColor": "#2A1E16",
+   "name": "Abu Bakr ibn Ya'qub, merchant"
+  }
+ },
+ "voices": {
+  "battuta": "bm_george",
+  "merchant2": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The most famous traveller of the Middle Ages once mistook hippos for elephants.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "place": "Niger River, Mali · 1352",
+    "tag": {
+     "id": "battuta",
+     "text": "Ibn Battuta, Moroccan traveller"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Ibn Battuta, from Morocco, spent nearly thirty years travelling, from China to Mali.",
+   "show": {
+    "k": "map",
+    "lon": -3,
+    "lat": 22,
+    "z0": 1.3,
+    "z1": 1.5,
+    "date": "1352",
+    "route": [
+     [
+      -5.0,
+      34.0
+     ],
+     [
+      -4.3,
+      31.3
+     ],
+     [
+      -4.98,
+      23.6
+     ],
+     [
+      -7.0,
+      17.3
+     ],
+     [
+      -3.0,
+      16.8
+     ]
+    ],
+    "labels": [
+     [
+      "Fez",
+      -5.0,
+      34.0,
+      0
+     ],
+     [
+      "Mali",
+      -7.0,
+      17.3,
+      0
+     ],
+     [
+      "Niger River",
+      -3.0,
+      16.8,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1352, while travelling through the Mali Empire, he reached the banks of the Niger River.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.35,
+      "pose": "walk",
+      "mood": "happy"
+     },
+     {
+      "id": "merchant2",
+      "x": 0.68,
+      "pose": "walk",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He spotted some huge animals grazing by the water.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.7,
+      "s": 0.45,
+      "label": "HUGE ANIMALS"
+     },
+     {
+      "k": "tree",
+      "x": 0.9,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "battuta",
+   "say": "Elephants! Look at them all!",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "merchant2",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "merchant2",
+   "say": "Those are river horses. Hippos."
+  },
+  {
+   "who": "N",
+   "say": "He described them as bigger than horses, with heads like horses and legs like elephants.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HORSE HEAD",
+      "at": 0.8,
+      "color": "#2F6FC2"
+     },
+     {
+      "text": "ELEPHANT LEGS",
+      "at": 2.2,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He saw them again later, sailing down the Niger. Even history's greatest traveller got surprised sometimes.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.78,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "RIVER HORSES",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "battuta",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "merchant2",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "History's greatest traveller vs. a hippo.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ibnbattuta #maliempire #funnyhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ibn_Battuta",
+  "https://www.dailymaverick.co.za/article/2021-03-11-across-the-sahara-to-mali-ibn-battutas-never-ending-trip",
+  "https://faculty.tnstate.edu/tcorse/h120/ibn_battuta.htm",
+  "https://orias.berkeley.edu/node/176"
+ ],
+ "thumbnail": {
+  "text": "HE THOUGHT HIPPOS WERE ELEPHANTS"
+ }
+}

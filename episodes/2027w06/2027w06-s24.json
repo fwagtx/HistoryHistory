@@ -1,0 +1,261 @@
+{
+ "id": "2027w06-s24",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "He Faked Being From Taiwan and Fooled London",
+ "hook": "FAKE FOREIGNER FOOLS LONDON",
+ "topic": "George Psalmanazar",
+ "music": "playful",
+ "cast": {
+  "psal": {
+   "skin": "light",
+   "hair": "long",
+   "hairColor": "#E0C080",
+   "outfit": "robe",
+   "color": "#B84A2A",
+   "color2": "#C9A240",
+   "hat": "turban",
+   "hatColor": "#2F7A6A",
+   "name": "George Psalmanazar"
+  },
+  "scholar": {
+   "preset": "noble",
+   "hat": "tricorn",
+   "hatColor": "#262322",
+   "hair": "long",
+   "hairColor": "#E8E4DC",
+   "color": "#3A2A6A",
+   "name": "London scholar"
+  }
+ },
+ "voices": {
+  "psal": "am_puck",
+  "scholar": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1704, a pale European convinced London he came from Formosa, the island we now call Taiwan.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.75,
+      "s": 0.4,
+      "flag": "uk1606"
+     }
+    ],
+    "place": "London, England · 1704",
+    "stickers": [
+     {
+      "text": "FROM TAIWAN?",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He called himself George Psalmanazar. Nobody knows his real name, but he was probably French.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "psal",
+     "text": "\"George Psalmanazar\""
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Few Europeans had been to Formosa, so he made everything up.",
+   "show": {
+    "k": "scene",
+    "bg": "japan",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ALL MADE UP",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He wrote a hit book about it, with an invented alphabet, laws and clothes.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "FORMOSAN ALPHABET"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "To seem exotic, he ate raw meat with spices and slept sitting up in a chair.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "scholar",
+   "say": "Then why is your skin so pale?",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "scholar",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "psal",
+      "x": 0.65,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "scholar"
+   }
+  },
+  {
+   "who": "psal",
+   "say": "Our nobles live underground, sir. No sun!",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "psal"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Experts doubted him, but he still spent months at Oxford. Later, he admitted everything.",
+   "show": {
+    "k": "card",
+    "label": "His made-up book about Formosa",
+    "big": "1704",
+    "sub": "Formosa is today's Taiwan",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.75,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "psal",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A European faked being from Taiwan, invented a whole culture, and London believed him.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #hoax #taiwan #historytok #weirdhistory",
+ "youtube_title": "He Faked Being From Taiwan and Fooled London #shorts",
+ "tags": [
+  "george psalmanazar",
+  "formosa",
+  "taiwan history",
+  "impostor",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/George_Psalmanazar",
+  "https://publicdomainreview.org/essay/made-in-taiwan-how-a-frenchman-fooled-18th-century-london",
+  "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Psalmanazar,_George",
+  "https://cdn.antiquestradegazette.com/news/2004/psalmanazar-the-formosan-fraud"
+ ],
+ "thumbnail": {
+  "text": "HE FAKED BEING FROM TAIWAN"
+ }
+}

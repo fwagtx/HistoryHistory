@@ -1,0 +1,292 @@
+{
+ "id": "2027w06-s18",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "DNA Finally Caught the Piltdown Faker",
+ "hook": "WHO FAKED PILTDOWN MAN?",
+ "topic": "Piltdown Man",
+ "music": "playful",
+ "cast": {
+  "doyle": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#6A4A2A",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#4A4A3A",
+   "tie": true,
+   "name": "Arthur Conan Doyle"
+  },
+  "dawson": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "walrus",
+   "outfit": "suit",
+   "color": "#6A5A48",
+   "hat": "bowler",
+   "hatColor": "#2A2A2A",
+   "name": "Charles Dawson"
+  },
+  "woodward": {
+   "skin": "light",
+   "hair": "bald",
+   "hairColor": "#8A8A8A",
+   "stache": "brush",
+   "beard": "goatee",
+   "outfit": "suit",
+   "color": "#262322",
+   "glasses": "round",
+   "name": "Arthur Smith Woodward"
+  },
+  "lab": {
+   "preset": "scientist",
+   "hair": "bun",
+   "hairColor": "#3A2A1E",
+   "skin": "light",
+   "name": "Museum scientist"
+  },
+  "priest": {
+   "preset": "monk",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "outfit": "robe",
+   "color": "#262322",
+   "name": "A priest"
+  }
+ },
+ "voices": {
+  "dawson": "bm_lewis",
+  "lab": "af_heart"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Piltdown Man was exposed as fake in 1953. But who faked it? That took sixty more years.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WHODUNIT?",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The famous 'missing link' fossil was really a medieval human skull and an orangutan's jaw.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.4,
+      "s": 0.5,
+      "label": "PILTDOWN MAN"
+     },
+     {
+      "k": "column",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "London, England · 1953"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Suspects piled up: museum scientists, a priest, even Arthur Conan Doyle, the writer of Sherlock Holmes.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "woodward",
+      "x": 0.25,
+      "pose": "shrug",
+      "mood": "scared"
+     },
+     {
+      "id": "priest",
+      "x": 0.5,
+      "pose": "cross",
+      "mood": "shock"
+     },
+     {
+      "id": "doyle",
+      "x": 0.75,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 2016, scientists tested every piece with CT scans and DNA.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "lab",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "neutral",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "place": "England · 2016"
+   }
+  },
+  {
+   "who": "lab",
+   "say": "Same putty. Same tricks. On every single piece.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "lab",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "lab"
+   }
+  },
+  {
+   "who": "N",
+   "say": "That meant one main forger, and the trail led to the man who 'found' it: Charles Dawson.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "dawson",
+     "text": "Charles Dawson, fossil hunter"
+    }
+   }
+  },
+  {
+   "who": "dawson",
+   "say": "What? I just find things!",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "scared"
+     }
+    ],
+    "cam": "close",
+    "focus": "dawson"
+   }
+  },
+  {
+   "who": "N",
+   "say": "An archaeologist later found at least thirty-eight other fakes in Dawson's collection.",
+   "show": {
+    "k": "card",
+    "label": "Other fakes in Dawson's collection",
+    "big": "38+",
+    "sub": "Miles Russell, 2003",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.75,
+      "mood": "scared",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "dawson",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "lab",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Piltdown Man was fake. It took DNA and CT scans to find out who faked it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #piltdownman #truecrime #historytok #science",
+ "youtube_title": "DNA Finally Caught the Piltdown Faker #shorts",
+ "tags": [
+  "piltdown man",
+  "charles dawson",
+  "piltdown hoax",
+  "fossil fraud",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Piltdown_Man",
+  "https://www.nhm.ac.uk/discover/news/2016/august/piltdown-man-charles-dawson-likely-fraudster.html",
+  "https://www.pbs.org/wgbh/aso/databank/entries/do53pi.html",
+  "https://www.sciencenews.org/article/notorious-ape-man-fossil-hoax-pinned-one-wrongdoer",
+  "https://en.wikipedia.org/wiki/Charles_Dawson",
+  "https://bournemouth.ac.uk/research/projects/piltdown-man"
+ ],
+ "thumbnail": {
+  "text": "WHO FAKED THE FOSSIL?"
+ }
+}

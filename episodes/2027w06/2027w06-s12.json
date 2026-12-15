@@ -1,0 +1,312 @@
+{
+ "id": "2027w06-s12",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "Two Hostage Princes Escaped and Started an Empire",
+ "hook": "THE GREAT ESCAPE",
+ "topic": "Songhai Empire",
+ "youtube_title": "Two Hostage Princes Escaped and Started an Empire #shorts",
+ "music": "playful",
+ "tags": [
+  "songhai empire",
+  "ali kolon",
+  "sunni dynasty",
+  "mali empire",
+  "history shorts"
+ ],
+ "cast": {
+  "alikolon": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#1F5A4A",
+   "hairColor": "#1E1C1B",
+   "name": "Ali Kolon"
+  },
+  "sulnar": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#E8C25A",
+   "outfit": "robe",
+   "color": "#5A3A7A",
+   "hairColor": "#1E1C1B",
+   "name": "Sulayman Nar"
+  },
+  "sunniali": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#1F5A4A",
+   "color2": "#E8C25A",
+   "beard": "full",
+   "hairColor": "#1E1C1B",
+   "hold": "sword",
+   "name": "Sunni Ali"
+  }
+ },
+ "voices": {
+  "alikolon": "am_puck",
+  "sulnar": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Two princes held hostage by Mali escaped. Their family later built the empire that replaced it.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "alikolon",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "sad"
+     },
+     {
+      "id": "sulnar",
+      "x": 0.65,
+      "pose": "scared",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "place": "Mali royal court · 1300s",
+    "tag": {
+     "id": "alikolon",
+     "text": "Ali Kolon, prince of Gao"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "This story comes from the Tarikh al-Sudan, a chronicle written in Timbuktu around 1655.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "alikolon",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "TARIKH AL-SUDAN"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1300s, Mali ruled Gao, and kept Gao's princes at court as hostages to ensure loyalty.",
+   "show": {
+    "k": "map",
+    "lon": -4,
+    "lat": 14.5,
+    "z0": 1.9,
+    "z1": 2.3,
+    "date": "1300s",
+    "route": [
+     [
+      0.04,
+      16.27
+     ],
+     [
+      -8.4,
+      11.4
+     ]
+    ],
+    "labels": [
+     [
+      "Gao",
+      0.04,
+      16.27,
+      0
+     ],
+     [
+      "Mali's capital",
+      -8.4,
+      11.4,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "alikolon",
+   "say": "Brother, we're getting out of here.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "alikolon",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "sulnar",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "scared"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "sulnar",
+   "say": "Tonight?"
+  },
+  {
+   "who": "N",
+   "say": "The chronicle says they hid food and weapons along the road home, then slipped away.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "alikolon",
+      "x": 0.35,
+      "pose": "run",
+      "mood": "shock"
+     },
+     {
+      "id": "sulnar",
+      "x": 0.6,
+      "pose": "run",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They made it back to Gao, and Ali Kolon became king. His line was later called the Sunni dynasty.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "alikolon",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.7,
+      "s": 0.22,
+      "y": 0.35
+     },
+     {
+      "k": "banner",
+      "x": 0.9,
+      "s": 0.4
+     }
+    ],
+    "place": "Gao · 1300s",
+    "stickers": [
+     {
+      "text": "SUNNI DYNASTY",
+      "at": 1.0,
+      "color": "#B8860B"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "A century later, their descendant Sunni Ali built the Songhai Empire, swallowing Mali's cities.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "tag": {
+     "id": "sunniali",
+     "text": "Sunni Ali, king of Songhai"
+    },
+    "stickers": [
+     {
+      "text": "SONGHAI EMPIRE",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with a twist.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "alikolon",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "sulnar",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Two hostage princes, one escape, a whole new empire.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #songhai #maliempire #africanhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sunni_dynasty",
+  "https://en.wikipedia.org/wiki/Ali_Kolon",
+  "https://en.wikipedia.org/wiki/Songhai_Empire",
+  "https://en.wikipedia.org/wiki/Tarikh_al-Sudan",
+  "https://www.encyclopedia.com/people/history/north-african-history-biographies/sonni-ali"
+ ],
+ "thumbnail": {
+  "text": "HOSTAGES WHO FOUNDED A DYNASTY"
+ }
+}

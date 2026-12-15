@@ -1,0 +1,295 @@
+{
+ "id": "2027w06-s06",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "From Royal Servant to Emperor of Mali",
+ "hook": "SERVANT TO EMPEROR",
+ "topic": "Mansa Sakura",
+ "youtube_title": "From Royal Servant to Emperor of Mali #shorts",
+ "music": "playful",
+ "tags": [
+  "mansa sakura",
+  "mali empire",
+  "ibn khaldun",
+  "african history",
+  "history shorts"
+ ],
+ "cast": {
+  "sakura": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#E8C25A",
+   "outfit": "robe",
+   "color": "#8A5A12",
+   "color2": "#E8C25A",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "Mansa Sakura"
+  },
+  "prince1": {
+   "skin": "dark",
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#2F4A8A",
+   "hairColor": "#1E1C1B",
+   "name": "Mali prince"
+  },
+  "prince2": {
+   "skin": "dark",
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#7A2A2A",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "Another Mali prince"
+  }
+ },
+ "voices": {
+  "sakura": "am_fenrir",
+  "prince1": "am_liam",
+  "prince2": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In the 1280s, a former palace servant took over one of the richest empires in Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "sakura",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "Mali · 1280s",
+    "tag": {
+     "id": "sakura",
+     "text": "Sakura, former royal servant"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "His name was Sakura. The writer Ibn Khaldun says he had been a freed servant of Mali's royal family.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "sakura",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "IBN KHALDUN"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At the time, Mali's princes were fighting over the throne.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "prince1",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "prince2",
+      "x": 0.68,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.5,
+      "s": 0.2,
+      "y": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "prince1",
+   "say": "The crown is mine!",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "prince1",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "shout"
+     },
+     {
+      "id": "prince2",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "prince2",
+   "say": "No, it's mine!"
+  },
+  {
+   "who": "N",
+   "say": "So Sakura grabbed it himself. Then he made Mali even bigger, conquering new lands and trade towns.",
+   "show": {
+    "k": "map",
+    "lon": -5,
+    "lat": 15,
+    "z0": 1.6,
+    "z1": 1.9,
+    "date": "about 1290",
+    "labels": [
+     [
+      "Mali",
+      -8.4,
+      11.6,
+      0
+     ],
+     [
+      "Gao",
+      0.04,
+      16.27,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -8.4,
+      11.6
+     ],
+     [
+      0.04,
+      16.27
+     ]
+    ],
+    "areas": [
+     [
+      -6,
+      14,
+      5,
+      "rgba(212,165,42,0.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Ibn Khaldun says Sakura even made the pilgrimage to Mecca. But on his way home, around 1300, he was killed.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "sakura",
+      "x": 0.4,
+      "pose": "walk",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ABOUT 1300",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "After him, Sundiata's family took the throne back. But a servant had run the empire, and run it well.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "prince1",
+      "x": 0.4,
+      "pose": "sit",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SERVANT → EMPEROR",
+      "at": 1.0,
+      "color": "#B8860B"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with a twist.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "sakura",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "prince1",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The palace servant who took over an empire.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maliempire #africanhistory #medievalhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mansa_Sakura",
+  "https://en.wikipedia.org/wiki/Mali_Empire",
+  "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/mansa-sakura"
+ ]
+}

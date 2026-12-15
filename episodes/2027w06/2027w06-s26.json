@@ -1,0 +1,240 @@
+{
+ "id": "2027w06-s26",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "The Man Behind Darien Lost His Family There",
+ "hook": "HE LOST HIS FAMILY",
+ "topic": "William Paterson",
+ "music": "playful",
+ "cast": {
+  "paterson": {
+   "hat": "tricorn",
+   "hatColor": "#2A2A2A",
+   "outfit": "coat",
+   "color": "#3A4A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#E8E4DA",
+   "skin": "light",
+   "name": "William Paterson"
+  },
+  "hannah": {
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#7A4A6A",
+   "skin": "light",
+   "name": "Hannah Paterson"
+  },
+  "kid": {
+   "preset": "child",
+   "name": "Paterson's child"
+  },
+  "investor": {
+   "hat": "tricorn",
+   "hatColor": "#3A2A1E",
+   "outfit": "coat",
+   "color": "#6A4A2A",
+   "color2": "#C9A23A",
+   "hair": "long",
+   "hairColor": "#8A6A4A",
+   "skin": "peach",
+   "name": "Scottish investor"
+  }
+ },
+ "voices": {
+  "paterson": "bm_daniel",
+  "investor": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The man who dreamed up Scotland's Panama colony lost his own family there.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.45,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "New Caledonia, Panama · 1699",
+    "tag": {
+     "id": "paterson",
+     "text": "William Paterson"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "William Paterson was a Scottish merchant who had helped start the Bank of England in 1694.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.4,
+      "hold": "book",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.45
+     }
+    ],
+    "place": "London · 1694"
+   }
+  },
+  {
+   "who": "paterson",
+   "say": "A Scottish colony in Panama, trading with two oceans!",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "investor",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "investor",
+   "say": "Sounds amazing. Will you go yourself?"
+  },
+  {
+   "who": "N",
+   "say": "He did. In July 1698, he sailed with his wife Hannah and their child.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "mood": "happy"
+     },
+     {
+      "id": "hannah",
+      "x": 0.52,
+      "mood": "happy"
+     },
+     {
+      "id": "kid",
+      "x": 0.7,
+      "s": 0.7
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.15,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Fever and disease killed hundreds, and during the expedition both his wife and child died.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.45,
+      "mood": "sad",
+      "pose": "sit"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Paterson survived, went home, and later backed the 1707 union with England. He even got compensation for his losses.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "GREAT BRITAIN",
+    "sub": "Scotland and England unite · 1707",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He bet everything on his big idea, and paid more than anyone."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "investor",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The man behind Scotland's jungle colony paid the highest price.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #williampaterson #darienscheme #scotland #historytok",
+ "youtube_title": "The Man Behind Darien Lost His Family There #shorts",
+ "tags": [
+  "william paterson",
+  "darien scheme",
+  "bank of england",
+  "scottish history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.natwestgroup.com/heritage/people/william-paterson.html",
+  "https://www.newworldencyclopedia.org/entry/William_Paterson_(banker)",
+  "https://www.undiscoveredscotland.co.uk/usbiography/p/williampaterson.html",
+  "https://electricscotland.com/hiStory/banking/chapter4.htm",
+  "https://en.wikipedia.org/wiki/Darien_scheme"
+ ],
+ "thumbnail": {
+  "text": "DARIEN COST HIM HIS FAMILY"
+ }
+}

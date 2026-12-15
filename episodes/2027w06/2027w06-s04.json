@@ -1,0 +1,269 @@
+{
+ "id": "2027w06-s04",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "One of the World's Oldest Constitutions Was Never Written Down",
+ "hook": "NEVER WRITTEN DOWN",
+ "topic": "Manden Charter",
+ "youtube_title": "One of the World's Oldest Constitutions Was Never Written Down #shorts",
+ "music": "playful",
+ "tags": [
+  "manden charter",
+  "kurukan fuga",
+  "sundiata keita",
+  "mali empire",
+  "history shorts"
+ ],
+ "cast": {
+  "sundiata": {
+   "skin": "dark",
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#2F6A3A",
+   "beard": "full",
+   "hairColor": "#1E1C1B",
+   "hold": "spear",
+   "name": "Sundiata Keita"
+  },
+  "griot": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#C8502A",
+   "outfit": "robe",
+   "color": "#C8502A",
+   "color2": "#F2C94C",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "A griot (jeli)"
+  },
+  "farmer": {
+   "skin": "dark",
+   "hat": "straw",
+   "outfit": "tunic",
+   "color": "#E8D8B0",
+   "hairColor": "#1E1C1B",
+   "name": "Mandinka farmer"
+  }
+ },
+ "voices": {
+  "griot": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of the oldest constitutions in the world was spoken, not written.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "sundiata",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "place": "Kurukan Fuga, Mali · about 1236",
+    "tag": {
+     "id": "sundiata",
+     "text": "Sundiata Keita, first mansa of Mali"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Around 1235, Sundiata Keita won a war and founded the Mali Empire in West Africa.",
+   "show": {
+    "k": "map",
+    "lon": -6,
+    "lat": 14,
+    "z0": 2.2,
+    "z1": 2.6,
+    "date": "1235",
+    "labels": [
+     [
+      "Kangaba",
+      -8.41,
+      11.94,
+      0
+     ],
+     [
+      "Niger River",
+      -4.2,
+      14.6,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -8.2,
+      12,
+      1.5,
+      "rgba(212,165,42,0.35)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Tradition says he gathered leaders at a clearing called Kurukan Fuga to agree on rules.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "sundiata",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "farmer",
+      "x": 0.6,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "griot",
+      "x": 0.8,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.1,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Those rules became the Manden Charter. Griots, West Africa's storytellers, memorized it and passed it on.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.35,
+      "text": "BY HEART"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO PAPER",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "farmer",
+   "say": "So where's the written copy?",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.32,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "griot",
+      "x": 0.68,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "griot",
+   "say": "Right here. In my head."
+  },
+  {
+   "who": "N",
+   "say": "In 2009, UNESCO listed it as heritage of humanity, calling it one of the oldest constitutions anywhere.",
+   "show": {
+    "k": "card",
+    "label": "The Manden Charter",
+    "big": "2009",
+    "sub": "listed by UNESCO; still recited at Kangaba every year"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The words we have were written down much later. For centuries, the laws lived in memory.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history you didn't learn in school.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "sundiata",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A constitution nobody wrote down for centuries.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maliempire #mandencharter #africanhistory #historytok",
+ "sources": [
+  "https://ich.unesco.org/en/RL/manden-charter-proclaimed-in-kurukan-fuga-00290",
+  "https://en.wikipedia.org/wiki/Kurukan_Fuga",
+  "https://en.wikipedia.org/wiki/Mali_Empire"
+ ]
+}

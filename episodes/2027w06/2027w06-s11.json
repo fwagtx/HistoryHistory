@@ -1,0 +1,286 @@
+{
+ "id": "2027w06-s11",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "The King Who Tried to Dig a River to a Desert City",
+ "hook": "A CANAL TO THE DESERT",
+ "topic": "Sunni Ali",
+ "youtube_title": "The King Who Tried to Dig a River to a Desert City #shorts",
+ "music": "playful",
+ "tags": [
+  "sunni ali",
+  "songhai empire",
+  "walata",
+  "african history",
+  "history shorts"
+ ],
+ "cast": {
+  "sunniali": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#F2EEE4",
+   "outfit": "robe",
+   "color": "#1F5A4A",
+   "color2": "#E8C25A",
+   "beard": "full",
+   "hairColor": "#1E1C1B",
+   "hold": "sword",
+   "name": "Sunni Ali"
+  },
+  "digger": {
+   "skin": "dark",
+   "hat": "straw",
+   "outfit": "tunic",
+   "color": "#E8D8B0",
+   "hairColor": "#1E1C1B",
+   "name": "Canal digger"
+  }
+ },
+ "voices": {
+  "sunniali": "am_onyx",
+  "digger": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A king once tried to dig a canal hundreds of kilometres long, just to attack one town.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "Songhai Empire · 1480s",
+    "tag": {
+     "id": "sunniali",
+     "text": "Sunni Ali, king of Songhai"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Sunni Ali, king of the Songhai, the empire that replaced Mali in West Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.35,
+      "pose": "fist",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.12,
+      "s": 0.4
+     },
+     {
+      "k": "tent",
+      "x": 0.8,
+      "s": 0.35
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He had already taken Timbuktu. His secret weapon was a fleet of war boats on the Niger River.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.8,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "RIVER FLEET",
+      "at": 1.0,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But his next target, the town of Walata, sat out in the desert, far from any river.",
+   "show": {
+    "k": "map",
+    "lon": -5,
+    "lat": 16.6,
+    "z0": 2.6,
+    "z1": 3.0,
+    "date": "1480s",
+    "route": [
+     [
+      -4.0,
+      16.7
+     ],
+     [
+      -7.0,
+      17.3
+     ]
+    ],
+    "labels": [
+     [
+      "Walata",
+      -7.0,
+      17.3,
+      0
+     ],
+     [
+      "Lake Faguibine",
+      -4.0,
+      16.7,
+      0
+     ],
+     [
+      "Timbuktu",
+      -3.0,
+      16.8,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "sunniali",
+   "say": "No river? Then we'll make one.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "digger",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "digger",
+   "say": "Through the desert, Your Majesty?"
+  },
+  {
+   "who": "N",
+   "say": "So his workers started digging a canal toward Walata.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "digger",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.35
+     },
+     {
+      "k": "cart",
+      "x": 0.9,
+      "s": 0.3
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1483, an invasion by the Mossi people pulled him away, and the canal was never finished.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.35,
+      "text": "UNFINISHED"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "sunniali",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "digger",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He had a navy. The town was in the desert. So he dug.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #songhai #sunniali #africanhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sunni_Ali",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sunni-ali",
+  "https://www.worldhistory.org/Songhai_Empire/"
+ ]
+}

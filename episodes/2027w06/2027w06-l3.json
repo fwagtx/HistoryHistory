@@ -1,0 +1,2468 @@
+{
+ "id": "2027w06-l3",
+ "format": "long",
+ "date": "2027-02-12",
+ "title": "The Darien Scheme: How Scotland Went Bankrupt",
+ "music": "playful",
+ "cast": {
+  "host": {
+   "preset": "host",
+   "name": "Host"
+  },
+  "paterson": {
+   "hat": "tricorn",
+   "hatColor": "#2A2A2A",
+   "outfit": "coat",
+   "color": "#3A4A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#E8E4DA",
+   "skin": "light",
+   "name": "William Paterson"
+  },
+  "investor": {
+   "hat": "tricorn",
+   "hatColor": "#3A2A1E",
+   "outfit": "coat",
+   "color": "#6A4A2A",
+   "color2": "#C9A23A",
+   "hair": "long",
+   "hairColor": "#8A6A4A",
+   "skin": "peach",
+   "name": "Scottish investor"
+  },
+  "widow": {
+   "preset": "peasantW",
+   "name": "Scottish saver"
+  },
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  },
+  "settlerW": {
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#4A5A7A",
+   "apron": true,
+   "skin": "peach",
+   "name": "Scottish settler"
+  },
+  "william": {
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#6A2A5A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#3A2A1E",
+   "skin": "light",
+   "name": "King William III"
+  },
+  "anne": {
+   "preset": "queen",
+   "name": "Queen Anne"
+  },
+  "eic": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#8A2A2A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#D8D2C4",
+   "skin": "light",
+   "stache": "thin",
+   "name": "East India Company director"
+  },
+  "kuna": {
+   "hair": "long",
+   "hairColor": "#1E1A16",
+   "outfit": "tunic",
+   "color": "#C9A23A",
+   "color2": "#A8322A",
+   "skin": "tan",
+   "name": "Kuna man"
+  },
+  "spanish": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#E8E4DA",
+   "color2": "#A8322A",
+   "hair": "long",
+   "hairColor": "#2A1E16",
+   "stache": "thin",
+   "skin": "light",
+   "name": "Spanish officer"
+  },
+  "campbell": {
+   "preset": "redcoat",
+   "hold": "sword",
+   "hair": "long",
+   "hairColor": "#6A3A22",
+   "skin": "light",
+   "name": "Captain Alexander Campbell of Fonab"
+  },
+  "stobo": {
+   "outfit": "coat",
+   "color": "#1E1E22",
+   "color2": "#E8E4DA",
+   "hair": "long",
+   "hairColor": "#6A4A2A",
+   "skin": "light",
+   "name": "Archibald Stobo"
+  },
+  "beeston": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2F4A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#EFEFEF",
+   "skin": "light",
+   "name": "Sir William Beeston"
+  },
+  "hannah": {
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#7A4A6A",
+   "skin": "light",
+   "name": "Hannah Paterson"
+  },
+  "kid": {
+   "preset": "child",
+   "name": "Paterson's child"
+  },
+  "councilA": {
+   "hat": "tricorn",
+   "hatColor": "#2A2A2A",
+   "outfit": "coat",
+   "color": "#2F5A3A",
+   "hair": "long",
+   "hairColor": "#B08A5A",
+   "skin": "light",
+   "name": "Land councillor"
+  },
+  "councilB": {
+   "preset": "captain",
+   "name": "Sea councillor"
+  },
+  "green": {
+   "preset": "captain",
+   "hairColor": "#5A3A22",
+   "name": "Captain Thomas Green"
+  },
+  "lord": {
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#3A2A6A",
+   "color2": "#D4A52A",
+   "hair": "long",
+   "hairColor": "#E8E4DA",
+   "skin": "light",
+   "name": "Scottish lord"
+  }
+ },
+ "voices": {
+  "paterson": "bm_daniel",
+  "investor": "am_eric",
+  "widow": "bf_emma",
+  "settler": "bm_lewis",
+  "settlerW": "bf_alice",
+  "william": "bm_george",
+  "anne": "af_heart",
+  "eic": "am_puck",
+  "kuna": "am_echo",
+  "spanish": "am_fenrir",
+  "campbell": "am_liam",
+  "stobo": "am_puck",
+  "beeston": "bm_george",
+  "councilA": "am_eric",
+  "councilB": "bm_lewis",
+  "green": "am_liam",
+  "lord": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "November 1698. More than a thousand tired Scots step off their ships onto a beach in Panama.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.35,
+      "enter": "left",
+      "mood": "happy",
+      "pose": "hips"
+     },
+     {
+      "id": "settlerW",
+      "x": 0.55,
+      "enter": "left",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.82,
+      "s": 0.6
+     },
+     {
+      "k": "crate",
+      "x": 0.14,
+      "s": 0.4,
+      "label": "WIGS"
+     }
+    ],
+    "place": "Darien, Panama · November 1698",
+    "stickers": [
+     {
+      "text": "NOVEMBER 1698",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They have sailed for nearly four months to build Scotland's first big trading colony."
+  },
+  {
+   "who": "N",
+   "say": "And in the ships is the stuff they plan to sell: wool clothing, Bibles, combs, and boxes of wigs.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.78,
+      "s": 0.7
+     },
+     {
+      "k": "crate",
+      "x": 0.48,
+      "s": 0.4,
+      "label": "WOOL"
+     },
+     {
+      "k": "crate",
+      "x": 0.6,
+      "s": 0.35,
+      "label": "WIGS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WIGS",
+      "at": 0.6,
+      "color": "#2F5A8A"
+     },
+     {
+      "text": "WOOL",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     },
+     {
+      "text": "BIBLES",
+      "at": 1.8,
+      "color": "#B8862A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "settler",
+   "say": "Right then. Who wants a lovely warm wool coat?",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.35,
+      "hold": "book",
+      "mood": "happy",
+      "pose": "present"
+     },
+     {
+      "id": "kuna",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.15,
+      "s": 0.35,
+      "label": "WOOL"
+     },
+     {
+      "k": "palm",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "kuna",
+   "say": "In this heat? No, thank you."
+  },
+  {
+   "who": "settler",
+   "say": "A wig, then? Very fashionable in Edinburgh."
+  },
+  {
+   "who": "N",
+   "say": "This colony would swallow a huge share of Scotland's money and help push Scotland into a union with England. Let's find out how.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.5,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.18,
+      "s": 0.5
+     },
+     {
+      "k": "palm",
+      "x": 0.84,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "title",
+    "text": "The Darien Scheme: How Scotland Went Bankrupt",
+    "sub": "a jungle, some wigs, and one very bad bet",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.86,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1695",
+    "title": "A Poor Country Wants In",
+    "bg": "town"
+   }
+  },
+  {
+   "who": "N",
+   "say": "First, some background. In the 1690s, Scotland and England were two separate countries.",
+   "show": {
+    "k": "map",
+    "lon": -3.0,
+    "lat": 54.6,
+    "z0": 2.2,
+    "z1": 2.5,
+    "date": "1690s",
+    "labels": [
+     [
+      "Scotland",
+      -4.2,
+      56.9,
+      14
+     ],
+     [
+      "England",
+      -1.6,
+      52.6,
+      14
+     ],
+     [
+      "Edinburgh",
+      -3.19,
+      55.95,
+      14
+     ],
+     [
+      "London",
+      -0.13,
+      51.5,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -4.2,
+      56.9,
+      1.6,
+      "rgba(47,90,138,.35)"
+     ],
+     [
+      -1.6,
+      52.6,
+      1.8,
+      "rgba(168,50,42,.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But since 1603, they had shared one king. Like two houses with the same landlord.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "ONE KING, TWO KINGDOMS",
+    "sub": "the shared royal flag, from 1606",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1690s, that king was William the Third, who also led the Dutch Republic and kept fighting wars against France.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "william",
+      "x": 0.42,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.7
+     },
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.7,
+      "flag": "netherlands"
+     }
+    ],
+    "place": "London · 1690s",
+    "tag": {
+     "id": "william",
+     "text": "King William III"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scotland was the poor one. In the late 1690s, failed harvests caused a terrible famine, remembered as the Ill Years.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "widow",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "place": "Scotland · 1690s",
+    "stickers": [
+     {
+      "text": "FAILED HARVESTS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "People were hungry, and the country had very little money to spare."
+  },
+  {
+   "who": "N",
+   "say": "Meanwhile, England and the Dutch were getting rich from trade with colonies across the oceans.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "eic",
+      "x": 0.3,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.72,
+      "s": 0.7,
+      "flag": "netherlands",
+      "move": [
+       0.6,
+       0.85
+      ]
+     },
+     {
+      "k": "goldpile",
+      "x": 0.12,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "English laws made it hard for Scots to trade with England's colonies. So Scotland decided to get its own."
+  },
+  {
+   "who": "N",
+   "say": "In June 1695, Scotland's parliament created the Company of Scotland, a trading company owned by its investors.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "lord",
+      "x": 0.4,
+      "hold": "scroll",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.76,
+      "s": 0.5,
+      "text": "COMPANY OF SCOTLAND"
+     }
+    ],
+    "place": "Edinburgh · June 1695"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its big ideas man was William Paterson, a Scottish merchant who had helped start the Bank of England.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.42,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.15,
+      "s": 0.4
+     },
+     {
+      "k": "globe",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "paterson",
+     "text": "William Paterson, merchant"
+    }
+   }
+  },
+  {
+   "who": "paterson",
+   "say": "Gentlemen, I have a plan. A colony in Panama!",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "point"
+     },
+     {
+      "id": "investor",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "investor",
+   "say": "Panama? Where's that?"
+  },
+  {
+   "who": "paterson",
+   "say": "The middle of the world, my friend. Trust me."
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1696",
+    "title": "Everybody Buys In",
+    "bg": "market"
+   }
+  },
+  {
+   "who": "N",
+   "say": "At first, rich Londoners signed up to invest too.",
+   "show": {
+    "k": "map",
+    "lon": 2.0,
+    "lat": 53.5,
+    "z0": 1.8,
+    "z1": 2.0,
+    "date": "1695",
+    "labels": [
+     [
+      "Edinburgh",
+      -3.19,
+      55.95,
+      14
+     ],
+     [
+      "London",
+      -0.13,
+      51.5,
+      14
+     ],
+     [
+      "Amsterdam",
+      4.9,
+      52.37,
+      14
+     ],
+     [
+      "Hamburg",
+      9.99,
+      53.55,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -3.19,
+      55.95
+     ],
+     [
+      -0.13,
+      51.5
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But England's powerful East India Company didn't want a rival. It turned King William and England's parliament against the plan.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "eic",
+      "x": 0.32,
+      "mood": "angry",
+      "pose": "point"
+     },
+     {
+      "id": "william",
+      "x": 0.68,
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.12,
+      "s": 0.35,
+      "label": "EAST INDIA CO."
+     }
+    ],
+    "tag": {
+     "id": "eic",
+     "text": "East India Company"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It wanted to keep the overseas trade, and the profits, all to itself."
+  },
+  {
+   "who": "N",
+   "say": "The English investors pulled out. Attempts to raise money in Hamburg and Amsterdam were blocked too.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "mood": "angry",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "BLOCKED"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HAMBURG: NO",
+      "at": 0.8,
+      "color": "#A8322A"
+     },
+     {
+      "text": "AMSTERDAM: NO",
+      "at": 1.4,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So the Scots said: fine, we'll do it ourselves."
+  },
+  {
+   "who": "N",
+   "say": "On the twenty-sixth of February 1696, a subscription book opened in Edinburgh. You signed it to promise money.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.35,
+      "hold": "pen",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "scrollbig",
+      "x": 0.86,
+      "s": 0.4,
+      "text": "SIGN HERE"
+     }
+    ],
+    "place": "Edinburgh · 26 February 1696"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The smallest share was one hundred pounds. The biggest was three thousand.",
+   "show": {
+    "k": "card",
+    "label": "Share sizes, 1696",
+    "big": "£100 to £3,000",
+    "sub": "per investor, in pounds sterling"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Landowners signed. Merchants signed. Whole towns signed. Ordinary savers put in what they had.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "lord",
+      "x": 0.25,
+      "hold": "pen"
+     },
+     {
+      "id": "investor",
+      "x": 0.5,
+      "hold": "moneybag",
+      "mood": "happy"
+     },
+     {
+      "id": "widow",
+      "x": 0.75,
+      "hold": "coin",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.9,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "widow",
+   "say": "That's my savings. All of it.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "widow",
+      "x": 0.35,
+      "hold": "coin",
+      "mood": "happy"
+     },
+     {
+      "id": "paterson",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "paterson",
+   "say": "Wise choice, madam. What could possibly go wrong?"
+  },
+  {
+   "who": "N",
+   "say": "By August 1696, Scots had promised four hundred thousand pounds.",
+   "show": {
+    "k": "card",
+    "label": "Promised to the Company of Scotland",
+    "big": "£400,000",
+    "sub": "reached by August 1696 · not all of it was ever paid in"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians estimate the money Scotland lost came to around a fifth to a quarter of the country's spare cash. Imagine a whole town betting its savings on one startup.",
+   "show": {
+    "k": "compare",
+    "bg": "town",
+    "left": {
+     "label": "SCOTLAND'S SPARE CASH",
+     "cast": [
+      {
+       "id": "investor",
+       "mood": "happy",
+       "hold": "moneybag"
+      }
+     ]
+    },
+    "right": {
+     "label": "ONE JUNGLE COLONY",
+     "cast": [
+      {
+       "id": "settler",
+       "mood": "smug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "But in 1696, everyone was excited. Scotland was finally going to be a trading nation."
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1698",
+    "title": "Two Oceans, One Big Idea",
+    "bg": "harbor"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So why Panama? Look at the map. Darien is a skinny strip of land between the Caribbean Sea and the Pacific Ocean.",
+   "show": {
+    "k": "map",
+    "lon": -79.0,
+    "lat": 11.0,
+    "z0": 2.0,
+    "z1": 2.3,
+    "date": "1698",
+    "labels": [
+     [
+      "Darien",
+      -77.65,
+      8.9,
+      14
+     ],
+     [
+      "Caribbean Sea",
+      -77.0,
+      14.0,
+      14
+     ],
+     [
+      "Pacific Ocean",
+      -84.0,
+      7.0,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -77.65,
+      8.9,
+      0.8,
+      "rgba(212,165,42,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Paterson's idea: ships unload on one side, goods get carried across the land, and other ships take them on from the other side.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.6,
+      "s": 0.55,
+      "move": [
+       0.45,
+       0.8
+      ],
+      "label": "GOODS"
+     },
+     {
+      "k": "palm",
+      "x": 0.9,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "CARIBBEAN",
+      "at": 0.5,
+      "color": "#2F5A8A"
+     },
+     {
+      "text": "PACIFIC",
+      "at": 1.5,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "No more sailing all the way around South America. Whoever held Darien, he believed, could control trade between two oceans."
+  },
+  {
+   "who": "N",
+   "say": "He dreamed of goods from Asia flowing across Panama and on to Europe."
+  },
+  {
+   "who": "N",
+   "say": "There was one tiny problem. Spain claimed the whole region.",
+   "show": {
+    "k": "flag",
+    "flag": "spain_burgundy",
+    "label": "THE SPANISH EMPIRE",
+    "sub": "claimed Darien · 1698",
+    "bg": "palace"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Spain had big cities nearby, plenty of warships, and no plans to share."
+  },
+  {
+   "who": "N",
+   "say": "On the fourteenth of July 1698, five ships left Leith, the port of Edinburgh, carrying about twelve hundred people.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.2,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.55,
+      "s": 0.7,
+      "move": [
+       0.45,
+       0.7
+      ]
+     },
+     {
+      "k": "sailship",
+      "x": 0.82,
+      "s": 0.55
+     }
+    ],
+    "place": "Leith, Scotland · 14 July 1698",
+    "stickers": [
+     {
+      "text": "5 SHIPS",
+      "at": 0.8,
+      "color": "#A8322A"
+     },
+     {
+      "text": "ABOUT 1,200 PEOPLE",
+      "at": 1.4,
+      "color": "#2F5A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The trip took almost four months, and some passengers died on the way."
+  },
+  {
+   "who": "N",
+   "say": "Paterson came too, with his wife Hannah and their child.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "hannah",
+      "x": 0.52,
+      "mood": "happy"
+     },
+     {
+      "id": "kid",
+      "x": 0.68,
+      "s": 0.7,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In early November, they reached Darien. They named the land New Caledonia, from an old Latin name for Scotland.",
+   "show": {
+    "k": "map",
+    "lon": -72.0,
+    "lat": 13.0,
+    "z0": 1.6,
+    "z1": 1.9,
+    "date": "November 1698",
+    "labels": [
+     [
+      "New Caledonia",
+      -77.65,
+      8.9,
+      14
+     ],
+     [
+      "Cartagena (Spanish)",
+      -75.5,
+      10.4,
+      14
+     ],
+     [
+      "Caribbean Sea",
+      -70.0,
+      15.0,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -60.0,
+      15.0
+     ],
+     [
+      -66.0,
+      13.5
+     ],
+     [
+      -72.0,
+      11.5
+     ],
+     [
+      -75.5,
+      9.8
+     ],
+     [
+      -77.65,
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They built a fort called Fort Saint Andrew, and started a town called New Edinburgh.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "hold": "pitchfork",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.6,
+      "s": 0.6
+     },
+     {
+      "k": "cannon",
+      "x": 0.78,
+      "s": 0.45
+     },
+     {
+      "k": "tent",
+      "x": 0.92,
+      "s": 0.4
+     }
+    ],
+    "place": "New Edinburgh · 1698",
+    "stickers": [
+     {
+      "text": "FORT ST ANDREW",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The local Kuna people, also spelled Guna, were friendly. They disliked the Spanish, who had attacked them before.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "kuna",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "settler",
+      "x": 0.66,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.12,
+      "s": 0.5
+     },
+     {
+      "k": "house",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But nobody in that heat wanted heavy wool or wigs. And hardly any trading ships came by.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.68,
+      "s": 0.4,
+      "label": "WOOL"
+     },
+     {
+      "k": "crate",
+      "x": 0.82,
+      "s": 0.4,
+      "label": "WIGS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "UNSOLD",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1699",
+    "title": "The Jungle Fights Back",
+    "bg": "jungle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then the rainy season arrived, and so did disease.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "scared",
+      "pose": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "place": "New Caledonia · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Malaria, yellow fever and dysentery, a nasty stomach illness, spread through the camp. Within months, hundreds were dead.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "settlerW",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "sit"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.7,
+      "s": 0.45
+     },
+     {
+      "k": "fire",
+      "x": 0.15,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FEVER",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Paterson's wife and child were among the dead.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.45,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.8,
+      "s": 0.4
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "N",
+   "say": "And the leaders kept arguing. One early account says the council agreed that its president would change every single week.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "councilA",
+      "x": 0.3,
+      "mood": "angry",
+      "pose": "point"
+     },
+     {
+      "id": "councilB",
+      "x": 0.68,
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.5,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "PRESIDENT: 1 WEEK",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "councilA",
+   "say": "I'm president this week, so we do my plan.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "councilA",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "hips"
+     },
+     {
+      "id": "councilB",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "councilB",
+   "say": "Fine. Next week I'm president, and we undo it."
+  },
+  {
+   "who": "N",
+   "say": "It's hard to run anything when the boss changes every Monday."
+  },
+  {
+   "who": "N",
+   "say": "Back in Europe, King William didn't want to anger Spain, which he needed as a partner against France.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "william",
+      "x": 0.42,
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.6,
+      "flag": "spain_burgundy"
+     },
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.6,
+      "flag": "france_royal"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So in the spring of 1699, England's colonies, from Jamaica to New York, were ordered not to help the Scots.",
+   "show": {
+    "k": "map",
+    "lon": -75.0,
+    "lat": 25.0,
+    "z0": 1.2,
+    "z1": 1.35,
+    "date": "April 1699",
+    "labels": [
+     [
+      "New York",
+      -74.0,
+      40.7,
+      14
+     ],
+     [
+      "Carolina",
+      -80.0,
+      33.5,
+      14
+     ],
+     [
+      "English islands",
+      -70.0,
+      18.5,
+      14
+     ],
+     [
+      "Darien",
+      -77.65,
+      8.9,
+      14
+     ]
+    ],
+    "areas": [
+     [
+      -74.0,
+      40.7,
+      1.2,
+      "rgba(168,50,42,.4)"
+     ],
+     [
+      -77.3,
+      18.1,
+      1.0,
+      "rgba(168,50,42,.4)"
+     ],
+     [
+      -77.65,
+      8.9,
+      0.8,
+      "rgba(212,165,42,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In Jamaica, the governor's order banned anyone from trading with them or sending them food or guns.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "beeston",
+      "x": 0.38,
+      "hold": "scroll",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "NO TRADE WITH THE SCOTS"
+     },
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.6,
+      "flag": "uk1606"
+     }
+    ],
+    "place": "Jamaica · 8 April 1699",
+    "tag": {
+     "id": "beeston",
+     "text": "Sir William Beeston, governor of Jamaica"
+    }
+   }
+  },
+  {
+   "who": "beeston",
+   "say": "By the king's order: no food, no guns, no trade.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "beeston",
+      "x": 0.3,
+      "hold": "scroll",
+      "mood": "angry"
+     },
+     {
+      "id": "settler",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "settler",
+   "say": "Not even a biscuit?"
+  },
+  {
+   "who": "N",
+   "say": "With no help from its neighbors, the colony was truly on its own."
+  },
+  {
+   "who": "N",
+   "say": "In June 1699, about eight months after landing, the survivors gave up and sailed away.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.5,
+      "s": 0.8,
+      "move": [
+       0.35,
+       0.8
+      ]
+     }
+    ],
+    "place": "Caledonia Bay · June 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By one count, only about three hundred of the first twelve hundred made it back to Scotland.",
+   "show": {
+    "k": "card",
+    "label": "The first expedition, 1698 to 1699",
+    "big": "About 300 of 1,200",
+    "sub": "made it back to Scotland, by one count"
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1699",
+    "title": "Round Two",
+    "bg": "sea"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Here's the painful part. News crossed the ocean slowly, and Scotland had already sent more people.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.65,
+      "s": 0.65
+     },
+     {
+      "k": "crate",
+      "x": 0.88,
+      "s": 0.35,
+      "label": "SUPPLIES"
+     }
+    ],
+    "place": "Scotland · 1699"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Two supply ships arrived first, found the colony empty, and then one of them caught fire and burned.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.45,
+      "s": 0.75
+     },
+     {
+      "k": "fire",
+      "x": 0.45,
+      "s": 0.6,
+      "front": true
+     },
+     {
+      "k": "sailship",
+      "x": 0.82,
+      "s": 0.5
+     }
+    ],
+    "place": "Caledonia Bay · August 1699",
+    "stickers": [
+     {
+      "text": "SUPPLY SHIP ON FIRE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then, in late November, about thirteen hundred new settlers arrived. They found burned huts and a jungle growing back.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settlerW",
+      "x": 0.35,
+      "mood": "shock"
+     },
+     {
+      "id": "settler",
+      "x": 0.62,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.85,
+      "s": 0.4
+     },
+     {
+      "k": "fire",
+      "x": 0.12,
+      "s": 0.3
+     }
+    ],
+    "place": "New Edinburgh · November 1699",
+    "stickers": [
+     {
+      "text": "WHERE IS EVERYONE?",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "settlerW",
+   "say": "Hello? We've come to join you!",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settlerW",
+      "x": 0.4,
+      "mood": "scared",
+      "pose": "shrug"
+     },
+     {
+      "id": "settler",
+      "x": 0.68,
+      "mood": "sad"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "settler",
+   "say": "I think we're the colony now."
+  },
+  {
+   "who": "N",
+   "say": "In early 1700, a tough soldier, Captain Alexander Campbell of Fonab, arrived to lead the defense.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "campbell",
+      "x": 0.42,
+      "pose": "salute",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.78,
+      "s": 0.45
+     },
+     {
+      "k": "cannon",
+      "x": 0.15,
+      "s": 0.4
+     }
+    ],
+    "place": "New Caledonia · early 1700",
+    "tag": {
+     "id": "campbell",
+     "text": "Captain Campbell of Fonab"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "With Kuna allies, his men attacked a Spanish fort at Toubacanti and drove the Spanish out.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "campbell",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shout"
+     },
+     {
+      "id": "kuna",
+      "x": 0.5,
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.82,
+      "s": 0.55,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "stickers": [
+     {
+      "text": "TOUBACANTI",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was Scotland's one real win in the whole adventure. It didn't last."
+  },
+  {
+   "who": "N",
+   "say": "Spanish warships and soldiers closed in on Fort Saint Andrew.",
+   "show": {
+    "k": "map",
+    "lon": -77.5,
+    "lat": 10.2,
+    "z0": 2.2,
+    "z1": 2.5,
+    "date": "1700",
+    "labels": [
+     [
+      "Fort St Andrew",
+      -77.65,
+      8.9,
+      14
+     ],
+     [
+      "Cartagena",
+      -75.5,
+      10.4,
+      14
+     ],
+     [
+      "Portobelo",
+      -79.65,
+      9.55,
+      -14
+     ]
+    ],
+    "route": [
+     [
+      -75.5,
+      10.4
+     ],
+     [
+      -76.6,
+      9.8
+     ],
+     [
+      -77.65,
+      8.9
+     ]
+    ],
+    "areas": [
+     [
+      -77.65,
+      8.9,
+      0.4,
+      "rgba(168,50,42,.5)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "After about a month under siege, with disease spreading again, the Scots surrendered in the spring of 1700.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.35,
+      "mood": "sad",
+      "hold": "flag",
+      "flag": "white"
+     },
+     {
+      "id": "spanish",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.6,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "place": "Fort St Andrew · spring 1700"
+   }
+  },
+  {
+   "who": "spanish",
+   "say": "You may leave. Just please don't come back.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "spanish",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "point"
+     },
+     {
+      "id": "settler",
+      "x": 0.68,
+      "mood": "sad"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "settler",
+   "say": "Trust me, mate. We won't."
+  },
+  {
+   "who": "N",
+   "say": "Campbell himself was carried aboard a ship on a stretcher, and sailed home to Scotland."
+  },
+  {
+   "who": "N",
+   "say": "Even the trip home went wrong. In September 1700, the ship Rising Sun was anchored off Charleston, in Carolina, when a hurricane hit.",
+   "show": {
+    "k": "map",
+    "lon": -79.0,
+    "lat": 22.0,
+    "z0": 1.4,
+    "z1": 1.6,
+    "date": "September 1700",
+    "labels": [
+     [
+      "Darien",
+      -77.65,
+      8.9,
+      14
+     ],
+     [
+      "Charleston",
+      -79.93,
+      32.78,
+      14
+     ],
+     [
+      "Florida",
+      -81.5,
+      28.0,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -77.65,
+      8.9
+     ],
+     [
+      -80.0,
+      14.0
+     ],
+     [
+      -84.5,
+      21.5
+     ],
+     [
+      -80.0,
+      25.5
+     ],
+     [
+      -79.93,
+      32.78
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "More than a hundred people on board died.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.5,
+      "s": 0.8
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "cam": "shake",
+    "stickers": [
+     {
+      "text": "HURRICANE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "A minister named Archibald Stobo survived only because he had gone ashore to preach.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "stobo",
+      "x": 0.42,
+      "hold": "book",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.8,
+      "s": 0.4
+     }
+    ],
+    "place": "Charleston, Carolina · 1700",
+    "tag": {
+     "id": "stobo",
+     "text": "Archibald Stobo, minister"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In all, about two thousand people died in the Darien colonies.",
+   "show": {
+    "k": "card",
+    "label": "The human cost of Darien",
+    "big": "About 2,000",
+    "sub": "settlers and sailors who died, 1698 to 1700"
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1707",
+    "title": "The Bill Comes Due",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back home, the money was gone. Investors were ruined, and many Scots blamed England.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.35,
+      "mood": "sad",
+      "pose": "facepalm"
+     },
+     {
+      "id": "widow",
+      "x": 0.62,
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.85,
+      "s": 0.4,
+      "label": "EMPTY"
+     }
+    ],
+    "place": "Edinburgh · 1700s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The country was short of cash, and it had nothing to show for its big bet."
+  },
+  {
+   "who": "N",
+   "say": "That anger ran so hot that in 1705, an English sea captain, Thomas Green, was executed in Leith on a piracy charge most historians now think was false.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "green",
+      "x": 0.4,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.78,
+      "s": 0.6
+     }
+    ],
+    "place": "Leith · 1705",
+    "tag": {
+     "id": "green",
+     "text": "Captain Thomas Green"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "By then, Queen Anne ruled both countries. England wanted Scotland to promise it would never pick a different ruler.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "anne",
+      "x": 0.45,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.15,
+      "s": 0.4
+     },
+     {
+      "k": "throne",
+      "x": 0.8,
+      "s": 0.6
+     }
+    ],
+    "place": "London · 1706",
+    "tag": {
+     "id": "anne",
+     "text": "Queen Anne"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "And Scotland's investors badly wanted their money back. So in 1707, the two countries joined as one: the Kingdom of Great Britain.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "GREAT BRITAIN",
+    "sub": "Scotland and England unite · 1707",
+    "bg": "castle"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The deal included a payment called the Equivalent, worth three hundred ninety-eight thousand pounds.",
+   "show": {
+    "k": "card",
+    "label": "The Equivalent, 1707",
+    "big": "£398,085",
+    "sub": "and ten shillings · partly to repay Darien's investors"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Funny enough, that's almost exactly the four hundred thousand the company had once raised in promises."
+  },
+  {
+   "who": "N",
+   "say": "Part of it repaid the Company of Scotland's investors, and the company was shut down. Paterson even got compensation.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.35,
+      "mood": "happy",
+      "hold": "moneybag"
+     },
+     {
+      "id": "investor",
+      "x": 0.65,
+      "mood": "happy",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.88,
+      "s": 0.4
+     },
+     {
+      "k": "goldpile",
+      "x": 0.12,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not every Scot was pleased. Decades later, the poet Robert Burns wrote this:"
+  },
+  {
+   "who": "N",
+   "say": "We're bought and sold for English gold. Such a parcel of rogues in a nation!",
+   "show": {
+    "k": "quote",
+    "text": "We're bought and sold for English gold — Such a parcel of rogues in a nation!",
+    "who": "Robert Burns, \"Such a Parcel of Rogues in a Nation\", 1791"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Burns was accusing the Scottish leaders who voted for the union. Money from London did reach some of them, and historians still argue how much it mattered.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "lord",
+      "x": 0.4,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.76,
+      "s": 0.5,
+      "text": "ACT OF UNION"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Here's one more twist. People still owed money from the Equivalent teamed up, and in 1727 their group became the Royal Bank of Scotland.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.72,
+      "s": 0.6
+     },
+     {
+      "k": "sign",
+      "x": 0.9,
+      "s": 0.4,
+      "text": "ROYAL BANK"
+     }
+    ],
+    "place": "Edinburgh · 1727",
+    "stickers": [
+     {
+      "text": "ROYAL BANK OF SCOTLAND · 1727",
+      "at": 0.8,
+      "color": "#2F5A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "That bank still exists today. A big bank, born from a failed colony."
+  },
+  {
+   "who": "N",
+   "say": "So what's the lesson? A small country bet a huge share of its money on one plan, with no backup and powerful enemies.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.5,
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.18,
+      "s": 0.45
+     },
+     {
+      "k": "palm",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It lost that bet, and the colonists paid the highest price. The loss also helped turn two countries into one.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.35,
+      "mood": "sad"
+     },
+     {
+      "id": "settler",
+      "x": 0.65,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.6,
+      "flag": "uk1606"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Subscribe, and next time: the entire history of the Maya in ten minutes.",
+   "show": {
+    "k": "end",
+    "next": "The ENTIRE History of the Maya in 10 Minutes",
+    "cast": [
+     {
+      "id": "paterson",
+      "x": 0.78,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "settler",
+      "x": 0.9,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "description": "In the 1690s, Scotland bet a huge share of its spare cash on a trading colony in Panama called New Caledonia. Wigs and wool in the jungle, fever, a weekly president, an English trade ban, a Spanish siege and a hurricane, then the 1707 union and the payment called the Equivalent, all in plain words.\n\nChapters are added automatically.\n\n#history #darienscheme #scotland #moneyhistory #animatedhistory",
+ "thumbnail": {
+  "style": "faces",
+  "title": "SCOTLAND BROKE",
+  "bg": "jungle",
+  "faces": [
+   {
+    "id": "paterson",
+    "mood": "shock"
+   },
+   {
+    "id": "settler",
+    "mood": "scared"
+   }
+  ],
+  "grade": "warm"
+ },
+ "youtube_title": "The Darien Scheme: How Scotland Went Bankrupt",
+ "tags": [
+  "darien scheme",
+  "company of scotland",
+  "william paterson",
+  "new caledonia",
+  "scottish history",
+  "act of union 1707",
+  "the equivalent",
+  "panama",
+  "royal bank of scotland",
+  "money history",
+  "history",
+  "animated history"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://en.wikipedia.org/wiki/Company_of_Scotland",
+  "https://nls.uk/exhibitions/scotland-and-darien",
+  "https://nls.uk/exhibitions/scotland-and-darien/company-of-scotland-subscribers",
+  "https://www.nms.ac.uk/discover-catalogue/the-darien-scheme",
+  "https://www.historytoday.com/archive/founding-darien-colony",
+  "https://exhibitions.ed.ac.uk/exhibitions/dreams-of-darien/investing-in-colonialism",
+  "https://www.natwestgroup.com/heritage/companies/company-of-scotland-trading-to-africa-and-the-indies.html",
+  "https://www.natwestgroup.com/heritage/companies/equivalent-company.html",
+  "https://www.natwestgroup.com/heritage/people/william-paterson.html",
+  "https://electricscotland.com/History/darien/chapter04.htm",
+  "https://electricscotland.com/hiStory/darien/chapter06.htm",
+  "https://electricscotland.com/hiStory/banking/chapter4.htm",
+  "https://prod.british-history.ac.uk/node/61732",
+  "https://distantreader.org/stacks/earlyprint/txt/A76333.txt",
+  "https://www.logcollegepress.com/archibald-stobo-c-16701741/",
+  "https://www.usdeadlyevents.com/?p=141",
+  "https://en.wikipedia.org/wiki/Thomas_Green_(captain)",
+  "https://en.wikipedia.org/wiki/Seven_ill_years",
+  "https://en.wikipedia.org/wiki/Acts_of_Union_1707",
+  "https://en.wikipedia.org/wiki/Such_a_Parcel_of_Rogues_in_a_Nation",
+  "https://www.scotsman.com/arts-and-culture/books/remembering-the-scots-who-bought-into-the-darien-dream-1413781",
+  "https://theconversation.com/scotlands-darien-disaster-the-first-great-financial-scandal-in-panama-57441"
+ ]
+}

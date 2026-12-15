@@ -1,0 +1,244 @@
+{
+ "id": "2027w06-s25",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "Scotland Shipped Wigs to the Jungle",
+ "hook": "WIGS FOR THE JUNGLE",
+ "topic": "Darien Scheme",
+ "music": "playful",
+ "cast": {
+  "settler": {
+   "hat": "tricorn",
+   "hatColor": "#4A3A2A",
+   "outfit": "tunic",
+   "color": "#5A6A4A",
+   "hair": "short",
+   "hairColor": "#8A4A2A",
+   "stubble": true,
+   "skin": "light",
+   "name": "Scottish settler"
+  },
+  "kuna": {
+   "hair": "long",
+   "hairColor": "#1E1A16",
+   "outfit": "tunic",
+   "color": "#C9A23A",
+   "color2": "#A8322A",
+   "skin": "tan",
+   "name": "Kuna man"
+  }
+ },
+ "voices": {
+  "settler": "bm_lewis",
+  "kuna": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1698, Scottish settlers sailed to a steaming jungle in Panama, carrying boxes of wigs.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.45,
+      "label": "WIGS"
+     },
+     {
+      "k": "palm",
+      "x": 0.18,
+      "s": 0.5
+     }
+    ],
+    "place": "Darien, Panama · 1698",
+    "stickers": [
+     {
+      "text": "WIGS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They worked for the Company of Scotland, which wanted a trading colony there called New Caledonia.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.65,
+      "s": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The plan was to swap Scottish goods with passing ships and local people.",
+   "show": {
+    "k": "card",
+    "label": "What the ships carried",
+    "big": "WIGS & WOOL",
+    "sub": "plus Bibles, combs and shoes"
+   }
+  },
+  {
+   "who": "settler",
+   "say": "Lovely warm wool coat? Only slightly itchy!",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "present"
+     },
+     {
+      "id": "kuna",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.5,
+      "s": 0.3,
+      "label": "WOOL"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "kuna",
+   "say": "In this heat? No, thank you."
+  },
+  {
+   "who": "N",
+   "say": "The local Kuna people, also spelled Guna, were friendly. But they had little use for heavy wool.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "kuna",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "WOOL"
+     },
+     {
+      "k": "crate",
+      "x": 0.82,
+      "s": 0.35,
+      "label": "WIGS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Hardly any trading ships came either. So the goods mostly sat there while fever spread through the camp.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.72,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "stickers": [
+     {
+      "text": "UNSOLD",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Business lesson number one: find out what your customers actually need."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "settler",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "kuna",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland sent wigs and wool coats to a tropical jungle.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #darienscheme #scotland #moneyhistory #historytok",
+ "youtube_title": "Scotland Shipped Wigs to the Jungle #shorts",
+ "tags": [
+  "darien scheme",
+  "scotland",
+  "new caledonia",
+  "funny history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darien_scheme",
+  "https://electricscotland.com/History/darien/chapter04.htm",
+  "https://www.scotsman.com/arts-and-culture/books/remembering-the-scots-who-bought-into-the-darien-dream-1413781",
+  "https://www.historicmysteries.com/darien-scheme/",
+  "https://wssociety.co.uk/ws-society-annual-exhibition-2021-room-6"
+ ]
+}

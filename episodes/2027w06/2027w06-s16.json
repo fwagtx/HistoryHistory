@@ -1,0 +1,248 @@
+{
+ "id": "2027w06-s16",
+ "format": "short",
+ "date": "2027-02-10",
+ "slot": "09:00",
+ "title": "Sweden Was Told Stockings Make Color TV",
+ "hook": "STOCKINGS MAKE COLOR TV?",
+ "topic": "Swedish Color TV Hoax",
+ "music": "playful",
+ "cast": {
+  "stensson": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#5A4632",
+   "glasses": "square",
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "tie": true,
+   "name": "Kjell Stensson"
+  },
+  "dad": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#C8A060",
+   "outfit": "suit",
+   "color": "#6A7A5A",
+   "tie": true,
+   "name": "Swedish viewer"
+  }
+ },
+ "voices": {
+  "stensson": "bm_george",
+  "dad": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1962, Swedish TV told viewers they could get color TV with a nylon stocking.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "COLOR TV?"
+     },
+     {
+      "k": "house",
+      "x": 0.15,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NYLON STOCKING",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back then, Sweden only had one TV channel, and it was all black and white.",
+   "show": {
+    "k": "flag",
+    "flag": "sweden",
+    "label": "SWEDEN",
+    "sub": "April 1, 1962",
+    "bg": "snow"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On April 1st, its technical expert, Kjell Stensson, came on with big news.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "stensson",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     },
+     {
+      "k": "radio",
+      "x": 0.2,
+      "s": 0.35
+     }
+    ],
+    "place": "Stockholm, Sweden · April 1, 1962",
+    "tag": {
+     "id": "stensson",
+     "text": "Kjell Stensson, TV expert"
+    }
+   }
+  },
+  {
+   "who": "stensson",
+   "say": "Just stretch a nylon stocking over your screen. The mesh will bend the light into color!",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "stensson",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "stensson"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He explained it very seriously, with science words, so it sounded real."
+  },
+  {
+   "who": "dad",
+   "say": "Quick! Who has a stocking?",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "cam": "close",
+    "focus": "dad"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By many accounts, thousands of people tried it. Of course, nothing happened.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "STILL GRAY",
+      "at": 1.0,
+      "color": "#6A6A6A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Real color TV only started in Sweden in 1970. Its first day? April 1st, of course.",
+   "show": {
+    "k": "card",
+    "label": "Real color TV in Sweden",
+    "big": "1970",
+    "sub": "regular broadcasts began April 1",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.75,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "stensson",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "dad",
+      "x": 0.62,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Swedish TV told viewers a nylon stocking would turn their TVs color. Many tried it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #aprilfools #sweden #historytok #funnyhistory",
+ "youtube_title": "Sweden Was Told Stockings Make Color TV #shorts",
+ "tags": [
+  "swedish tv hoax",
+  "kjell stensson",
+  "april fools 1962",
+  "color television",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_April_Fools%27_Day_jokes",
+  "https://www.svt.se/nyheter/inrikes/farg-tv-borjade-som-ett-aprilskamt",
+  "https://hoaxes.org/archive/permalink/instant_color_tv",
+  "https://content.time.com/time/specials/packages/article/0,28804,1888721_1888719_1888699,00.html"
+ ]
+}

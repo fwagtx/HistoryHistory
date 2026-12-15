@@ -1,0 +1,210 @@
+{
+ "id": "2027w06-s33",
+ "format": "short",
+ "date": "2027-02-12",
+ "slot": "09:00",
+ "title": "Scotland Blamed the Wrong Captain",
+ "hook": "THE WRONG CAPTAIN",
+ "topic": "Captain Thomas Green",
+ "music": "playful",
+ "cast": {
+  "green": {
+   "preset": "captain",
+   "hairColor": "#5A3A22",
+   "name": "Captain Thomas Green"
+  },
+  "investor": {
+   "hat": "tricorn",
+   "hatColor": "#3A2A1E",
+   "outfit": "coat",
+   "color": "#6A4A2A",
+   "color2": "#C9A23A",
+   "hair": "long",
+   "hairColor": "#8A6A4A",
+   "skin": "peach",
+   "name": "Scottish investor"
+  }
+ },
+ "voices": {
+  "green": "am_liam",
+  "investor": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1705, Scotland put an English captain to death for a crime he almost certainly didn't commit.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "green",
+      "x": 0.4,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.6
+     }
+    ],
+    "place": "Leith, Scotland · 1705",
+    "tag": {
+     "id": "green",
+     "text": "Captain Thomas Green"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scots were furious. Their Darien colony in Panama had failed, and they blamed England.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "mood": "angry",
+      "pose": "fist"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "EMPTY"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "England's East India Company had seized a Scottish ship. So the Scots seized an English ship, the Worcester, near Edinburgh.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.5,
+      "s": 0.75
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE WORCESTER",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "investor",
+   "say": "That's them! They took our missing ship, the Speedy Return!",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "green",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "green",
+   "say": "We've never even seen that ship!"
+  },
+  {
+   "who": "N",
+   "say": "A court found Green and his crew guilty of piracy. Green and two crewmen were executed.",
+   "show": {
+    "k": "card",
+    "label": "Leith, April 1705",
+    "big": "GUILTY",
+    "sub": "on very weak evidence"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Later evidence pointed to real pirates. Most historians now think Green was innocent.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.4,
+      "hold": "book",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "INNOCENT?"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Anger looks for someone to blame, and it doesn't always pick the right person."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "investor",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "green",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Scotland's anger over Darien landed on the wrong man.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #scotland #darienscheme #piracy #historytok",
+ "youtube_title": "Scotland Blamed the Wrong Captain #shorts",
+ "tags": [
+  "captain thomas green",
+  "worcester",
+  "darien scheme",
+  "scottish history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thomas_Green_(captain)",
+  "https://www.executedtoday.com/2011/04/11/1705-captain-thomas-green-worcester/",
+  "https://www.scotsman.com/arts-and-culture/blackbeard-he-was-just-a-pussycat-2452999",
+  "https://en.wikipedia.org/wiki/1705_in_piracy"
+ ],
+ "thumbnail": {
+  "text": "SCOTS BLAMED THE WRONG CAPTAIN"
+ }
+}

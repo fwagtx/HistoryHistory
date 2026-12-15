@@ -1,0 +1,266 @@
+{
+ "id": "2027w06-s05",
+ "format": "short",
+ "date": "2027-02-08",
+ "slot": "09:00",
+ "title": "The Xylophone Guarded by One Family for Centuries",
+ "hook": "THE KING'S XYLOPHONE",
+ "topic": "Sosso Bala",
+ "youtube_title": "The Xylophone Guarded by One Family for Centuries #shorts",
+ "music": "playful",
+ "tags": [
+  "sosso bala",
+  "balafon",
+  "griots",
+  "mali empire",
+  "history shorts"
+ ],
+ "cast": {
+  "griot": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#C8502A",
+   "outfit": "robe",
+   "color": "#C8502A",
+   "color2": "#F2C94C",
+   "beard": "goatee",
+   "hairColor": "#1E1C1B",
+   "name": "A griot (jeli)"
+  },
+  "sumanguru": {
+   "skin": "dark",
+   "hat": "turban",
+   "hatColor": "#3A2A2A",
+   "outfit": "robe",
+   "color": "#7A2A2A",
+   "color2": "#2A2A2A",
+   "beard": "full",
+   "hairColor": "#1E1C1B",
+   "name": "Sumanguru Kanté"
+  },
+  "sundiata": {
+   "skin": "dark",
+   "hat": "crown",
+   "outfit": "robe",
+   "color": "#2F6A3A",
+   "beard": "full",
+   "hairColor": "#1E1C1B",
+   "hold": "spear",
+   "name": "Sundiata Keita"
+  }
+ },
+ "voices": {
+  "griot": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In a village in Guinea, one family has guarded the same xylophone for generations.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ],
+    "place": "Niagassola, Guinea · today",
+    "tag": {
+     "id": "griot",
+     "text": "Kouyaté griot family"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's the Sosso Bala, a wooden xylophone with gourds under the keys to make it louder.",
+   "show": {
+    "k": "card",
+    "label": "The Sosso Bala",
+    "big": "20 KEYS",
+    "sub": "about 1.5 metres long, with gourds underneath",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.85,
+      "mood": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Tradition says its first owner was Sumanguru Kanté, king of the Sosso people in the early 1200s.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "sumanguru",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "Sosso kingdom · early 1200s",
+    "tag": {
+     "id": "sumanguru",
+     "text": "Sumanguru Kanté"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then Sundiata Keita defeated him and founded the Mali Empire. The bala changed hands.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "sundiata",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "tag": {
+     "id": "sundiata",
+     "text": "Sundiata Keita"
+    }
+   }
+  },
+  {
+   "who": "sundiata",
+   "say": "Guard it, and play it for our people.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "sundiata",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "griot",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The story goes that the Kouyaté family of griots, or storytellers, have kept it ever since.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians can't prove it's that old. But in 2001, UNESCO honored it as a masterpiece of world heritage.",
+   "show": {
+    "k": "scene",
+    "bg": "sahel",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "UNESCO · 2001",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history you didn't learn in school.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "griot",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "sundiata",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "One family has guarded this xylophone for generations.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #sossobala #maliempire #africanhistory #historytok",
+ "sources": [
+  "https://ich.unesco.org/en/RL/cultural-space-of-the-sosso-bala-00009",
+  "https://en.wikipedia.org/wiki/Niagassola",
+  "https://en.wikipedia.org/wiki/Soumaoro_Kant%C3%A9"
+ ],
+ "thumbnail": {
+  "text": "A LEGENDARY KING'S XYLOPHONE"
+ }
+}
