@@ -117,7 +117,12 @@ def pin_text(text, limit=500):
     body = text.split("\n\n")[0]
     while len(body) + len(tail) > limit and ". " in body:
         body = body.rsplit(". ", 1)[0] + "."
-    return (body[: limit - len(tail)] + tail).strip()
+    room = limit - len(tail)
+    if len(body) > room:   # one long sentence: end at a comma or word break, never mid-word
+        cut = body[: room - 1]
+        cut = cut.rsplit(", ", 1)[0] if ", " in cut[room // 2:] else cut.rsplit(" ", 1)[0]
+        body = cut.rstrip(" ,;:") + "…"
+    return (body + tail).strip()
 
 
 def short_payload(s, url, thumb=None):
