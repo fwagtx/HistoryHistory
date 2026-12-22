@@ -1,0 +1,286 @@
+{
+ "id": "2027w07-s23",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "13 Ships Beat 133: Admiral Yi's Greatest Battle",
+ "hook": "13 SHIPS VS 133",
+ "topic": "Admiral Yi Sun-sin",
+ "music": "tense",
+ "cast": {
+  "yi": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#1A1410",
+   "beard": "goatee",
+   "stache": "thin",
+   "outfit": "armor",
+   "color": "#A8322A",
+   "hat": "mongol",
+   "hatColor": "#2A2A34",
+   "hold": "sword",
+   "name": "Admiral Yi Sun-sin"
+  },
+  "seonjo": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#1A1410",
+   "beard": "goatee",
+   "stache": "thin",
+   "outfit": "robe",
+   "color": "#A8322A",
+   "hat": "futou",
+   "hatColor": "#1E1C1B",
+   "name": "King Seonjo"
+  },
+  "sailor": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#1A1410",
+   "outfit": "tunic",
+   "color": "#E8E0D0",
+   "hat": "headscarf",
+   "hatColor": "#2A3A5A",
+   "name": "Korean sailor"
+  }
+ },
+ "voices": {
+  "yi": "am_liam",
+  "sailor": "am_onyx"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1597, a Korean admiral with thirteen ships beat one hundred thirty-three.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "junk",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "13 vs 133",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Yi Sun-sin, and Japan had invaded Korea.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.45,
+      "pose": "hips",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "junk",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "place": "Korea · 1597",
+    "tag": {
+     "id": "yi",
+     "text": "Admiral Yi Sun-sin"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Korea had just lost almost its whole navy. The king wanted Yi to give up and fight on land.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "seonjo",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "scared"
+     },
+     {
+      "id": "yi",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "tag": {
+     "id": "seonjo",
+     "text": "King Seonjo"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Yi wrote back: Your servant still has twelve warships. One more turned up later.",
+   "show": {
+    "k": "quote",
+    "text": "Your servant still has twelve warships.",
+    "who": "Admiral Yi Sun-sin, letter to King Seonjo, 1597"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He picked the Myeongnyang Strait, a narrow channel with super fast tides.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Myeongnyang Strait, Korea · October 1597",
+    "stickers": [
+     {
+      "text": "FAST TIDES",
+      "at": 1.3,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "sailor",
+   "say": "Admiral, there are over a hundred of them!",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "sailor",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "yi",
+      "x": 0.65,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "sailor"
+   }
+  },
+  {
+   "who": "yi",
+   "say": "In here, they can only come a few at a time.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "sailor",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "shock"
+     },
+     {
+      "id": "yi",
+      "x": 0.65,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close",
+    "focus": "yi"
+   }
+  },
+  {
+   "who": "N",
+   "say": "When the tide turned, the Japanese ships crashed together. Korean records say about thirty were wrecked. Yi lost none.",
+   "show": {
+    "k": "scene",
+    "bg": "ocean",
+    "objects": [
+     {
+      "k": "junk",
+      "x": 0.25,
+      "s": 0.5
+     },
+     {
+      "k": "junk",
+      "x": 0.55,
+      "s": 0.45,
+      "flip": true
+     },
+     {
+      "k": "junk",
+      "x": 0.8,
+      "s": 0.45,
+      "flip": true
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more battles nobody should have won.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "13 ships against 133. The tide did the rest.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #korea #yisunsin #navalhistory #historytok",
+ "youtube_title": "13 Ships Beat 133: Admiral Yi's Greatest Battle #shorts",
+ "tags": [
+  "yi sun-sin",
+  "battle of myeongnyang",
+  "13 ships",
+  "korean history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+  "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+  "https://en.wikipedia.org/wiki/Battle_of_Chilcheollyang",
+  "https://dh.aks.ac.kr/Korea100/wiki/index.php/The_Battle_of_Myeongnyang_and_Yi_Sun-sin",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yi-sunsin"
+ ]
+}

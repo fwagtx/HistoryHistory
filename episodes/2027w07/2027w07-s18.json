@@ -1,0 +1,311 @@
+{
+ "id": "2027w07-s18",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "A Tennis Star Jumped a Castle Wall to Get Help",
+ "hook": "TENNIS STAR TO THE RESCUE",
+ "topic": "Jean Borotra",
+ "music": "tense",
+ "cast": {
+  "lee": {
+   "preset": "gi",
+   "stache": "thin",
+   "hairColor": "#3A2A1E",
+   "name": "Captain Jack Lee"
+  },
+  "borotra": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#1E1C1B",
+   "outfit": "suit",
+   "color": "#2A3A5A",
+   "hat": "beret",
+   "hatColor": "#1E1C1B",
+   "name": "Jean Borotra"
+  },
+  "reynaud": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#1E1C1B",
+   "stache": "thin",
+   "outfit": "suit",
+   "color": "#3A3A44",
+   "tie": true,
+   "name": "Paul Reynaud"
+  }
+ },
+ "voices": {
+  "lee": "am_eric",
+  "borotra": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1945, a Wimbledon champion jumped a castle wall and ran through enemy lines to get help.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.45,
+      "pose": "run",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.2,
+      "s": 0.55
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WIMBLEDON CHAMP",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His name was Jean Borotra, a French tennis star, and he was a prisoner of the Nazis.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.45,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ],
+    "tag": {
+     "id": "borotra",
+     "text": "Jean Borotra, tennis champion"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was locked up in Itter Castle, in Austria, with other famous French prisoners.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "neutral"
+     },
+     {
+      "id": "reynaud",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.45,
+      "flag": "france"
+     }
+    ],
+    "place": "Itter Castle, Austria · May 5, 1945"
+   }
+  },
+  {
+   "who": "N",
+   "say": "SS troops attacked the few American and anti-Nazi German defenders. Then the phone line went dead.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "lee",
+      "x": 0.3,
+      "pose": "aim",
+      "mood": "angry",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tank",
+      "x": 0.7,
+      "s": 0.55,
+      "emblem": "whitestar"
+     },
+     {
+      "k": "phone",
+      "x": 0.9,
+      "s": 0.3
+     }
+    ],
+    "stickers": [
+     {
+      "text": "PHONE: DEAD",
+      "at": 1.6,
+      "color": "#C23A2A"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "borotra",
+   "say": "I'll go for help. I'm fast. I'm a tennis player.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.35,
+      "pose": "fist",
+      "mood": "happy"
+     },
+     {
+      "id": "lee",
+      "x": 0.65,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "tag": {
+     "id": "lee",
+     "text": "Captain Jack Lee"
+    },
+    "cam": "close",
+    "focus": "borotra"
+   }
+  },
+  {
+   "who": "lee",
+   "say": "You're a what?",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "lee",
+      "x": 0.65,
+      "pose": "facepalm",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "lee"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Borotra leaped the wall, slipped through the woods, and found American troops.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.4,
+      "pose": "run",
+      "mood": "happy",
+      "walk": [
+       0.15,
+       0.7
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.85,
+      "s": 0.5
+     },
+     {
+      "k": "tree",
+      "x": 0.1,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He rode back with them, just as the defenders ran low on bullets. The castle was saved.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tank",
+      "x": 0.6,
+      "s": 0.55,
+      "emblem": "whitestar",
+      "move": [
+       0.9,
+       0.6
+      ]
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "borotra",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A Wimbledon champion jumped a castle wall to get help in 1945.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #castleitter #tennis #historytok",
+ "youtube_title": "A Tennis Star Jumped a Castle Wall to Get Help #shorts",
+ "tags": [
+  "jean borotra",
+  "castle itter",
+  "wimbledon",
+  "ww2",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Castle_Itter",
+  "https://en.wikipedia.org/wiki/Josef_Gangl",
+  "https://www.historynet.com/the-battle-for-castle-itter/",
+  "https://www.history.co.uk/articles/the-day-germans-and-americans-fought-side-by-side-during-ww2",
+  "https://en.wikipedia.org/wiki/Jean_Borotra"
+ ]
+}

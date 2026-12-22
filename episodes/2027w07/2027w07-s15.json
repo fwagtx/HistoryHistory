@@ -1,0 +1,314 @@
+{
+ "id": "2027w07-s15",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "11 Victoria Crosses in One Night: Rorke's Drift",
+ "hook": "11 MEDALS, ONE NIGHT",
+ "topic": "Rorke's Drift",
+ "music": "tense",
+ "cast": {
+  "chard": {
+   "preset": "redcoat",
+   "hat": "kepi",
+   "hatColor": "#F2EEE6",
+   "outfit": "redcoat",
+   "color": "#1E2A4A",
+   "beard": "full",
+   "hairColor": "#5A4632",
+   "hold": "pistol",
+   "name": "Lt. John Chard"
+  },
+  "bromhead": {
+   "preset": "redcoat",
+   "hat": "kepi",
+   "hatColor": "#F2EEE6",
+   "stache": "walrus",
+   "hairColor": "#3A2A1E",
+   "name": "Lt. Gonville Bromhead"
+  },
+  "zulu": {
+   "skin": "dark",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "outfit": "fur",
+   "color": "#6A4A2A",
+   "hold": "shield",
+   "name": "Zulu warrior"
+  }
+ },
+ "voices": {
+  "chard": "bm_fable",
+  "bromhead": "am_adam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1879, about one hundred fifty British soldiers held off three to four thousand Zulu warriors.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "chard",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "angry"
+     },
+     {
+      "id": "bromhead",
+      "x": 0.6,
+      "pose": "hold",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "150 vs 4,000",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The place was Rorke's Drift, a small supply base and hospital in southern Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "chard",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "place": "Rorke's Drift, South Africa · January 22, 1879",
+    "tag": {
+     "id": "chard",
+     "text": "Lt. John Chard"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Britain had invaded the Zulu Kingdom, and that morning a Zulu army had crushed a big British force nearby.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "zulu",
+      "x": 0.35,
+      "pose": "fist",
+      "mood": "angry",
+      "hold": "spear"
+     },
+     {
+      "id": "zulu",
+      "x": 0.62,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "bromhead",
+   "say": "Should we run for it?",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "bromhead",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "chard",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "tag": {
+     "id": "bromhead",
+     "text": "Lt. Gonville Bromhead"
+    },
+    "cam": "close",
+    "focus": "bromhead"
+   }
+  },
+  {
+   "who": "chard",
+   "say": "With sick men? No. We build a wall.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "bromhead",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "chard",
+      "x": 0.65,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "chard"
+   }
+  },
+  {
+   "who": "N",
+   "say": "They stacked bags of corn and boxes of biscuits into walls, and fought all night.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "chard",
+      "x": 0.3,
+      "pose": "aim",
+      "mood": "angry",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.6,
+      "s": 0.45,
+      "label": "BISCUITS"
+     },
+     {
+      "k": "crate",
+      "x": 0.8,
+      "s": 0.45,
+      "label": "CORN"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At dawn, the exhausted Zulu army pulled back.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "chard",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Britain awarded eleven Victoria Crosses, its top bravery medal. Seven went to one regiment, a record for one fight.",
+   "show": {
+    "k": "card",
+    "label": "Victoria Crosses for Rorke's Drift",
+    "big": "11",
+    "sub": "7 to one regiment: a record",
+    "cast": [
+     {
+      "id": "chard",
+      "x": 0.8,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more battles nobody should have won.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "chard",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "bromhead",
+      "x": 0.65,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "150 soldiers. Walls made of biscuit boxes. 11 Victoria Crosses.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #rorkesdrift #zulu #militaryhistory #historytok",
+ "youtube_title": "11 Victoria Crosses in One Night: Rorke's Drift #shorts",
+ "tags": [
+  "rorke's drift",
+  "victoria cross",
+  "anglo-zulu war",
+  "1879",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Rorke%27s_Drift",
+  "https://www.nam.ac.uk/explore/rorkes-drift",
+  "https://www.historyhit.com/facts-about-the-battle-of-rorkes-drift/",
+  "https://en.wikipedia.org/wiki/Henry_Hook_(VC)",
+  "https://en.wikipedia.org/wiki/John_Williams_(VC)",
+  "https://www.worldhistory.org/article/2910/battle-of-rorkes-drift/"
+ ]
+}

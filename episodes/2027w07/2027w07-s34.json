@@ -1,0 +1,267 @@
+{
+ "id": "2027w07-s34",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "The Botanist Who Snuck Tea Out of China",
+ "hook": "THE GREAT TEA HEIST",
+ "topic": "Robert Fortune",
+ "music": "playful",
+ "cast": {
+  "fortune": {
+   "outfit": "robe",
+   "color": "#3A4A6A",
+   "color2": "#C9A23A",
+   "hat": "straw",
+   "hair": "short",
+   "hairColor": "#8A5A2A",
+   "skin": "light",
+   "name": "Robert Fortune"
+  },
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "fortune": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1848, the British East India Company sent a plant hunter to sneak tea plants out of China.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "fortune",
+      "x": 0.4,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.15,
+      "s": 0.45
+     },
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "place": "China · 1848",
+    "tag": {
+     "id": "fortune",
+     "text": "Robert Fortune, botanist"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "China grew almost all the world's tea, and Britain was hooked.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "goblet"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "TEA"
+     }
+    ],
+    "place": "London · 1848"
+   }
+  },
+  {
+   "who": "director",
+   "say": "What if we grew our own tea in India?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.8,
+      "s": 0.4
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So the Company hired Robert Fortune, a Scottish botanist, or plant scientist.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "fortune",
+      "x": 0.4,
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He wore Chinese clothes and travelled into areas where foreigners weren't allowed.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "fortune",
+      "x": 0.45,
+      "pose": "walk",
+      "walk": [
+       0.25,
+       0.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "fortune",
+   "say": "Nothing to see here. Just a traveller from very far away.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "fortune",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "shrug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He shipped thousands of tea plants to India in sealed glass cases, like tiny greenhouses.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "fortune",
+      "x": 0.3,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "crate",
+      "x": 0.5,
+      "s": 0.35,
+      "label": "TEA PLANTS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Many plants died, but the mission helped India grow a giant tea industry.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "place": "India · 1850s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history heists.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "fortune",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "director",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A botanist in disguise smuggled tea plants out of China.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #tea #robertfortune #eastindiacompany #historytok",
+ "youtube_title": "The Botanist Who Snuck Tea Out of China #shorts",
+ "tags": [
+  "robert fortune",
+  "tea history",
+  "china",
+  "east india company",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/history/the-great-british-tea-heist-9866709/",
+  "https://www.npr.org/sections/thesalt/2015/03/10/392116370/tea-tuesdays-the-scottish-spy-who-stole-chinas-tea-empire",
+  "https://www.kew.org/read-and-watch/the-history-of-tea-from-china-to-india",
+  "https://en.wikipedia.org/wiki/Robert_Fortune"
+ ],
+ "thumbnail": {
+  "text": "HE SNUCK TEA OUT OF CHINA"
+ }
+}

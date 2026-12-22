@@ -1,0 +1,258 @@
+{
+ "id": "2027w07-s27",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "Bombay Was Rented Out for £10 a Year",
+ "hook": "RENTED FOR £10 A YEAR",
+ "topic": "Bombay (Mumbai)",
+ "music": "playful",
+ "cast": {
+  "charles2": {
+   "hat": "crown",
+   "outfit": "coat",
+   "color": "#6A2A3A",
+   "color2": "#D4A52A",
+   "hair": "curly",
+   "hairColor": "#1E1A16",
+   "stache": "thin",
+   "skin": "light",
+   "name": "King Charles II"
+  },
+  "catherine": {
+   "preset": "queen",
+   "hair": "curly",
+   "hairColor": "#2A1E16",
+   "name": "Catherine of Braganza"
+  },
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "charles2": "am_fenrir",
+  "catherine": "bf_emma"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Mumbai, one of the biggest cities on Earth, was once rented out for ten pounds a year.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.35,
+      "mood": "smug",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.75,
+      "s": 0.45,
+      "flag": "uk1606"
+     }
+    ],
+    "place": "Bombay, India · 1668",
+    "stickers": [
+     {
+      "text": "£10 A YEAR",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back then it was called Bombay, a group of islands held by Portugal.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.3,
+      "s": 0.6
+     },
+     {
+      "k": "palm",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "house",
+      "x": 0.5,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1661, Portugal agreed to marry its princess, Catherine of Braganza, to England's King Charles the Second.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "charles2",
+      "x": 0.35,
+      "mood": "happy"
+     },
+     {
+      "id": "catherine",
+      "x": 0.65,
+      "mood": "happy"
+     }
+    ],
+    "tag": {
+     "id": "charles2",
+     "text": "King Charles II"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her dowry, a wedding gift of money and land, included Bombay.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "catherine",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "DOWRY: BOMBAY"
+     }
+    ]
+   }
+  },
+  {
+   "who": "charles2",
+   "say": "I got islands as a wedding present? Brilliant. Who runs them?",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "charles2",
+      "x": 0.5,
+      "mood": "shock"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "They were far away and costly to run. So in 1668, Charles rented them to the British East India Company.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The rent? Ten pounds a year.",
+   "show": {
+    "k": "card",
+    "label": "Rent for Bombay, from 1668",
+    "big": "£10",
+    "sub": "a year"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Company turned it into a major port. Today it's Mumbai, India's biggest city.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "charles2",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "catherine",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A whole future megacity, rented for ten pounds a year.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #mumbai #eastindiacompany #moneyhistory #historytok",
+ "youtube_title": "Bombay Was Rented Out for £10 a Year #shorts",
+ "tags": [
+  "mumbai",
+  "bombay",
+  "charles ii",
+  "catherine of braganza",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/History_of_Bombay_under_British_rule_(1661%E2%80%931947)",
+  "https://en.wikipedia.org/wiki/Royal_Charter_of_27_March_1668",
+  "https://www.rct.uk/charles-ii-catherine-of-braganza-and-bombay",
+  "https://www.ebsco.com/research-starters/history/portugal-cedes-bombay-english"
+ ]
+}

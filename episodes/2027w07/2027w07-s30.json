@@ -1,0 +1,251 @@
+{
+ "id": "2027w07-s30",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "The Company That Was Too Big to Fail in 1772",
+ "hook": "TOO BIG TO FAIL",
+ "topic": "British East India Company",
+ "music": "playful",
+ "cast": {
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  },
+  "north": {
+   "outfit": "coat",
+   "color": "#2A3A5A",
+   "color2": "#E8E4DA",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "skin": "light",
+   "name": "Lord North"
+  },
+  "farmer": {
+   "preset": "farmer",
+   "skin": "brown",
+   "hat": "turban",
+   "hatColor": "#F4ECD8",
+   "name": "Bengal farmer"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "north": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1772, one of the most powerful companies on Earth was almost broke.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "shock",
+      "pose": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "desk",
+      "x": 0.15,
+      "s": 0.4
+     }
+    ],
+    "place": "London · 1772",
+    "stickers": [
+     {
+      "text": "BROKE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The British East India Company collected the taxes in Bengal, a rich region of India.",
+   "show": {
+    "k": "scene",
+    "bg": "islamic",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "TAXES"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But in 1770, a terrible famine struck Bengal. Millions died, and the Company's tax money collapsed.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.45,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "cam": "still",
+    "place": "Bengal · 1770"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Running out of cash, it asked the Bank of England for loans."
+  },
+  {
+   "who": "director",
+   "say": "We're too important to fail! Lend us money?",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.3,
+      "mood": "scared",
+      "pose": "present"
+     },
+     {
+      "id": "north",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ],
+    "tag": {
+     "id": "north",
+     "text": "Lord North, Prime Minister"
+    }
+   }
+  },
+  {
+   "who": "north",
+   "say": "Fine. But you'll follow our rules now.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "north",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "point"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1773, Parliament lent it over a million pounds and passed the Regulating Act to supervise it.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "north",
+      "x": 0.35,
+      "hold": "scroll"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "REGULATING ACT 1773"
+     },
+     {
+      "k": "moneypile",
+      "x": 0.92,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BAILOUT",
+      "at": 1.0,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's one of history's first big corporate bailouts."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "north",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "In 1772, a giant company needed the government to save it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #eastindiacompany #bailout #moneyhistory #historytok",
+ "youtube_title": "The Company That Was Too Big to Fail in 1772 #shorts",
+ "tags": [
+  "east india company",
+  "bailout",
+  "regulating act 1773",
+  "lord north",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Regulating_Act_1773",
+  "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/",
+  "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770",
+  "https://www.historyhome.co.uk/india/indiareg.htm"
+ ]
+}

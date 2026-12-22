@@ -1,0 +1,248 @@
+{
+ "id": "2027w07-s32",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "The English Word 'Loot' Comes From Hindi",
+ "hook": "'LOOT' IS A HINDI WORD",
+ "topic": "The word 'loot'",
+ "music": "playful",
+ "cast": {
+  "host": {
+   "preset": "host",
+   "name": "Host"
+  },
+  "officer": {
+   "preset": "redcoat",
+   "hat": "bicorne",
+   "name": "British officer"
+  },
+  "local": {
+   "preset": "merchant",
+   "hat": "turban",
+   "hatColor": "#E0A030",
+   "skin": "brown",
+   "beard": "full",
+   "name": "Indian trader"
+  }
+ },
+ "voices": {
+  "officer": "am_liam",
+  "local": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The English word loot comes from Hindi.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.4,
+      "hold": "book",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "LUT → LOOT"
+     }
+    ],
+    "place": "India · 1700s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In Hindi, lut means stolen goods, or things taken by force."
+  },
+  {
+   "who": "N",
+   "say": "In the 1700s, the British East India Company was taking over big parts of India.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "officer",
+      "x": 0.35,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.5,
+      "flag": "uk1606"
+     }
+    ]
+   }
+  },
+  {
+   "who": "officer",
+   "say": "What's that word you keep using?",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "officer",
+      "x": 0.3,
+      "mood": "neutral"
+     },
+     {
+      "id": "local",
+      "x": 0.7,
+      "mood": "angry"
+     }
+    ]
+   }
+  },
+  {
+   "who": "local",
+   "say": "Lut. It means plunder.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "local",
+      "x": 0.5,
+      "mood": "angry",
+      "pose": "cross"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "British soldiers and officials picked the word up, and by 1788 it shows up in an English book of Indian words.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "officer",
+      "x": 0.4,
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1788",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Riches really were flowing from India to Britain, so the word sailed home with them.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "officer",
+      "x": 0.35,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "chest",
+      "x": 0.5,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today, gamers say loot without a second thought.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.45,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "goldpile",
+      "x": 0.2,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history hiding in everyday words.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "local",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "You probably say this Hindi word every week.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #etymology #hindi #eastindiacompany #historytok",
+ "youtube_title": "The English Word 'Loot' Comes From Hindi #shorts",
+ "tags": [
+  "loot",
+  "etymology",
+  "hindi",
+  "east india company",
+  "history shorts"
+ ],
+ "sources": [
+  "https://blog.oup.com/2008/08/loot/",
+  "https://www.etymonline.com/word/loot",
+  "https://wordhistories.net/2018/02/16/loot-meanings-origin/",
+  "https://en.wikipedia.org/wiki/List_of_English_words_of_Hindi_or_Urdu_origin"
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "id": "2027w07-s20",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "Two Men Captured 42 Prisoners With a Sword",
+ "hook": "42 PRISONERS, ONE SWORD",
+ "topic": "Mad Jack Churchill",
+ "music": "tense",
+ "cast": {
+  "jack": {
+   "preset": "brit40",
+   "hat": "beret",
+   "hatColor": "#2F4A2A",
+   "stache": "brush",
+   "hairColor": "#3A2A1E",
+   "hold": "sword",
+   "name": "Jack Churchill"
+  },
+  "corporal": {
+   "preset": "brit40",
+   "name": "British corporal"
+  },
+  "german": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A5A48",
+   "outfit": "ww2",
+   "color": "#6A7060",
+   "hat": "stahlhelm",
+   "hatColor": "#5A6050",
+   "name": "German soldier"
+  }
+ },
+ "voices": {
+  "jack": "bm_george",
+  "corporal": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1943, a British officer with a sword and one corporal captured forty-two enemy soldiers.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "corporal",
+      "x": 0.65,
+      "pose": "hold",
+      "mood": "shock",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "42",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The officer was Jack Churchill, a British commando who carried a sword.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.45,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "sword"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.5,
+      "flag": "uk"
+     }
+    ],
+    "tag": {
+     "id": "jack",
+     "text": "Jack Churchill, British commando"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Allied troops had landed at Salerno, in southern Italy, and Germans held the hills above.",
+   "show": {
+    "k": "map",
+    "lon": 14.0,
+    "lat": 41.2,
+    "z0": 2.6,
+    "z1": 3.2,
+    "date": "September 1943",
+    "labels": [
+     [
+      "SALERNO",
+      14.77,
+      40.68,
+      0
+     ],
+     [
+      "NAPLES",
+      14.27,
+      40.85,
+      -1
+     ],
+     [
+      "ROME",
+      12.5,
+      41.9,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      14.75,
+      40.7,
+      0.35,
+      "rgba(200,60,40,0.4)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His job was to take a German lookout post near a town called Molina.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.35,
+      "pose": "walk",
+      "mood": "neutral"
+     },
+     {
+      "id": "corporal",
+      "x": 0.62,
+      "pose": "walk",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "place": "Near Salerno, Italy · September 1943"
+   }
+  },
+  {
+   "who": "corporal",
+   "say": "Just the two of us, sir?",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "corporal",
+      "x": 0.65,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "cam": "close",
+    "focus": "corporal"
+   }
+  },
+  {
+   "who": "jack",
+   "say": "Don't worry. I've brought my sword.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "sword"
+     },
+     {
+      "id": "corporal",
+      "x": 0.65,
+      "pose": "facepalm",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "jack"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the dark, they crept from post to post, telling each group of Germans to give up. They did.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.25,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "german",
+      "x": 0.55,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "german",
+      "x": 0.78,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.9,
+      "s": 0.4,
+      "flip": true
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "By morning they had forty-two prisoners, including a whole mortar team. Jack won a top medal for it.",
+   "show": {
+    "k": "card",
+    "label": "Prisoners taken by two men",
+    "big": "42",
+    "sub": "near Salerno, Italy · 1943",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.8,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "corporal",
+      "x": 0.65,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "One sword. One corporal. 42 prisoners.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #madjackchurchill #militaryhistory #historytok",
+ "youtube_title": "Two Men Captured 42 Prisoners With a Sword #shorts",
+ "tags": [
+  "jack churchill",
+  "salerno",
+  "42 prisoners",
+  "ww2",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jack_Churchill",
+  "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Fighting-Jack_Churchill/",
+  "https://www.historynet.com/the-daring-exploits-of-mad-jack-churchill.htm",
+  "https://en.wikipedia.org/wiki/Operation_Archery"
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "id": "2027w07-s17",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "Americans and Germans Defended a Castle Together",
+ "hook": "SAME SIDE?!",
+ "topic": "Battle of Castle Itter",
+ "music": "tense",
+ "cast": {
+  "lee": {
+   "preset": "gi",
+   "stache": "thin",
+   "hairColor": "#3A2A1E",
+   "name": "Captain Jack Lee"
+  },
+  "gangl": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#4A3A2A",
+   "outfit": "ww2",
+   "color": "#6A7060",
+   "hat": "cap",
+   "hatColor": "#5A6050",
+   "name": "Major Josef Gangl"
+  },
+  "reynaud": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#1E1C1B",
+   "stache": "thin",
+   "outfit": "suit",
+   "color": "#3A3A44",
+   "tie": true,
+   "name": "Paul Reynaud"
+  }
+ },
+ "voices": {
+  "lee": "am_eric",
+  "gangl": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1945, American and German soldiers defended a castle together, against the SS.",
+   "show": {
+    "k": "compare",
+    "bg": "castle",
+    "left": {
+     "label": "AMERICANS",
+     "cast": [
+      {
+       "id": "lee",
+       "mood": "happy",
+       "hold": "rifle"
+      }
+     ]
+    },
+    "right": {
+     "label": "ANTI-NAZI GERMANS",
+     "cast": [
+      {
+       "id": "gangl",
+       "mood": "smug",
+       "hold": "rifle"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The castle was Itter, in the Austrian Alps, five days after Hitler's death.",
+   "show": {
+    "k": "map",
+    "lon": 12.3,
+    "lat": 47.6,
+    "z0": 3.0,
+    "z1": 3.6,
+    "date": "May 1945",
+    "labels": [
+     [
+      "ITTER",
+      12.14,
+      47.47,
+      0
+     ],
+     [
+      "MUNICH",
+      11.58,
+      48.14,
+      0
+     ],
+     [
+      "AUSTRIA",
+      13.8,
+      47.2,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      12.14,
+      47.47,
+      0.2,
+      "rgba(200,60,40,0.45)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was a Nazi prison for famous French prisoners, including two former prime ministers.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "reynaud",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.5,
+      "flag": "france"
+     }
+    ],
+    "place": "Itter Castle, Austria · May 5, 1945",
+    "tag": {
+     "id": "reynaud",
+     "text": "Paul Reynaud, former French prime minister"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "When SS troops came to attack, help came from two directions: American captain Jack Lee with his tank, and German major Josef Gangl.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "lee",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "gangl",
+      "x": 0.62,
+      "pose": "salute",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tank",
+      "x": 0.85,
+      "s": 0.5,
+      "emblem": "whitestar"
+     }
+    ],
+    "tag": {
+     "id": "lee",
+     "text": "Captain Jack Lee"
+    }
+   }
+  },
+  {
+   "who": "lee",
+   "say": "So you're with us?",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "lee",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "shock"
+     },
+     {
+      "id": "gangl",
+      "x": 0.65,
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    ],
+    "tag": {
+     "id": "gangl",
+     "text": "Major Josef Gangl"
+    },
+    "cam": "close",
+    "focus": "lee"
+   }
+  },
+  {
+   "who": "gangl",
+   "say": "Today the SS is coming for all of us.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "lee",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "neutral"
+     },
+     {
+      "id": "gangl",
+      "x": 0.65,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "gangl"
+   }
+  },
+  {
+   "who": "N",
+   "say": "They held the walls for hours until more American troops arrived.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "lee",
+      "x": 0.3,
+      "pose": "aim",
+      "mood": "angry",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tank",
+      "x": 0.65,
+      "s": 0.55,
+      "emblem": "whitestar",
+      "move": [
+       0.9,
+       0.65
+      ]
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Sadly, Gangl was killed protecting a prisoner. He's remembered as a hero of the Austrian resistance.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "reynaud",
+      "x": 0.45,
+      "pose": "stand",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.45,
+      "flag": "austria"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "lee",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "gangl",
+      "x": 0.65,
+      "pose": "salute",
+      "mood": "neutral"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Americans and German soldiers, side by side, defending a castle in 1945.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #castleitter #ww2 #ww2history #historytok",
+ "thumbnail": {
+  "text": "U.S. AND GERMANS, SAME SIDE",
+  "sub": "Itter Castle · 1945"
+ },
+ "youtube_title": "Americans and Germans Defended a Castle Together #shorts",
+ "tags": [
+  "castle itter",
+  "battle for castle itter",
+  "josef gangl",
+  "jack lee",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Castle_Itter",
+  "https://en.wikipedia.org/wiki/Josef_Gangl",
+  "https://www.historynet.com/the-battle-for-castle-itter/",
+  "https://www.history.co.uk/articles/the-day-germans-and-americans-fought-side-by-side-during-ww2",
+  "https://en.wikipedia.org/wiki/Jean_Borotra"
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "2027w07-s35",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "The Company That Ruled India Ended With Paperwork",
+ "hook": "IT ENDED WITH PAPERWORK",
+ "topic": "British East India Company",
+ "music": "playful",
+ "cast": {
+  "clerk": {
+   "preset": "merchant",
+   "hat": "tophat",
+   "glasses": "round",
+   "name": "Company clerk"
+  },
+  "victoria": {
+   "preset": "victoria",
+   "name": "Queen Victoria"
+  },
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  },
+  "sepoy": {
+   "outfit": "redcoat",
+   "hat": "turban",
+   "hatColor": "#F4ECD8",
+   "stache": "bush",
+   "skin": "brown",
+   "name": "Company sepoy"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "sepoy": "am_puck",
+  "victoria": "bf_alice",
+  "clerk": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The company that once ruled much of India ended with paperwork.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.4,
+      "hold": "pen",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "DISSOLVED"
+     }
+    ],
+    "place": "London · 1874"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The British East India Company started in 1600 and grew into a giant with its own army.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "sepoy",
+      "x": 0.35
+     },
+     {
+      "id": "director",
+      "x": 0.65,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.5,
+      "flag": "uk"
+     },
+     {
+      "k": "tent",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "place": "India · 1850s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But in 1857, many of its own Indian soldiers rebelled.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "sepoy",
+      "x": 0.45,
+      "mood": "angry",
+      "pose": "fist"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "place": "Northern India · 1857"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Afterwards, Britain decided a company shouldn't run India. In 1858, Queen Victoria's government took over.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "victoria",
+      "x": 0.35,
+      "mood": "smug"
+     },
+     {
+      "id": "director",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.9,
+      "s": 0.35
+     }
+    ],
+    "place": "London · 1858",
+    "tag": {
+     "id": "victoria",
+     "text": "Queen Victoria"
+    }
+   }
+  },
+  {
+   "who": "victoria",
+   "say": "Thank you, gentlemen. I'll take it from here."
+  },
+  {
+   "who": "director",
+   "say": "So... what do we do now?",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.5,
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Company kept going for years, mostly paying its investors.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.4,
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "moneypile",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "desk",
+      "x": 0.15,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then on June first, 1874, an act of Parliament dissolved it. No battle, no parade. Just a law.",
+   "show": {
+    "k": "card",
+    "label": "The British East India Company",
+    "big": "1600–1874",
+    "sub": "dissolved 1 June 1874 by an act of Parliament"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "victoria",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "It once ruled much of India. It ended with a law and a payout.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #eastindiacompany #britishempire #moneyhistory #historytok",
+ "youtube_title": "The Company That Ruled India Ended With Paperwork #shorts",
+ "tags": [
+  "east india company",
+  "1874",
+  "queen victoria",
+  "government of india act 1858",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/East_India_Stock_Dividend_Redemption_Act_1873",
+  "https://en.wikipedia.org/wiki/Government_of_India_Act_1858",
+  "https://collections.museumoflondon.org.uk/online/agent/141950.html",
+  "https://en.wikipedia.org/wiki/East_India_Company"
+ ]
+}

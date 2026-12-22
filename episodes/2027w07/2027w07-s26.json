@@ -1,0 +1,272 @@
+{
+ "id": "2027w07-s26",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "This Company's Army Was Twice the Size of Britain's",
+ "hook": "TWICE BRITAIN'S ARMY",
+ "topic": "British East India Company",
+ "music": "playful",
+ "cast": {
+  "officer": {
+   "preset": "redcoat",
+   "hat": "bicorne",
+   "name": "British officer"
+  },
+  "sepoy": {
+   "outfit": "redcoat",
+   "hat": "turban",
+   "hatColor": "#F4ECD8",
+   "stache": "bush",
+   "skin": "brown",
+   "name": "Company sepoy"
+  },
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "officer": "am_liam",
+  "sepoy": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1803, a British company had an army about twice the size of Britain's own.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "sepoy",
+      "x": 0.3
+     },
+     {
+      "id": "officer",
+      "x": 0.6,
+      "pose": "salute"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.55,
+      "flag": "uk"
+     },
+     {
+      "k": "tent",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ],
+    "place": "India · 1803",
+    "stickers": [
+     {
+      "text": "1803",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was the British East India Company, a business that started out selling pepper, cloth and tea.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "TEA"
+     },
+     {
+      "k": "crate",
+      "x": 0.15,
+      "s": 0.4,
+      "label": "PEPPER"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Over two centuries, it went from trading posts in India to ruling huge parts of it.",
+   "show": {
+    "k": "scene",
+    "bg": "islamic",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.45,
+      "hold": "moneybag",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.8,
+      "s": 0.4,
+      "text": "TAXES"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its soldiers were mostly Indian troops called sepoys, led by British officers.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "sepoy",
+      "x": 0.3
+     },
+     {
+      "id": "sepoy",
+      "x": 0.5
+     },
+     {
+      "id": "officer",
+      "x": 0.72,
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.88,
+      "s": 0.35,
+      "front": true
+     }
+    ]
+   }
+  },
+  {
+   "who": "officer",
+   "say": "Remember, men: we work for the shareholders!",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "officer",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "sepoy",
+   "say": "So my boss is... a stock?",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "sepoy",
+      "x": 0.5,
+      "mood": "shock",
+      "pose": "shrug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historian William Dalrymple puts it at about two hundred thousand men that year. Later counts reach two hundred sixty thousand.",
+   "show": {
+    "k": "card",
+    "label": "The Company's army, 1803 (estimate)",
+    "big": "~200,000",
+    "sub": "about twice the British Army · later up to ~260,000"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So one of the biggest armies on Earth answered to a board of businessmen in London.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "London · 1803"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "officer",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "director",
+      "x": 0.7,
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "In 1803, a company had about twice as many soldiers as Britain.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #eastindiacompany #britishempire #moneyhistory #historytok",
+ "youtube_title": "This Company's Army Was Twice the Size of Britain's #shorts",
+ "tags": [
+  "east india company",
+  "company army",
+  "sepoys",
+  "1803",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/East_India_Company",
+  "https://www.nam.ac.uk/explore/armies-east-india-company",
+  "https://www.lowyinstitute.org/the-interpreter/book-review-original-corporate-raiders",
+  "https://www.nationalgeographic.com/culture/article/british-east-india-trading-company-most-powerful-business"
+ ],
+ "thumbnail": {
+  "text": "A COMPANY'S 200,000 SOLDIERS"
+ }
+}

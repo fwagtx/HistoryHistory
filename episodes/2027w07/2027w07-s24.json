@@ -1,0 +1,273 @@
+{
+ "id": "2027w07-s24",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "Korea Demoted Its Best Admiral, Then Begged Him Back",
+ "hook": "DEMOTED, THEN BEGGED BACK",
+ "topic": "Admiral Yi Sun-sin",
+ "music": "tense",
+ "cast": {
+  "yi": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#1A1410",
+   "beard": "goatee",
+   "stache": "thin",
+   "outfit": "armor",
+   "color": "#A8322A",
+   "hat": "mongol",
+   "hatColor": "#2A2A34",
+   "hold": "sword",
+   "name": "Admiral Yi Sun-sin"
+  },
+  "seonjo": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#1A1410",
+   "beard": "goatee",
+   "stache": "thin",
+   "outfit": "robe",
+   "color": "#A8322A",
+   "hat": "futou",
+   "hatColor": "#1E1C1B",
+   "name": "King Seonjo"
+  }
+ },
+ "voices": {
+  "yi": "am_liam",
+  "seonjo": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Korea's greatest admiral was demoted to a common foot soldier, just before he was needed most.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.45,
+      "pose": "walk",
+      "mood": "sad",
+      "hold": "spear"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.82,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "DEMOTED",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Yi Sun-sin had beaten Japan's navy again and again when Japan invaded Korea.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "junk",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ],
+    "place": "Korea · 1592–1597",
+    "tag": {
+     "id": "yi",
+     "text": "Admiral Yi Sun-sin"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "But rivals at court plotted against him. In 1597 he was arrested and tortured.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.45,
+      "pose": "sit",
+      "mood": "sad"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His replacement attacked anyway, and lost almost the entire Korean navy in one night.",
+   "show": {
+    "k": "scene",
+    "bg": "ocean",
+    "objects": [
+     {
+      "k": "junk",
+      "x": 0.3,
+      "s": 0.5
+     },
+     {
+      "k": "junk",
+      "x": 0.7,
+      "s": 0.45,
+      "flip": true
+     }
+    ],
+    "fx": [
+     "fire",
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "seonjo",
+   "say": "Bring back Admiral Yi. Now.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "seonjo",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "seonjo",
+     "text": "King Seonjo of Korea"
+    },
+    "cam": "close",
+    "focus": "seonjo"
+   }
+  },
+  {
+   "who": "yi",
+   "say": "Your Majesty, I still have twelve warships.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "seonjo",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "yi",
+      "x": 0.65,
+      "pose": "present",
+      "mood": "neutral",
+      "hold": "letter"
+     }
+    ],
+    "cam": "close",
+    "focus": "yi"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Weeks later, with thirteen ships, he beat a Japanese fleet of at least one hundred thirty-three.",
+   "show": {
+    "k": "card",
+    "label": "Korean vs Japanese warships",
+    "big": "13 vs 133",
+    "sub": "Battle of Myeongnyang · October 1597",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.8,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So the man they demoted saved the country.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "junk",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "yi",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "They demoted their best admiral. Then they needed him.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #korea #yisunsin #koreanhistory #historytok",
+ "thumbnail": {
+  "text": "DEMOTED, THEN BEGGED BACK",
+  "sub": "Korea · 1597"
+ },
+ "youtube_title": "Korea Demoted Its Best Admiral, Then Begged Him Back #shorts",
+ "tags": [
+  "yi sun-sin",
+  "admiral yi",
+  "battle of chilcheollyang",
+  "korean history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+  "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+  "https://en.wikipedia.org/wiki/Battle_of_Chilcheollyang",
+  "https://dh.aks.ac.kr/Korea100/wiki/index.php/The_Battle_of_Myeongnyang_and_Yi_Sun-sin",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yi-sunsin"
+ ]
+}

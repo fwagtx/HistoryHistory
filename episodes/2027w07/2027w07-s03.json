@@ -1,0 +1,265 @@
+{
+ "id": "2027w07-s03",
+ "format": "short",
+ "date": "2027-02-15",
+ "slot": "09:00",
+ "title": "The Last Maya Kingdom Held Out Until 1697",
+ "hook": "THE LAST MAYA KINGDOM",
+ "topic": "Nojpetén",
+ "youtube_title": "The Last Maya Kingdom Held Out Until 1697 #shorts",
+ "music": "playful",
+ "tags": [
+  "maya",
+  "nojpeten",
+  "itza",
+  "spanish conquest",
+  "history shorts"
+ ],
+ "cast": {
+  "kanek": {
+   "outfit": "robe",
+   "color": "#6A3E8E",
+   "color2": "#E8C25A",
+   "hat": "bandana",
+   "hatColor": "#E8C25A",
+   "skin": "tan",
+   "hair": "long",
+   "hairColor": "#1E1612",
+   "name": "Aj Kan Ek'"
+  },
+  "ursua": {
+   "preset": "conquistador",
+   "stache": "thin",
+   "beard": "goatee",
+   "hairColor": "#2A1E16",
+   "hold": "sword",
+   "name": "Martín de Ursúa"
+  },
+  "mayawoman": {
+   "outfit": "dress",
+   "color": "#C83A6A",
+   "color2": "#2F6FC2",
+   "skin": "brown",
+   "hair": "long",
+   "hairColor": "#1E1612"
+  }
+ },
+ "voices": {
+  "kanek": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The last free Maya kingdom didn't fall until 1697. That's 176 years after the Aztec capital.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.35,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.7,
+      "s": 0.7
+     }
+    ],
+    "place": "Nojpetén, Guatemala · 1697",
+    "tag": {
+     "id": "kanek",
+     "text": "Aj Kan Ek', king of the Itza"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was Nojpetén, an island city in a jungle lake in Guatemala, home of the Itza Maya.",
+   "show": {
+    "k": "map",
+    "lon": -89.9,
+    "lat": 17.4,
+    "z0": 2.2,
+    "z1": 2.5,
+    "date": "1600s",
+    "labels": [
+     [
+      "Nojpetén (Flores)",
+      -89.89,
+      16.93,
+      0
+     ],
+     [
+      "GUATEMALA",
+      -90.4,
+      15.6,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -89.89,
+      16.93,
+      0.5,
+      "rgba(214,58,47,0.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Spain conquered the Aztecs and most Maya lands. But the Itza kept saying no.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.35,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO",
+      "at": 1.2,
+      "color": "#D63A2F"
+     },
+     {
+      "text": "STILL NO",
+      "at": 2.6,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "kanek",
+   "say": "Spanish visitors? Tell them we're busy. For the next century."
+  },
+  {
+   "who": "N",
+   "say": "Finally, Spanish commander Martín de Ursúa cut a road through the jungle and built a warship on the lake.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "ursua",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.65,
+      "s": 0.8,
+      "flag": "spain_burgundy",
+      "move": [
+       0.75,
+       0.6
+      ]
+     }
+    ],
+    "tag": {
+     "id": "ursua",
+     "text": "Martín de Ursúa, Spanish commander"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "On the 13th of March 1697, his men stormed the island, and the kingdom fell.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "ursua",
+      "x": 0.35,
+      "pose": "fist",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.7,
+      "s": 0.5,
+      "flag": "spain_burgundy"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today that island is the town of Flores.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "mayawoman",
+      "x": 0.4,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.72,
+      "s": 0.45
+     }
+    ],
+    "place": "Flores, Guatemala · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that lasted way longer.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "mayawoman",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The Maya kingdom that outlasted the Aztecs by 176 years.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maya #guatemala #nojpeten #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Spanish_conquest_of_Pet%C3%A9n",
+  "https://en.wikipedia.org/wiki/Peten_Itza_kingdom",
+  "https://en.wikipedia.org/wiki/Mart%C3%ADn_de_Urs%C3%BAa",
+  "https://www.sup.org/books/history/conquest-last-maya-kingdom",
+  "https://en.wikipedia.org/wiki/Flores,_Guatemala"
+ ]
+}

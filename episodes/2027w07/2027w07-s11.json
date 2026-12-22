@@ -1,0 +1,296 @@
+{
+ "id": "2027w07-s11",
+ "format": "short",
+ "date": "2027-02-15",
+ "slot": "09:00",
+ "title": "A Student Found a Lost Maya City by Searching Online",
+ "hook": "A LOST CITY, FOUND ONLINE",
+ "topic": "Valeriana",
+ "youtube_title": "A Student Found a Lost Maya City by Searching Online #shorts",
+ "music": "playful",
+ "tags": [
+  "valeriana",
+  "lost maya city",
+  "lidar",
+  "archaeology",
+  "history shorts"
+ ],
+ "cast": {
+  "priest": {
+   "outfit": "robe",
+   "color": "#6A3E8E",
+   "color2": "#2F8A6A",
+   "hat": "bandana",
+   "hatColor": "#2F8A6A",
+   "skin": "tan",
+   "hair": "long",
+   "hairColor": "#1E1612"
+  },
+  "student": {
+   "outfit": "coat",
+   "color": "#3A6A8A",
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "beard": "full",
+   "glasses": "square",
+   "name": "Luke Auld-Thomas"
+  }
+ },
+ "voices": {
+  "student": "am_eric"
+ },
+ "thumbnail": {
+  "text": "STUDENT FOUND A LOST MAYA CITY"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A student found a lost Maya city without leaving his desk.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.45
+     },
+     {
+      "k": "globe",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ],
+    "place": "Online · 2024"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Luke Auld-Thomas was a PhD student studying the ancient Maya of Mexico and Central America.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "student",
+     "text": "Luke Auld-Thomas, archaeologist"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Online, he found an old laser scan of a Mexican forest, made for an environmental study.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.7,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "2013 LASER SCAN",
+      "at": 1.2,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Lasers fired from a plane slip between the leaves and map the ground.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.2,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "airliner",
+      "x": 0.6,
+      "s": 0.5,
+      "y": 0.45,
+      "move": [
+       0.3,
+       0.8
+      ],
+      "label": "Survey plane"
+     },
+     {
+      "k": "tree",
+      "x": 0.85,
+      "s": 0.6
+     }
+    ],
+    "place": "Campeche, Mexico",
+    "stickers": [
+     {
+      "text": "LIDAR",
+      "at": 1.5,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "student",
+   "say": "Wait. That's not a hill. That's a pyramid.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Under the trees was a whole city, with pyramids and a ballcourt. They named it Valeriana, after a nearby lagoon.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "priest",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.6,
+      "s": 0.8
+     },
+     {
+      "k": "pyramid",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 2024, the team announced more than six thousand structures.",
+   "show": {
+    "k": "card",
+    "label": "Hidden structures found",
+    "big": "6,000+",
+    "sub": "Campeche, Mexico, published in 2024"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Experts think more lost Maya cities are still hiding out there.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.65,
+      "s": 0.6
+     },
+     {
+      "k": "tree",
+      "x": 0.85,
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history hiding in plain sight.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "student",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "priest",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A PhD student found a lost Maya city by searching the internet.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maya #archaeology #lidar #historytok",
+ "sources": [
+  "https://www.smithsonianmag.com/smart-news/found-dataset-reveals-lost-maya-city-hiding-in-plain-sight-beneath-a-mexican-forest-180985354/",
+  "https://archaeology.org/news/2024/10/30/ruins-of-densely-populated-maya-city-discovered-in-mexico/",
+  "https://www.nbcnews.com/news/world/ancient-mayan-city-found-mexico-jungle-campeche-rcna177762",
+  "https://www.livescience.com/archaeology/lasers-reveal-maya-city-including-thousands-of-structures-hidden-in-mexico",
+  "https://www.theartnewspaper.com/2024/10/30/maya-city-with-pyramids-plazas-and-a-ballcourt-discovered-in-mexican-jungle"
+ ]
+}

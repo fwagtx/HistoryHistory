@@ -1,0 +1,295 @@
+{
+ "id": "2027w07-s14",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "The Signaller Who Asked Permission to Fight",
+ "hook": "HE KEPT SIGNALLING",
+ "topic": "Battle of Saragarhi",
+ "music": "tense",
+ "cast": {
+  "gurmukh": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "beard": "full",
+   "outfit": "uniform",
+   "color": "#B8A070",
+   "hat": "turban",
+   "hatColor": "#C8B080",
+   "name": "Sepoy Gurmukh Singh"
+  },
+  "haughton": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A5A48",
+   "stache": "walrus",
+   "outfit": "uniform",
+   "color": "#B8A070",
+   "hat": "cap",
+   "hatColor": "#B8A070",
+   "hold": "binoculars",
+   "name": "Lt. Col. John Haughton"
+  },
+  "tribesman": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "beard": "full",
+   "outfit": "robe",
+   "color": "#8A7A62",
+   "hat": "turban",
+   "hatColor": "#E8E0D0",
+   "hold": "rifle",
+   "name": "Pashtun tribesman"
+  }
+ },
+ "voices": {
+  "gurmukh": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The last man alive at Saragarhi spent the battle sending messages, then asked permission to fight.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LAST MAN",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His name was Gurmukh Singh, a Sikh soldier in British India.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "place": "Saragarhi, British India · September 12, 1897",
+    "tag": {
+     "id": "gurmukh",
+     "text": "Sepoy Gurmukh Singh"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He worked a heliograph, a mirror that flashes sunlight in code, like a text message made of sunshine.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FLASH = MESSAGE",
+      "at": 1.3,
+      "color": "#2F6FC2"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Thousands of attackers surrounded his post of twenty-one men.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "tribesman",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "angry"
+     },
+     {
+      "id": "tribesman",
+      "x": 0.55,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "All day he flashed news to Fort Lockhart, where the commander watched through binoculars.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "haughton",
+      "x": 0.45,
+      "pose": "hold",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "tag": {
+     "id": "haughton",
+     "text": "Lt. Col. John Haughton"
+    }
+   }
+  },
+  {
+   "who": "gurmukh",
+   "say": "Everyone else is down. Permission to stop signalling and take my rifle?",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "angry",
+      "hold": "rifle"
+     }
+    ],
+    "cam": "close",
+    "focus": "gurmukh"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Accounts say permission was granted. He fought on alone until the end.",
+   "show": {
+    "k": "card",
+    "label": "Last message from Saragarhi",
+    "big": "PERMISSION GRANTED",
+    "sub": "as told in regimental accounts"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He and the other twenty were all given the Indian Order of Merit.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "neutral",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more stories of incredible courage.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.45,
+      "pose": "salute",
+      "mood": "neutral"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "His last message: permission to stop signalling and fight.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #saragarhi #sikhhistory #bravery #historytok",
+ "thumbnail": {
+  "text": "HIS LAST SIGNAL",
+  "sub": "Saragarhi · 1897"
+ },
+ "youtube_title": "The Signaller Who Asked Permission to Fight #shorts",
+ "tags": [
+  "gurmukh singh",
+  "battle of saragarhi",
+  "heliograph",
+  "sikh soldiers",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Saragarhi",
+  "https://www.historynet.com/when-21-sikh-soldiers-fought-the-odds-against-10000-pashtun-warriors/",
+  "https://www.tribuneindia.com/news/exam-mentor/the-battle-of-saragarhi-1897-a-saga-of-valour",
+  "https://www.sbs.com.au/language/english/audio/battle-of-saragarhi-how-official-military-records-remember-the-gulistan-bahadurs"
+ ]
+}

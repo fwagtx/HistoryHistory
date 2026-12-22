@@ -1,0 +1,321 @@
+{
+ "id": "2027w07-s16",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "They Broke Through Hospital Walls to Save Patients",
+ "hook": "THROUGH THE WALLS",
+ "topic": "Rorke's Drift",
+ "music": "tense",
+ "cast": {
+  "hook": {
+   "preset": "redcoat",
+   "hat": "kepi",
+   "hatColor": "#F2EEE6",
+   "stache": "brush",
+   "hairColor": "#3A2A1E",
+   "name": "Private Henry Hook"
+  },
+  "williams": {
+   "preset": "redcoat",
+   "hat": "kepi",
+   "hatColor": "#F2EEE6",
+   "hairColor": "#2A1E16",
+   "hold": "axe",
+   "name": "Private John Williams"
+  },
+  "zulu": {
+   "skin": "dark",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "outfit": "fur",
+   "color": "#6A4A2A",
+   "hold": "shield",
+   "name": "Zulu warrior"
+  }
+ },
+ "voices": {
+  "hook": "am_eric",
+  "williams": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Two soldiers saved their patients by smashing holes through a burning hospital's walls.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "williams",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "angry"
+     },
+     {
+      "id": "hook",
+      "x": 0.62,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ROOM BY ROOM",
+      "at": 1.3,
+      "color": "#B8502A"
+     }
+    ],
+    "fx": [
+     "fire"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "This was Rorke's Drift, a small British base in southern Africa, during the war with the Zulu Kingdom.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "hook",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "neutral",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "place": "Rorke's Drift, South Africa · January 22, 1879"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Thousands of Zulu warriors attacked the base, and the little hospital was on the edge.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "zulu",
+      "x": 0.3,
+      "pose": "run",
+      "mood": "angry",
+      "hold": "spear"
+     },
+     {
+      "id": "zulu",
+      "x": 0.55,
+      "pose": "run",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then the roof caught fire, with sick men still inside.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "hook",
+      "x": 0.45,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "tag": {
+     "id": "hook",
+     "text": "Private Henry Hook"
+    },
+    "fx": [
+     "fire",
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "hook",
+   "say": "The door's blocked! How do we get them out?",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "hook",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "williams",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "tag": {
+     "id": "williams",
+     "text": "Private John Williams"
+    },
+    "cam": "close",
+    "focus": "hook"
+   }
+  },
+  {
+   "who": "williams",
+   "say": "We don't use the door.",
+   "show": {
+    "k": "scene",
+    "bg": "prison",
+    "cast": [
+     {
+      "id": "hook",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "williams",
+      "x": 0.65,
+      "pose": "hold",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "williams"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Using a pickaxe, they broke through the inside walls, dragging patients from room to room until they reached safety.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "williams",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "angry"
+     },
+     {
+      "id": "hook",
+      "x": 0.6,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Both men got the Victoria Cross, Britain's highest medal for bravery.",
+   "show": {
+    "k": "card",
+    "label": "Medal for Hook and Williams",
+    "big": "VICTORIA CROSS",
+    "sub": "Britain's highest award for bravery",
+    "cast": [
+     {
+      "id": "hook",
+      "x": 0.8,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more true stories that sound made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "hook",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "williams",
+      "x": 0.65,
+      "pose": "salute",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The door was blocked, so they went through the walls.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #rorkesdrift #victoriacross #bravery #historytok",
+ "thumbnail": {
+  "text": "THEY DUG THROUGH WALLS",
+  "sub": "Rorke's Drift · 1879"
+ },
+ "youtube_title": "They Broke Through Hospital Walls to Save Patients #shorts",
+ "tags": [
+  "rorke's drift",
+  "henry hook",
+  "john williams",
+  "victoria cross",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Rorke%27s_Drift",
+  "https://www.nam.ac.uk/explore/rorkes-drift",
+  "https://www.historyhit.com/facts-about-the-battle-of-rorkes-drift/",
+  "https://en.wikipedia.org/wiki/Henry_Hook_(VC)",
+  "https://en.wikipedia.org/wiki/John_Williams_(VC)",
+  "https://www.worldhistory.org/article/2910/battle-of-rorkes-drift/"
+ ]
+}

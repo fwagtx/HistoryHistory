@@ -1,0 +1,321 @@
+{
+ "id": "2027w07-s21",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "The Castle That Surrendered and Kept Everything",
+ "hook": "A SURRENDER ON PAPER",
+ "topic": "Siege of Kőszeg",
+ "music": "tense",
+ "cast": {
+  "suleiman": {
+   "preset": "sultan",
+   "color": "#2F7A6A",
+   "stache": "thin",
+   "beard": "goatee",
+   "name": "Suleiman the Magnificent"
+  },
+  "ibrahim": {
+   "preset": "sultan",
+   "color": "#8A2A2A",
+   "beard": "full",
+   "hairColor": "#2A1E16",
+   "name": "Ibrahim Pasha"
+  },
+  "jurisic": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "stache": "handlebar",
+   "outfit": "armor",
+   "hat": "morion",
+   "hold": "sword",
+   "name": "Nikola Jurišić"
+  }
+ },
+ "voices": {
+  "ibrahim": "am_echo",
+  "jurisic": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1532, a tiny castle 'surrendered' to a giant army and kept the castle anyway.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "jurisic",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.75,
+      "s": 0.55,
+      "flag": "red",
+      "label": "Ottoman banner"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SURRENDER?",
+      "at": 1.2,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Suleiman the Magnificent, the Ottoman sultan, was marching toward Vienna with a huge army.",
+   "show": {
+    "k": "map",
+    "lon": 22.0,
+    "lat": 45.0,
+    "z0": 1.6,
+    "z1": 2.0,
+    "date": "1532",
+    "labels": [
+     [
+      "KŐSZEG",
+      16.54,
+      47.39,
+      -1
+     ],
+     [
+      "VIENNA",
+      16.37,
+      48.21,
+      0
+     ],
+     [
+      "CONSTANTINOPLE",
+      28.98,
+      41.01,
+      0
+     ]
+    ],
+    "route": [
+     [
+      28.98,
+      41.01
+     ],
+     [
+      24.0,
+      43.5
+     ],
+     [
+      20.5,
+      44.8
+     ],
+     [
+      18.0,
+      46.5
+     ],
+     [
+      16.54,
+      47.39
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the way was Kőszeg, a small Hungarian town held by about seven hundred defenders.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "jurisic",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "place": "Kőszeg, Hungary · August 1532",
+    "tag": {
+     "id": "jurisic",
+     "text": "Nikola Jurišić, captain"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Their Croatian captain, Nikola Jurišić, held out for over three weeks.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "jurisic",
+      "x": 0.35,
+      "pose": "aim",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cannon",
+      "x": 0.78,
+      "s": 0.45,
+      "flip": true
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then the sultan's top minister, Ibrahim Pasha, made an odd offer.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "ibrahim",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "ibrahim",
+     "text": "Ibrahim Pasha"
+    }
+   }
+  },
+  {
+   "who": "ibrahim",
+   "say": "Let us raise our flag on your walls, and we leave.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "ibrahim",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "jurisic",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "ibrahim"
+   }
+  },
+  {
+   "who": "jurisic",
+   "say": "So we surrender, but keep the castle?",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "ibrahim",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "jurisic",
+      "x": 0.65,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "jurisic"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Accounts differ, but in the famous version, a token flag went up and the army left. Suleiman never reached Vienna that year.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "suleiman",
+      "x": 0.45,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "suleiman",
+     "text": "Suleiman the Magnificent"
+    },
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jurisic",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "They 'surrendered' to a giant army... and kept their castle.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ottomanempire #koszeg #hungary #historytok",
+ "thumbnail": {
+  "text": "SURRENDER IN NAME ONLY",
+  "sub": "Kőszeg · 1532"
+ },
+ "youtube_title": "The Castle That Surrendered and Kept Everything #shorts",
+ "tags": [
+  "siege of koszeg",
+  "siege of guns",
+  "nikola jurisic",
+  "suleiman the magnificent",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Siege_of_K%C5%91szeg",
+  "https://en.wikipedia.org/wiki/Nikola_Juri%C5%A1i%C4%87",
+  "https://www.hungarianottomanwars.com/kingdom-of-hungary/koszeg/"
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "2027w07-s28",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "Britain Banned a Fabric Because People Loved It",
+ "hook": "BRITAIN BANNED A FABRIC",
+ "topic": "Calico Acts",
+ "music": "playful",
+ "cast": {
+  "weaver": {
+   "preset": "worker",
+   "hat": "cap",
+   "stubble": true,
+   "name": "English weaver"
+  },
+  "lady": {
+   "preset": "peasantW",
+   "outfit": "dress",
+   "color": "#E05A8A",
+   "color2": "#F4D04A",
+   "hat": "bonnet",
+   "name": "Londoner in calico"
+  },
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  },
+  "local": {
+   "preset": "merchant",
+   "hat": "turban",
+   "hatColor": "#E0A030",
+   "skin": "brown",
+   "beard": "full",
+   "name": "Indian trader"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "weaver": "am_puck",
+  "lady": "af_bella",
+  "local": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1721, Britain banned people from wearing a fabric: calico.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.45,
+      "mood": "shock",
+      "pose": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.8,
+      "s": 0.45,
+      "text": "NO CALICO"
+     }
+    ],
+    "place": "London · 1721",
+    "stickers": [
+     {
+      "text": "1721",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Calico was cotton cloth from India: cheap, light, and printed with bright patterns.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "local",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "CALICO"
+     }
+    ],
+    "place": "India · 1700s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The British East India Company shipped in millions of yards of it every year.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.35,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "crate",
+      "x": 0.55,
+      "s": 0.35,
+      "label": "CLOTH"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Shoppers loved it. British wool and silk weavers did not.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "weaver",
+      "x": 0.3,
+      "mood": "angry"
+     },
+     {
+      "id": "lady",
+      "x": 0.7,
+      "mood": "happy",
+      "pose": "hips"
+     }
+    ]
+   }
+  },
+  {
+   "who": "weaver",
+   "say": "Nobody buys my wool anymore!"
+  },
+  {
+   "who": "lady",
+   "say": "Sorry, have you seen these flowers?",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1719 the weavers protested in the streets. Two years later, Parliament banned wearing most calico.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "weaver",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "CALICO ACT 1721"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It didn't really work. People still wanted it, and British printers started copying the designs.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.4,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "CALICO"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The ban was finally lifted in 1774. Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "weaver",
+      "x": 0.7,
+      "mood": "sad"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Indian cotton was so popular that Britain made wearing it illegal.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #calico #eastindiacompany #fashionhistory #historytok",
+ "youtube_title": "Britain Banned a Fabric Because People Loved It #shorts",
+ "tags": [
+  "calico acts",
+  "calico",
+  "chintz",
+  "east india company",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Calico_Acts",
+  "https://www.cambridge.org/core/journals/journal-of-british-studies/article/calico-madams-and-south-sea-cheats-global-trade-finance-and-popular-protest-in-early-hanoverian-england/A42541469AC2D07D56DB379D6B34EFAA",
+  "https://pseudoerasmus.com/2017/01/05/ca/",
+  "https://en.wikipedia.org/wiki/East_India_Company"
+ ]
+}

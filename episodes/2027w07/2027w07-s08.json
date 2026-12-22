@@ -1,0 +1,302 @@
+{
+ "id": "2027w07-s08",
+ "format": "short",
+ "date": "2027-02-15",
+ "slot": "09:00",
+ "title": "Twice a Year, a Shadow Snake Slides Down This Pyramid",
+ "hook": "A SNAKE MADE OF SHADOW",
+ "topic": "Chichén Itzá",
+ "youtube_title": "Twice a Year, a Shadow Snake Slides Down This Pyramid #shorts",
+ "music": "playful",
+ "tags": [
+  "chichen itza",
+  "el castillo",
+  "equinox",
+  "kukulkan",
+  "history shorts"
+ ],
+ "cast": {
+  "priest": {
+   "outfit": "robe",
+   "color": "#6A3E8E",
+   "color2": "#2F8A6A",
+   "hat": "bandana",
+   "hatColor": "#2F8A6A",
+   "skin": "tan",
+   "hair": "long",
+   "hairColor": "#1E1612"
+  },
+  "mayawoman": {
+   "outfit": "dress",
+   "color": "#C83A6A",
+   "color2": "#2F6FC2",
+   "skin": "brown",
+   "hair": "long",
+   "hairColor": "#1E1612"
+  },
+  "host": {
+   "preset": "host"
+  }
+ },
+ "voices": {
+  "host": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Twice a year, a giant snake made of shadow slides down a pyramid in Mexico.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.25,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.62,
+      "s": 1.0
+     }
+    ],
+    "place": "Chichén Itzá, Mexico · equinox",
+    "stickers": [
+     {
+      "text": "SHADOW SNAKE",
+      "at": 1.5,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's El Castillo, in the Maya city of Chichén Itzá, about a thousand years old.",
+   "show": {
+    "k": "map",
+    "lon": -88.8,
+    "lat": 20.3,
+    "z0": 2.2,
+    "z1": 2.5,
+    "date": "about 1000 AD",
+    "labels": [
+     [
+      "Chichén Itzá",
+      -88.57,
+      20.68,
+      0
+     ],
+     [
+      "YUCATÁN",
+      -89.2,
+      19.6,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It honors Kukulkan, a feathered serpent god, with snake heads at the bottom of its stairs.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "priest",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.62,
+      "s": 0.4,
+      "label": "Serpent head"
+     },
+     {
+      "k": "pyramid",
+      "x": 0.88,
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At the spring and fall equinoxes, the afternoon sun hits the stairs' edges.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "priest",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.65,
+      "s": 0.9
+     }
+    ],
+    "stickers": [
+     {
+      "text": "EQUINOX",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Triangles of light line up, like a serpent wiggling down to its stone head.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "priest",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.65,
+      "s": 0.8
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "host",
+   "say": "Wait. Is the pyramid moving?",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.75,
+      "s": 0.7
+     }
+    ],
+    "cam": "close",
+    "place": "Chichén Itzá · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Most experts think the builders planned it. A few say it could be a lucky accident.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "priest",
+      "x": 0.35,
+      "pose": "think",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.7,
+      "s": 0.4,
+      "text": "PLANNED?"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Either way, thousands of people come to watch every year.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     {
+      "id": "mayawoman",
+      "x": 0.55,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.85,
+      "s": 0.6
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THOUSANDS",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more ancient tricks.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "priest",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "host",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Twice a year, a snake made of shadow crawls down this pyramid.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #chichenitza #maya #equinox #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+  "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+  "https://www.thecollector.com/inside-el-castillo-chichen-itza-pyramid-shadow-serpent/",
+  "https://mexiconewsdaily.com/culture/more-than-7000-ignore-clouds-to-gather-at-chichen-itza-for-equinox/",
+  "https://en.wikipedia.org/wiki/Chichen_Itza"
+ ]
+}

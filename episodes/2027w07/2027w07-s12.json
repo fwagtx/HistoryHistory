@@ -1,0 +1,283 @@
+{
+ "id": "2027w07-s12",
+ "format": "short",
+ "date": "2027-02-15",
+ "slot": "09:00",
+ "title": "The Maya Never Disappeared. Millions Live Today",
+ "hook": "THE MAYA NEVER VANISHED",
+ "topic": "Maya people today",
+ "youtube_title": "The Maya Never Disappeared. Millions Live Today #shorts",
+ "music": "playful",
+ "tags": [
+  "maya people",
+  "mayan languages",
+  "guatemala",
+  "maya",
+  "history shorts"
+ ],
+ "cast": {
+  "pakal": {
+   "outfit": "robe",
+   "color": "#2F8A6A",
+   "color2": "#E8C25A",
+   "hat": "bandana",
+   "hatColor": "#2F8A6A",
+   "skin": "tan",
+   "hair": "long",
+   "hairColor": "#1E1612",
+   "name": "K'inich Janaab Pakal"
+  },
+  "farmer": {
+   "outfit": "tunic",
+   "color": "#E8DCC0",
+   "skin": "brown",
+   "hair": "short",
+   "hairColor": "#1E1612"
+  },
+  "farmerw": {
+   "outfit": "dress",
+   "color": "#F2EEE4",
+   "color2": "#C83A3A",
+   "skin": "brown",
+   "hair": "bun",
+   "hairColor": "#1E1612"
+  },
+  "mayawoman": {
+   "outfit": "dress",
+   "color": "#C83A6A",
+   "color2": "#2F6FC2",
+   "skin": "brown",
+   "hair": "long",
+   "hairColor": "#1E1612"
+  },
+  "kid": {
+   "preset": "child",
+   "skin": "brown",
+   "hairColor": "#1E1612",
+   "color": "#2F8A6A"
+  }
+ },
+ "voices": {
+  "mayawoman": "af_bella"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "People love to say the Maya vanished. But millions of Maya people are alive right now.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "mayawoman",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "place": "Guatemala · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The ancient Maya built pyramid cities in Mexico and Central America more than a thousand years ago.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "pakal",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.7,
+      "s": 0.8
+     }
+    ],
+    "place": "Maya lands · about 700 AD"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 800s, many big southern cities were abandoned, so people later assumed the Maya disappeared.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But the people didn't vanish. They moved, and kept farming, trading and building new cities.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "walk",
+      "mood": "happy"
+     },
+     {
+      "id": "farmerw",
+      "x": 0.6,
+      "pose": "walk",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today, more than six million people speak Mayan languages.",
+   "show": {
+    "k": "card",
+    "label": "Mayan language speakers today",
+    "big": "6,000,000+",
+    "sub": "Around 30 Mayan languages"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Most live in Guatemala and Mexico, plus Belize and Honduras. Yucatec Maya alone has hundreds of thousands of speakers.",
+   "show": {
+    "k": "map",
+    "lon": -90.0,
+    "lat": 17.5,
+    "z0": 1.8,
+    "z1": 2.1,
+    "date": "today",
+    "labels": [
+     [
+      "GUATEMALA",
+      -90.4,
+      15.4,
+      0
+     ],
+     [
+      "YUCATÁN",
+      -89.0,
+      20.3,
+      0
+     ],
+     [
+      "BELIZE",
+      -88.6,
+      17.3,
+      0
+     ]
+    ],
+    "areas": [
+     [
+      -90.5,
+      15.5,
+      1.6,
+      "rgba(47,138,106,0.3)"
+     ],
+     [
+      -89.2,
+      20.0,
+      1.6,
+      "rgba(47,138,106,0.3)"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "mayawoman",
+   "say": "Vanished? I'm right here. So is my grandma.",
+   "show": {
+    "k": "scene",
+    "bg": "volcano",
+    "cast": [
+     {
+      "id": "mayawoman",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "kid",
+      "x": 0.62,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Maya story never ended. Follow for more history that's still alive.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "mayawoman",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "kid",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Millions of Maya people are alive today. They never vanished.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maya #guatemala #indigenous #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maya_peoples",
+  "https://en.wikipedia.org/wiki/Mayan_languages",
+  "https://en.wikipedia.org/wiki/Yucatec_Maya_language",
+  "https://www.nationalgeographic.com/history/article/maya-civilization-rural-collapse-controversy",
+  "https://www.refworld.org/reference/countryrep/mrgi/2018/en/119723"
+ ]
+}

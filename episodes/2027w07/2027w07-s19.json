@@ -1,0 +1,307 @@
+{
+ "id": "2027w07-s19",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "He Went to World War Two With a Sword and Bagpipes",
+ "hook": "SWORD, BOW, BAGPIPES",
+ "topic": "Mad Jack Churchill",
+ "music": "tense",
+ "cast": {
+  "jack": {
+   "preset": "brit40",
+   "hat": "beret",
+   "hatColor": "#2F4A2A",
+   "stache": "brush",
+   "hairColor": "#3A2A1E",
+   "hold": "sword",
+   "name": "Jack Churchill"
+  },
+  "corporal": {
+   "preset": "brit40",
+   "name": "British corporal"
+  }
+ },
+ "voices": {
+  "jack": "bm_george",
+  "corporal": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One British officer fought in World War Two with a sword, a longbow and bagpipes.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "bow"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.8,
+      "s": 0.4,
+      "label": "BAGPIPES"
+     },
+     {
+      "k": "tent",
+      "x": 0.15,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "SWORD",
+      "at": 0.6,
+      "color": "#2F6FC2"
+     },
+     {
+      "text": "LONGBOW",
+      "at": 1.3,
+      "color": "#1F8A4A"
+     },
+     {
+      "text": "BAGPIPES",
+      "at": 2.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His name was Jack Churchill, a British commando. No relation to Winston.",
+   "show": {
+    "k": "flag",
+    "flag": "uk",
+    "label": "BRITAIN",
+    "sub": "World War Two",
+    "bg": "camp"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Before the war, he shot arrows for Britain at the world archery championships.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.4,
+      "pose": "aim",
+      "mood": "happy",
+      "hold": "bow"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.82,
+      "s": 0.5
+     }
+    ],
+    "place": "Britain · 1939",
+    "tag": {
+     "id": "jack",
+     "text": "Jack Churchill"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In France in 1940, the story goes, he shot a German soldier with an arrow.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.35,
+      "pose": "aim",
+      "mood": "smug",
+      "hold": "bow"
+     }
+    ],
+    "objects": [
+     {
+      "k": "truck",
+      "x": 0.75,
+      "s": 0.45,
+      "flip": true
+     }
+    ],
+    "place": "France · May 1940",
+    "stickers": [
+     {
+      "text": "LEGEND?",
+      "at": 1.4,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It's called the war's only longbow kill, but nobody can fully prove it."
+  },
+  {
+   "who": "N",
+   "say": "In 1941 he played the bagpipes as his commandos landed in Norway.",
+   "show": {
+    "k": "map",
+    "lon": 8.0,
+    "lat": 60.5,
+    "z0": 2.2,
+    "z1": 2.8,
+    "date": "December 27, 1941",
+    "labels": [
+     [
+      "VÅGSØY",
+      5.1,
+      61.93,
+      0
+     ],
+     [
+      "NORWAY",
+      9.5,
+      61.5,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -2.0,
+      57.0
+     ],
+     [
+      2.0,
+      60.0
+     ],
+     [
+      5.1,
+      61.93
+     ]
+    ]
+   }
+  },
+  {
+   "who": "corporal",
+   "say": "Sir, are you bringing a gun at all?",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "corporal",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "jack",
+      "x": 0.65,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "sword"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "corporal"
+   }
+  },
+  {
+   "who": "jack",
+   "say": "Sword, check. Longbow, check. Bagpipes, check. I'm ready.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "corporal",
+      "x": 0.35,
+      "pose": "facepalm",
+      "mood": "shock"
+     },
+     {
+      "id": "jack",
+      "x": 0.65,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "bow"
+     }
+    ],
+    "cam": "close",
+    "focus": "jack"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He won two medals for bravery, and he kept the sword.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "medal"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.5,
+      "flag": "uk"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "jack",
+      "x": 0.45,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He fought World War Two with a sword, a longbow and bagpipes.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ww2 #madjackchurchill #weirdhistory #historytok",
+ "youtube_title": "He Went to World War Two With a Sword and Bagpipes #shorts",
+ "tags": [
+  "jack churchill",
+  "mad jack churchill",
+  "longbow",
+  "bagpipes",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jack_Churchill",
+  "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Fighting-Jack_Churchill/",
+  "https://www.historynet.com/the-daring-exploits-of-mad-jack-churchill.htm",
+  "https://en.wikipedia.org/wiki/Operation_Archery"
+ ]
+}

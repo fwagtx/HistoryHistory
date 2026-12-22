@@ -1,0 +1,249 @@
+{
+ "id": "2027w07-s31",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "The Boston Tea Party's Tea Belonged to a Company",
+ "hook": "WHOSE TEA WAS IT?",
+ "topic": "Boston Tea Party",
+ "music": "playful",
+ "cast": {
+  "colonist": {
+   "preset": "pioneer",
+   "hat": "tricorn",
+   "hatColor": "#3A2A1A",
+   "outfit": "coat",
+   "color": "#6A4A2A",
+   "name": "Boston protester"
+  },
+  "director": {
+   "preset": "businessman",
+   "hat": "tricorn",
+   "hatColor": "#1E1E22",
+   "outfit": "coat",
+   "color": "#2A2A4A",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Company director"
+  }
+ },
+ "voices": {
+  "director": "bm_lewis",
+  "colonist": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The tea dumped in the Boston Tea Party belonged to a company.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "colonist",
+      "x": 0.35,
+      "mood": "angry",
+      "pose": "fist"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.6,
+      "s": 0.4,
+      "label": "TEA"
+     },
+     {
+      "k": "sailship",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "place": "Boston · December 1773"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was the British East India Company, sitting on a huge pile of unsold tea.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.2,
+      "s": 0.4,
+      "label": "TEA"
+     },
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "TEA"
+     },
+     {
+      "k": "crate",
+      "x": 0.85,
+      "s": 0.35,
+      "label": "TEA"
+     }
+    ],
+    "place": "London · 1773"
+   }
+  },
+  {
+   "who": "N",
+   "say": "To help the struggling Company, Parliament passed the Tea Act. It could now ship tea straight to the colonies.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.35,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "TEA ACT 1773"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But the tea still carried a British tax the colonists never voted for."
+  },
+  {
+   "who": "colonist",
+   "say": "Cheaper tea, with a tax we never agreed to? No thanks.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "colonist",
+      "x": 0.5,
+      "mood": "angry",
+      "pose": "cross"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On December sixteenth, protesters dumped three hundred forty-two chests into Boston Harbor.",
+   "show": {
+    "k": "map",
+    "lon": -71.0,
+    "lat": 42.0,
+    "z0": 1.8,
+    "z1": 2.2,
+    "date": "1773",
+    "labels": [
+     [
+      "Boston",
+      -71.06,
+      42.36,
+      14
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then the Company wrote to the British government, asking to be paid for its lost tea.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "director",
+      "x": 0.4,
+      "hold": "letter",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Instead, Britain shut Boston's port, and the road to revolution got shorter.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "colonist",
+      "x": 0.4,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "colonist",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "director",
+      "x": 0.7,
+      "mood": "sad"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The Boston Tea Party dumped a company's tea. The company wanted it paid back.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #bostonteaparty #eastindiacompany #americanhistory #historytok",
+ "youtube_title": "The Boston Tea Party's Tea Belonged to a Company #shorts",
+ "tags": [
+  "boston tea party",
+  "tea act",
+  "east india company",
+  "1773",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.masshist.org/revolution/teaparty.php",
+  "https://www.nationalarchives.gov.uk/explore-the-collection/stories/request-for-compensation-for-the-boston-tea-party/",
+  "https://www.battlefields.org/learn/articles/boston-tea-party",
+  "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+ ],
+ "thumbnail": {
+  "text": "A COMPANY OWNED THAT TEA"
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "id": "2027w07-s13",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "21 Soldiers vs Thousands at Saragarhi",
+ "hook": "21 AGAINST THOUSANDS",
+ "topic": "Battle of Saragarhi",
+ "music": "tense",
+ "cast": {
+  "ishar": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "beard": "full",
+   "outfit": "uniform",
+   "color": "#B8A070",
+   "hat": "turban",
+   "hatColor": "#C8B080",
+   "hold": "rifle",
+   "name": "Havildar Ishar Singh"
+  },
+  "gurmukh": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1A1410",
+   "beard": "full",
+   "outfit": "uniform",
+   "color": "#B8A070",
+   "hat": "turban",
+   "hatColor": "#C8B080",
+   "name": "Sepoy Gurmukh Singh"
+  },
+  "haughton": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A5A48",
+   "stache": "walrus",
+   "outfit": "uniform",
+   "color": "#B8A070",
+   "hat": "cap",
+   "hatColor": "#B8A070",
+   "hold": "binoculars",
+   "name": "Lt. Col. John Haughton"
+  }
+ },
+ "voices": {
+  "ishar": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1897, twenty-one soldiers refused to leave their post, even with thousands of attackers outside.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "ishar",
+      "x": 0.35,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "21",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The post was Saragarhi, on a mountain ridge in British India. Today that's Pakistan.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "rock",
+      "x": 0.2,
+      "s": 0.4
+     }
+    ],
+    "place": "Saragarhi, British India · September 12, 1897"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Its job was flashing mirror signals between two bigger forts.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "gurmukh",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ],
+    "tag": {
+     "id": "gurmukh",
+     "text": "Gurmukh Singh, signaller"
+    },
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Inside were twenty-one Sikh soldiers, led by Havildar Ishar Singh, a sergeant.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "ishar",
+      "x": 0.35,
+      "pose": "salute",
+      "mood": "neutral"
+     },
+     {
+      "id": "gurmukh",
+      "x": 0.65,
+      "pose": "salute",
+      "mood": "neutral"
+     }
+    ],
+    "tag": {
+     "id": "ishar",
+     "text": "Havildar Ishar Singh"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then thousands of tribesmen surrounded them. Most accounts say about ten thousand.",
+   "show": {
+    "k": "card",
+    "label": "Defenders at Saragarhi",
+    "big": "21",
+    "sub": "vs thousands (often given as 10,000)",
+    "cast": [
+     {
+      "id": "ishar",
+      "x": 0.8,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "ishar",
+   "say": "We stay. Tell the fort we're not leaving.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "ishar",
+      "x": 0.4,
+      "pose": "fist",
+      "mood": "angry",
+      "hold": "rifle"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "cam": "close",
+    "focus": "ishar",
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They held out for hours. None of them survived, but the delay helped save the nearby forts.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "haughton",
+      "x": 0.4,
+      "pose": "salute",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.75,
+      "s": 0.45,
+      "flag": "uk"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Sikh soldiers still remember September 12th as Saragarhi Day. Follow for more history's bravest moments.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "ishar",
+      "x": 0.35,
+      "pose": "salute",
+      "mood": "neutral"
+     },
+     {
+      "id": "gurmukh",
+      "x": 0.65,
+      "pose": "salute",
+      "mood": "neutral"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "21 soldiers. Thousands of attackers. They didn't leave.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #saragarhi #sikhhistory #militaryhistory #historytok",
+ "youtube_title": "21 Soldiers vs Thousands at Saragarhi #shorts",
+ "tags": [
+  "battle of saragarhi",
+  "36th sikhs",
+  "ishar singh",
+  "last stand",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Saragarhi",
+  "https://www.historynet.com/when-21-sikh-soldiers-fought-the-odds-against-10000-pashtun-warriors/",
+  "https://www.tribuneindia.com/news/exam-mentor/the-battle-of-saragarhi-1897-a-saga-of-valour",
+  "https://www.sbs.com.au/language/english/audio/battle-of-saragarhi-how-official-military-records-remember-the-gulistan-bahadurs"
+ ]
+}

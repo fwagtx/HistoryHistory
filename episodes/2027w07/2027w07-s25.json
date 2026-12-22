@@ -1,0 +1,228 @@
+{
+ "id": "2027w07-s25",
+ "format": "short",
+ "date": "2027-02-19",
+ "slot": "09:00",
+ "title": "The British East India Company Was Born on New Year's Eve",
+ "hook": "BORN ON NEW YEAR'S EVE",
+ "topic": "British East India Company",
+ "music": "playful",
+ "cast": {
+  "eliz": {
+   "preset": "elizabeth1",
+   "name": "Queen Elizabeth I"
+  },
+  "merchant": {
+   "preset": "merchant",
+   "hat": "capotain",
+   "beard": "goatee",
+   "name": "London merchant"
+  },
+  "lancaster": {
+   "preset": "captain",
+   "beard": "full",
+   "hat": "capotain",
+   "name": "James Lancaster"
+  }
+ },
+ "voices": {
+  "eliz": "bf_emma",
+  "merchant": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The company that would one day rule much of India was born on New Year's Eve.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.4,
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "ROYAL CHARTER"
+     }
+    ],
+    "place": "London · 31 December 1600",
+    "stickers": [
+     {
+      "text": "31 DEC 1600",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "On December thirty-first, 1600, Queen Elizabeth the First signed a royal charter, an official permission from the crown.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "tag": {
+     "id": "eliz",
+     "text": "Queen Elizabeth I"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It went to over two hundred London investors, mostly merchants.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "merchant",
+      "x": 0.3,
+      "mood": "happy"
+     },
+     {
+      "id": "merchant",
+      "x": 0.6,
+      "mood": "happy",
+      "s": 0.9
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "merchant",
+   "say": "We'd like to trade with Asia, please. Just us.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "merchant",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "eliz",
+   "say": "Fine. Fifteen years. Don't waste them.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "point"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "For fifteen years, only they could trade between England and Asia.",
+   "show": {
+    "k": "card",
+    "label": "The deal",
+    "big": "15 YEARS",
+    "sub": "only this company could trade from England to Asia"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Their first fleet sailed in 1601 and came home loaded with pepper.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "lancaster",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.72,
+      "s": 0.5
+     },
+     {
+      "k": "barrel",
+      "x": 0.5,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "lancaster",
+     "text": "James Lancaster, captain"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "This was the British East India Company. Within two centuries, it ruled much of India."
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "merchant",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A company that later ruled much of India started on New Year's Eve.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #eastindiacompany #elizabethi #moneyhistory #historytok",
+ "youtube_title": "The British East India Company Was Born on New Year's Eve #shorts",
+ "tags": [
+  "east india company",
+  "elizabeth i",
+  "royal charter",
+  "1600",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/East_India_Company",
+  "https://www.history.com/this-day-in-history/december-31/charter-granted-to-the-east-india-company",
+  "https://www.worldhistory.org/East_India_Company/",
+  "https://en.wikipedia.org/wiki/1601_East_India_Company_Voyage"
+ ]
+}

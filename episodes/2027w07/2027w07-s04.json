@@ -1,0 +1,295 @@
+{
+ "id": "2027w07-s04",
+ "format": "short",
+ "date": "2027-02-15",
+ "slot": "09:00",
+ "title": "The Maya Turned Cortés's Horse Into a God",
+ "hook": "THEY WORSHIPPED HIS HORSE",
+ "topic": "Cortés's horse",
+ "youtube_title": "The Maya Turned Cortés's Horse Into a God #shorts",
+ "music": "playful",
+ "tags": [
+  "hernan cortes",
+  "morzillo",
+  "itza maya",
+  "maya",
+  "history shorts"
+ ],
+ "cast": {
+  "kanek": {
+   "outfit": "robe",
+   "color": "#6A3E8E",
+   "color2": "#E8C25A",
+   "hat": "bandana",
+   "hatColor": "#E8C25A",
+   "skin": "tan",
+   "hair": "long",
+   "hairColor": "#1E1612",
+   "name": "Aj Kan Ek'"
+  },
+  "cortes": {
+   "preset": "conquistador",
+   "beard": "full",
+   "hairColor": "#2A1A10",
+   "name": "Hernán Cortés"
+  },
+  "friar": {
+   "preset": "monk",
+   "skin": "light"
+  },
+  "horse": {
+   "animal": "horse",
+   "color": "#2A2522"
+  }
+ },
+ "voices": {
+  "cortes": "bm_lewis",
+  "kanek": "am_fenrir"
+ },
+ "thumbnail": {
+  "text": "THE MAYA MADE A HORSE A GOD"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A Maya kingdom turned a Spanish horse into a god of thunder.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.68,
+      "s": 0.55,
+      "label": "Thunder horse"
+     },
+     {
+      "k": "fire",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ],
+    "place": "Lake Petén Itzá, Guatemala · 1525",
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1525, Hernán Cortés, conqueror of the Aztecs, marched through Guatemala's jungle.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "cortes",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "neutral"
+     },
+     {
+      "id": "horse",
+      "x": 0.65
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.9,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "cortes",
+     "text": "Hernán Cortés, conqueror of the Aztecs"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "His black horse, Morzillo, hurt its foot on a splinter and couldn't go on.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "horse",
+      "x": 0.45,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "OUCH",
+      "at": 1.0,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "cortes",
+   "say": "Look after my horse. I'll come back for him.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "cortes",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "neutral"
+     },
+     {
+      "id": "kanek",
+      "x": 0.7,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "pyramid",
+      "x": 0.95,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "kanek",
+   "say": "Sure. Quick question: what does a horse eat?"
+  },
+  {
+   "who": "N",
+   "say": "The Itza had never seen a horse. They decorated it with flowers and fed it meat. It died.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "sad"
+     },
+     {
+      "id": "horse",
+      "x": 0.7,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.92,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So they carved a stone statue and worshipped it as a thunder god, maybe because of Spanish guns.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.72,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THUNDER GOD",
+      "at": 1.5,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1618, Spanish friars found the statue. One tried to smash it, and nearly got attacked.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "friar",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "kanek",
+      "x": 0.65,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.9,
+      "s": 0.4
+     }
+    ],
+    "place": "Nojpetén · 1618"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more unbelievable history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "kanek",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "horse",
+      "x": 0.7
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Cortés left his horse with the Maya. They made it a god.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #maya #cortes #horses #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Morzillo",
+  "https://www.mesoweb.com/maler/conquistador.html",
+  "https://en.wikipedia.org/wiki/Peten_Itza_kingdom",
+  "https://tarnmoor.com/tag/horse/"
+ ]
+}

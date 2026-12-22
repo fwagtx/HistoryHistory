@@ -1,0 +1,313 @@
+{
+ "id": "2027w07-s22",
+ "format": "short",
+ "date": "2027-02-17",
+ "slot": "09:00",
+ "title": "A 16-Year-Old Leper King Beat Saladin",
+ "hook": "THE TEENAGE LEPER KING",
+ "topic": "Baldwin IV",
+ "music": "tense",
+ "cast": {
+  "baldwin": {
+   "preset": "king",
+   "outfit": "crusader",
+   "hairColor": "#C8A060",
+   "hold": "sword",
+   "name": "King Baldwin IV"
+  },
+  "templar": {
+   "preset": "crusader",
+   "name": "Knight Templar"
+  },
+  "saladin": {
+   "preset": "saracen",
+   "hat": "turban",
+   "hatColor": "#F2EEE6",
+   "beard": "full",
+   "hairColor": "#2A1E16",
+   "name": "Saladin"
+  },
+  "camel": {
+   "animal": "camel",
+   "mood": "shock"
+  }
+ },
+ "voices": {},
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1177, a sixteen-year-old king with leprosy beat one of history's greatest generals.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "baldwin",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "templar",
+      "x": 0.65,
+      "pose": "run",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.9,
+      "s": 0.45,
+      "color": "#F2EEE6"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "AGE 16",
+      "at": 1.2,
+      "color": "#2F6FC2"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was Baldwin the Fourth, king of Jerusalem, a kingdom founded by Crusaders.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "baldwin",
+      "x": 0.4,
+      "pose": "stand",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "place": "Jerusalem · 1177",
+    "tag": {
+     "id": "baldwin",
+     "text": "King Baldwin IV"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Leprosy is a disease that slowly damages the body. His was getting worse.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "baldwin",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.8,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Saladin, the sultan of Egypt and Syria, invaded with a much bigger army.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "saladin",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "saladin",
+     "text": "Saladin"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He thought Baldwin was trapped, so he let his men spread out to raid the countryside.",
+   "show": {
+    "k": "map",
+    "lon": 34.6,
+    "lat": 31.6,
+    "z0": 3.0,
+    "z1": 3.6,
+    "date": "1177",
+    "labels": [
+     [
+      "JERUSALEM",
+      35.21,
+      31.77,
+      0
+     ],
+     [
+      "RAMLA",
+      34.87,
+      31.93,
+      0
+     ],
+     [
+      "ASCALON",
+      34.55,
+      31.67,
+      -1
+     ]
+    ],
+    "route": [
+     [
+      34.55,
+      31.67
+     ],
+     [
+      34.65,
+      31.8
+     ],
+     [
+      34.87,
+      31.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Big mistake. Baldwin caught them near a hill called Montgisard with a few hundred knights.",
+   "show": {
+    "k": "card",
+    "label": "Knights with Baldwin, says William of Tyre",
+    "big": "375",
+    "sub": "plus about 80 Templars and some foot soldiers",
+    "cast": [
+     {
+      "id": "baldwin",
+      "x": 0.8,
+      "mood": "happy",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The surprise charge broke Saladin's army. One chronicle says Saladin escaped on a racing camel.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "saladin",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     },
+     {
+      "id": "camel",
+      "x": 0.65,
+      "pose": "run",
+      "mood": "shock"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "RACING CAMEL",
+      "at": 1.4,
+      "color": "#B8502A"
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Not bad for a sick teenager.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "baldwin",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.15,
+      "s": 0.45,
+      "color": "#F2EEE6"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "baldwin",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "saladin",
+      "x": 0.65,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A 16-year-old king with leprosy vs Saladin. Guess who won.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #crusades #baldwiniv #saladin #historytok",
+ "thumbnail": {
+  "text": "16-YEAR-OLD KING BEATS SALADIN",
+  "sub": "Montgisard · 1177"
+ },
+ "youtube_title": "A 16-Year-Old Leper King Beat Saladin #shorts",
+ "tags": [
+  "baldwin iv",
+  "leper king",
+  "battle of montgisard",
+  "saladin",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Montgisard",
+  "https://en.wikipedia.org/wiki/Baldwin_IV_of_Jerusalem",
+  "https://www.thecollector.com/battle-montgisard-baldwin-iv-victory-saladin/",
+  "https://www.medievalists.net/2026/01/templars-saladin-mont-gisard/"
+ ]
+}
