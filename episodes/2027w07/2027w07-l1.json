@@ -257,6 +257,10 @@
   "horse": {
    "animal": "horse",
    "color": "#2A2522"
+  },
+  "stonehorse": {
+   "animal": "horse",
+   "color": "#B8B2A4"
   }
  },
  "voices": {
@@ -364,12 +368,14 @@
      {
       "k": "pyramid",
       "x": 0.72,
-      "s": 0.7
+      "s": 0.7,
+      "style": "maya"
      },
      {
-      "k": "house",
+      "k": "tent",
       "x": 0.92,
-      "s": 0.4
+      "s": 0.4,
+      "color": "#C8A25A"
      }
     ],
     "tag": {
@@ -390,7 +396,7 @@
    "say": "Spain has been knocking for over a hundred and seventy years. We keep not answering.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "kanek",
@@ -403,13 +409,6 @@
       "x": 0.7,
       "pose": "point",
       "mood": "angry"
-     }
-    ],
-    "objects": [
-     {
-      "k": "pyramid",
-      "x": 0.08,
-      "s": 0.4
      }
     ],
     "cam": "close"
@@ -472,7 +471,7 @@
   },
   {
    "who": "N",
-   "say": "This is Maya country: southern Mexico, Guatemala, Belize and a bit of Honduras. Let's rewind about four thousand years.",
+   "say": "This is Maya country: southern Mexico, Guatemala, Belize and bits of Honduras and El Salvador. Let's rewind about four thousand years.",
    "show": {
     "k": "map",
     "lon": -89.5,
@@ -552,9 +551,10 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "tent",
       "x": 0.8,
-      "s": 0.45
+      "s": 0.45,
+      "color": "#C8A25A"
      },
      {
       "k": "tree",
@@ -570,7 +570,7 @@
    "say": "Their superstar crop was corn, also called maize. In the Popol Vuh, a Maya holy book, the gods make the first people out of maize dough.",
    "show": {
     "k": "scene",
-    "bg": "wheat",
+    "bg": "field",
     "cast": [
      {
       "id": "farmer",
@@ -653,12 +653,14 @@
      {
       "k": "pyramid",
       "x": 0.55,
-      "s": 0.8
+      "s": 0.8,
+      "style": "maya"
      },
      {
       "k": "pyramid",
       "x": 0.85,
-      "s": 0.5
+      "s": 0.5,
+      "style": "maya"
      },
      {
       "k": "palm",
@@ -713,7 +715,8 @@
       "k": "pyramid",
       "x": 0.6,
       "s": 1.1,
-      "label": "La Danta"
+      "label": "La Danta",
+      "style": "maya"
      },
      {
       "k": "tree",
@@ -742,7 +745,8 @@
      {
       "k": "pyramid",
       "x": 0.75,
-      "s": 0.5
+      "s": 0.5,
+      "style": "maya"
      },
      {
       "k": "rock",
@@ -769,7 +773,7 @@
     "k": "chapter",
     "year": "250 AD",
     "title": "The Age of Kings",
-    "bg": "palace"
+    "bg": "throne"
    }
   },
   {
@@ -777,7 +781,7 @@
    "say": "From about 250 AD, the Classic Maya age begins. And here's the big thing: the Maya were never one empire.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "jungle",
     "cast": [
      {
       "id": "jasaw",
@@ -796,7 +800,8 @@
      {
       "k": "pyramid",
       "x": 0.5,
-      "s": 0.35
+      "s": 0.35,
+      "style": "maya"
      }
     ],
     "place": "Maya lowlands · 250 AD",
@@ -876,11 +881,6 @@
       "k": "throne",
       "x": 0.72,
       "s": 0.45
-     },
-     {
-      "k": "statue",
-      "x": 0.9,
-      "s": 0.4
      }
     ],
     "stickers": [
@@ -953,7 +953,8 @@
      {
       "k": "pyramid",
       "x": 0.8,
-      "s": 0.4
+      "s": 0.4,
+      "style": "maya"
      }
     ],
     "place": "Tikal · 695 AD",
@@ -1009,7 +1010,7 @@
    "say": "Those royal parties ran on chocolate. The Maya drank cacao as a bitter, frothy drink, poured from high up to make the foam.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "farmerw",
@@ -1047,7 +1048,7 @@
    "say": "These kings wrote everything down. The Maya had a full writing system, with hundreds of signs for words and sounds.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "field",
     "cast": [
      {
       "id": "scribe",
@@ -1130,7 +1131,8 @@
      {
       "k": "pyramid",
       "x": 0.75,
-      "s": 0.5
+      "s": 0.5,
+      "style": "maya"
      }
     ],
     "fx": [
@@ -1175,11 +1177,6 @@
       "k": "throne",
       "x": 0.4,
       "s": 0.45
-     },
-     {
-      "k": "crown",
-      "x": 0.75,
-      "s": 0.2
      }
     ],
     "place": "Palenque, Mexico · 615 AD",
@@ -1194,7 +1191,7 @@
    "say": "Day one as king. Do I still have a bedtime?",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "pakal",
@@ -1208,13 +1205,6 @@
       "x": 0.68,
       "pose": "hold",
       "mood": "smug"
-     }
-    ],
-    "objects": [
-     {
-      "k": "column",
-      "x": 0.08,
-      "s": 0.4
      }
     ],
     "cam": "close"
@@ -1242,12 +1232,14 @@
      {
       "k": "pyramid",
       "x": 0.65,
-      "s": 0.7
+      "s": 0.7,
+      "style": "maya"
      },
      {
-      "k": "house",
+      "k": "tent",
       "x": 0.9,
-      "s": 0.4
+      "s": 0.4,
+      "color": "#C8A25A"
      }
     ],
     "stickers": [
@@ -1277,7 +1269,8 @@
      {
       "k": "pyramid",
       "x": 0.65,
-      "s": 0.7
+      "s": 0.7,
+      "style": "maya"
      },
      {
       "k": "rock",
@@ -1318,7 +1311,8 @@
      {
       "k": "pyramid",
       "x": 0.95,
-      "s": 0.4
+      "s": 0.4,
+      "style": "maya"
      }
     ],
     "place": "Palenque · 1952",
@@ -1344,14 +1338,10 @@
     ],
     "objects": [
      {
-      "k": "chest",
-      "x": 0.65,
-      "s": 0.4
-     },
-     {
-      "k": "goldpile",
-      "x": 0.85,
-      "s": 0.3
+      "k": "rock",
+      "x": 0.68,
+      "s": 0.45,
+      "label": "Stone coffin"
      }
     ],
     "fx": [
@@ -1394,7 +1384,8 @@
      {
       "k": "pyramid",
       "x": 0.6,
-      "s": 0.7
+      "s": 0.7,
+      "style": "maya"
      },
      {
       "k": "tree",
@@ -1431,7 +1422,8 @@
      {
       "k": "pyramid",
       "x": 0.65,
-      "s": 0.6
+      "s": 0.6,
+      "style": "maya"
      },
      {
       "k": "tree",
@@ -1463,7 +1455,7 @@
     ],
     "objects": [
      {
-      "k": "statue",
+      "k": "rock",
       "x": 0.7,
       "s": 0.45,
       "label": "Last dated monument"
@@ -1665,7 +1657,8 @@
       "k": "pyramid",
       "x": 0.62,
       "s": 1.0,
-      "label": "El Castillo"
+      "label": "El Castillo",
+      "style": "maya"
      },
      {
       "k": "palm",
@@ -1694,10 +1687,11 @@
      {
       "k": "pyramid",
       "x": 0.65,
-      "s": 0.8
+      "s": 0.8,
+      "style": "maya"
      },
      {
-      "k": "statue",
+      "k": "rock",
       "x": 0.9,
       "s": 0.35,
       "label": "Serpent head"
@@ -1723,7 +1717,8 @@
      {
       "k": "pyramid",
       "x": 0.6,
-      "s": 1.0
+      "s": 1.0,
+      "style": "maya"
      }
     ],
     "stickers": [
@@ -1745,7 +1740,7 @@
    "say": "Most experts think the builders planned it. A few say it might be a lucky accident.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "priest",
@@ -1980,9 +1975,10 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "tent",
       "x": 0.85,
-      "s": 0.45
+      "s": 0.45,
+      "color": "#C8A25A"
      }
     ],
     "tag": {
@@ -2069,8 +2065,8 @@
    "say": "Conquering the Yucatán took the Spanish about twenty years of brutal fighting. In 1542 they founded Mérida, right on top of a Maya city.",
    "show": {
     "k": "map",
-    "lon": -86.0,
-    "lat": 21.0,
+    "lon": -89.0,
+    "lat": 19.8,
     "z0": 1.8,
     "z1": 2.1,
     "date": "1542",
@@ -2082,9 +2078,9 @@
       0
      ],
      [
-      "CUBA",
-      -79.5,
-      21.8,
+      "YUCATÁN",
+      -89.2,
+      19.6,
       0
      ]
     ],
@@ -2245,22 +2241,21 @@
    "say": "The Itza had never seen a horse. When it died, they made a statue of it and worshipped it as a god of thunder.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "kanek",
       "x": 0.3,
       "pose": "present",
       "mood": "happy"
+     },
+     {
+      "id": "stonehorse",
+      "x": 0.65,
+      "s": 0.9
      }
     ],
     "objects": [
-     {
-      "k": "statue",
-      "x": 0.65,
-      "s": 0.5,
-      "label": "Thunder horse"
-     },
      {
       "k": "fire",
       "x": 0.85,
@@ -2278,7 +2273,7 @@
   },
   {
    "who": "N",
-   "say": "Spanish friars who visited in 1618 were stunned to find a stone horse in the temple. One tried to smash it and nearly started a riot.",
+   "say": "Spanish friars who visited in 1618 were stunned to find a stone horse in the temple. One friar smashed it to pieces, and the furious Itza nearly killed them.",
    "show": {
     "k": "scene",
     "bg": "throne",
@@ -2294,13 +2289,11 @@
       "x": 0.65,
       "pose": "point",
       "mood": "angry"
-     }
-    ],
-    "objects": [
+     },
      {
-      "k": "statue",
+      "id": "stonehorse",
       "x": 0.88,
-      "s": 0.45
+      "s": 0.8
      }
     ],
     "place": "Nojpetén · 1618"
@@ -2492,7 +2485,7 @@
   },
   {
    "who": "N",
-   "say": "He cracked it without ever being allowed near a Maya ruin. Today experts can read most surviving Maya texts.",
+   "say": "He cracked it from a desk in the Soviet Union, and didn't get to visit Maya ruins until about 1990. Today experts can read most surviving Maya texts.",
    "show": {
     "k": "scene",
     "bg": "office",
@@ -2647,7 +2640,7 @@
   },
   {
    "who": "N",
-   "say": "So the Maya invented zero, mapped the sky, survived collapse and conquest, and four thousand years later, they're still here.",
+   "say": "So the Maya wrote zero, mapped the sky, survived collapse and conquest, and four thousand years later, they're still here.",
    "show": {
     "k": "scene",
     "bg": "jungle",
@@ -2669,7 +2662,8 @@
      {
       "k": "pyramid",
       "x": 0.75,
-      "s": 0.8
+      "s": 0.8,
+      "style": "maya"
      }
     ],
     "fx": [
@@ -2696,7 +2690,7 @@
       "mood": "happy"
      }
     ],
-    "next": "The Craziest Battles Won Against Impossible Odds"
+    "next": "The Craziest Battles Against Impossible Odds"
    }
   }
  ],

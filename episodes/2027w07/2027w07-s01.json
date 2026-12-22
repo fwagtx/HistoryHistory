@@ -3,10 +3,10 @@
  "format": "short",
  "date": "2027-02-15",
  "slot": "09:00",
- "title": "The Maya Invented Zero on Their Own",
- "hook": "THE MAYA INVENTED ZERO",
+ "title": "The Maya Used Zero Centuries Before Europe",
+ "hook": "MAYA MATH HAD ZERO",
  "topic": "Maya zero",
- "youtube_title": "The Maya Invented Zero on Their Own #shorts",
+ "youtube_title": "The Maya Used Zero Centuries Before Europe #shorts",
  "music": "playful",
  "tags": [
   "maya",
@@ -45,10 +45,10 @@
  "beats": [
   {
    "who": "N",
-   "say": "The Maya invented zero all on their own, an ocean away from everyone else.",
+   "say": "The Maya were writing zero centuries before Europe.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "scribe",
@@ -93,7 +93,8 @@
      {
       "k": "pyramid",
       "x": 0.65,
-      "s": 0.8
+      "s": 0.8,
+      "style": "maya"
      }
     ]
    }
@@ -130,7 +131,7 @@
   },
   {
    "who": "N",
-   "say": "They wrote numbers with dots and bars. A dot meant one, and a bar meant five.",
+   "say": "They wrote numbers with dots and bars: a dot for one, a bar for five.",
    "show": {
     "k": "scene",
     "bg": "throne",
@@ -154,10 +155,10 @@
   },
   {
    "who": "N",
-   "say": "But big numbers need a sign for nothing here. So they drew a shell.",
+   "say": "Big numbers need a sign for nothing. So they drew a shell.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "jungle",
     "cast": [
      {
       "id": "scribe",
@@ -192,7 +193,38 @@
   },
   {
    "who": "N",
-   "say": "Europe only picked up zero in the Middle Ages, from Indian and Arab math.",
+   "say": "Older peoples in Mexico may have invented it first. The Maya made it famous.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "scribe",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.7,
+      "s": 0.4,
+      "text": "WHO WAS FIRST?"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NEIGHBORS FIRST?",
+      "at": 1.5,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Europe got zero later, in the Middle Ages, from Indian and Arab math.",
    "show": {
     "k": "scene",
     "bg": "library",

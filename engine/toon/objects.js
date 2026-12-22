@@ -107,7 +107,17 @@ const OBJECTS = {
   sign(c, o, t) { line(c, seg(0, 0, 0, -300, 3), 12, DARKWOOD); hd(c, rect(-190, -420, 380, 150), { fill: '#C8A060', w: 5 }); c.save(); c.font = '56px "Permanent Marker", cursive'; c.fillStyle = '#262322'; c.textAlign = 'center'; c.textBaseline = 'middle'; let s = 56; while (c.measureText(o.text || '').width > 340 && s > 24) { s -= 4; c.font = `${s}px "Permanent Marker", cursive`; } c.fillText(o.text || '', 0, -345); c.restore(); },
   statue(c, o, t) { hd(c, rect(-100, -160, 200, 160), { fill: '#D8D2C4', w: 5 }); guy(c, 0, -160 - 297 * .9, .9, Object.assign({ color: '#E4DED0', color2: '#E4DED0', skin: 'light', hairColor: '#CFC8B8', outfit: 'toga', mood: 'neutral', eyes: 'dot' }, o.look || {}), 0); },
   column(c, o, t) { hd(c, rect(-60, -520, 120, 500), { fill: '#EDE6D6', w: 5 }); for (let i = -2; i <= 2; i++) line(c, seg(i * 20, -500, i * 20, -40, 3), 2.5, 'rgba(0,0,0,.18)'); hd(c, rect(-90, -560, 180, 44), { fill: '#EDE6D6', w: 5 }); hd(c, rect(-90, -30, 180, 30), { fill: '#EDE6D6', w: 5 }); },
-  pyramid(c, o, t) { hd(c, poly([[-520, 0], [0, -560], [520, 0]], 20), { fill: '#E3C27A', w: 6 }); for (let i = 1; i < 8; i++) line(c, seg(-520 + i * 65, -i * 70, 520 - i * 65, -i * 70, 8), 2.5, 'rgba(120,80,20,.3)'); },
+  pyramid(c, o, t) {
+    if (o.style === 'maya') { // stepped Mesoamerican temple: stone tiers, a central stair and a small temple on top
+      const N = 6, W = 520, H = 470, sh = H / N;
+      for (let i = 0; i < N; i++) { const w = W - i * (W - 150) / N; hd(c, rect(-w, -(i + 1) * sh, 2 * w, sh + 2), { fill: i % 2 ? '#C9BC9C' : '#BDB08E', w: 5 }); }
+      hd(c, poly([[-80, 0], [-62, -H], [62, -H], [80, 0]], 6), { fill: '#A99A78', w: 5 });
+      for (let y = -18; y > -H; y -= 26) line(c, seg(-72 - y * .035, y, 72 + y * .035, y, 3), 2.5, 'rgba(60,40,20,.35)');
+      hd(c, rect(-130, -H - 150, 260, 150), { fill: '#D8CCAA', w: 5 }); hd(c, rect(-150, -H - 185, 300, 40), { fill: '#C9BC9C', w: 5 });
+      hd(c, rect(-42, -H - 110, 84, 110), { fill: '#3A2A1A', w: 4 });
+      return;
+    }
+    hd(c, poly([[-520, 0], [0, -560], [520, 0]], 20), { fill: '#E3C27A', w: 6 }); for (let i = 1; i < 8; i++) line(c, seg(-520 + i * 65, -i * 70, 520 - i * 65, -i * 70, 8), 2.5, 'rgba(120,80,20,.3)'); },
   wall(c, o, t) { const w = o.w || 1200; hd(c, rect(-w / 2, -260, w, 260), { fill: o.color || '#B8A58A', w: 5 }); for (let x = -w / 2; x < w / 2; x += 120) hd(c, rect(x, -320, 70, 60), { fill: o.color || '#B8A58A', w: 4 }); for (let r = 0; r < 4; r++) for (let x = -w / 2 + (r % 2) * 50; x < w / 2; x += 100) line(c, seg(x, -r * 65, x, -r * 65 - 65, 2), 2.5, 'rgba(0,0,0,.2)'); },
   gate(c, o, t) { hd(c, rect(-300, -600, 160, 600), { fill: '#B8A58A', w: 5 }); hd(c, rect(140, -600, 160, 600), { fill: '#B8A58A', w: 5 }); hd(c, rect(-300, -680, 600, 110), { fill: '#A8957A', w: 5 }); hd(c, rect(-140, -560, 280, 560), { fill: WOOD, w: 5 }); },
   tree(c, o, t) { hd(c, rect(-30, -300, 60, 300), { fill: '#8A5A34', w: 5 }); [[0, -420, 170], [-110, -330, 110], [110, -330, 110]].forEach(([x, y, r]) => hd(c, ell(x, y + Math.sin(t + x) * 3, r, r * .85), { fill: o.color || '#4E9A3A', w: 5 })); },

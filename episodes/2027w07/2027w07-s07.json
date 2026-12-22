@@ -1,8 +1,8 @@
 {
  "id": "2027w07-s07",
  "format": "short",
- "date": "2027-02-15",
- "slot": "09:00",
+ "date": "2027-02-16",
+ "slot": "12:00",
  "title": "Maya Blue: The Paint That Lasted Over 1,000 Years",
  "hook": "A BLUE THAT WON'T FADE",
  "topic": "Maya blue",
@@ -41,7 +41,7 @@
    "say": "The Maya made a blue paint so tough it's still bright on walls more than a thousand years later.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "painter",
@@ -52,10 +52,12 @@
     ],
     "objects": [
      {
-      "k": "painting",
-      "x": 0.72,
+      "k": "wall",
+      "x": 0.7,
       "s": 0.45,
-      "empty": true
+      "w": 700,
+      "color": "#2E7FC8",
+      "label": "Maya blue mural"
      }
     ],
     "place": "Bonampak, Mexico · about 790 AD",
@@ -86,7 +88,8 @@
      {
       "k": "pyramid",
       "x": 0.65,
-      "s": 0.7
+      "s": 0.7,
+      "style": "maya"
      },
      {
       "k": "jar",
@@ -173,7 +176,7 @@
    "say": "Rain? Sun? Acid? Go ahead. Try me.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "painter",
@@ -184,10 +187,12 @@
     ],
     "objects": [
      {
-      "k": "painting",
-      "x": 0.75,
+      "k": "wall",
+      "x": 0.7,
       "s": 0.45,
-      "empty": true
+      "w": 700,
+      "color": "#2E7FC8",
+      "label": "Maya blue mural"
      }
     ],
     "cam": "close"
@@ -199,7 +204,7 @@
    "show": {
     "k": "card",
     "label": "Maya blue",
-    "big": "ACID-PROOF",
+    "big": "ACID-RESISTANT",
     "sub": "Still bright on murals at Bonampak and Chichén Itzá"
    }
   },
@@ -229,7 +234,7 @@
   },
   {
    "who": "N",
-   "say": "So Maya painters beat modern chemistry by a thousand years. Follow for more.",
+   "say": "So Maya painters made a paint modern chemists are still learning from. Follow for more.",
    "show": {
     "k": "end",
     "cast": [

@@ -2,7 +2,7 @@
  "id": "2027w07-s04",
  "format": "short",
  "date": "2027-02-15",
- "slot": "09:00",
+ "slot": "18:00",
  "title": "The Maya Turned Cortés's Horse Into a God",
  "hook": "THEY WORSHIPPED HIS HORSE",
  "topic": "Cortés's horse",
@@ -40,6 +40,10 @@
   "horse": {
    "animal": "horse",
    "color": "#2A2522"
+  },
+  "stonehorse": {
+   "animal": "horse",
+   "color": "#B8B2A4"
   }
  },
  "voices": {
@@ -62,22 +66,21 @@
       "x": 0.3,
       "pose": "present",
       "mood": "happy"
+     },
+     {
+      "id": "stonehorse",
+      "x": 0.66,
+      "s": 0.9
      }
     ],
     "objects": [
-     {
-      "k": "statue",
-      "x": 0.68,
-      "s": 0.55,
-      "label": "Thunder horse"
-     },
      {
       "k": "fire",
       "x": 0.88,
       "s": 0.3
      }
     ],
-    "place": "Lake Petén Itzá, Guatemala · 1525",
+    "place": "Lake Petén Itzá, Guatemala · 1500s",
     "fx": [
      "sparkle"
     ]
@@ -148,7 +151,7 @@
    "say": "Look after my horse. I'll come back for him.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "sea",
     "cast": [
      {
       "id": "cortes",
@@ -167,7 +170,8 @@
      {
       "k": "pyramid",
       "x": 0.95,
-      "s": 0.3
+      "s": 0.3,
+      "style": "maya"
      }
     ],
     "cam": "close"
@@ -217,13 +221,11 @@
       "x": 0.35,
       "pose": "present",
       "mood": "happy"
-     }
-    ],
-    "objects": [
+     },
      {
-      "k": "statue",
+      "id": "stonehorse",
       "x": 0.72,
-      "s": 0.5
+      "s": 0.9
      }
     ],
     "stickers": [
@@ -237,10 +239,10 @@
   },
   {
    "who": "N",
-   "say": "In 1618, Spanish friars found the statue. One tried to smash it, and nearly got attacked.",
+   "say": "In 1618, Spanish friars found the statue. One smashed it, and the angry Itza nearly killed them.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "throne",
     "cast": [
      {
       "id": "friar",
@@ -253,13 +255,11 @@
       "x": 0.65,
       "pose": "fist",
       "mood": "angry"
-     }
-    ],
-    "objects": [
+     },
      {
-      "k": "statue",
-      "x": 0.9,
-      "s": 0.4
+      "id": "stonehorse",
+      "x": 0.82,
+      "s": 0.8
      }
     ],
     "place": "Nojpetén · 1618"

@@ -1,8 +1,8 @@
 {
  "id": "2027w07-s12",
  "format": "short",
- "date": "2027-02-15",
- "slot": "09:00",
+ "date": "2027-02-17",
+ "slot": "12:00",
  "title": "The Maya Never Disappeared. Millions Live Today",
  "hook": "THE MAYA NEVER VANISHED",
  "topic": "Maya people today",
@@ -103,7 +103,8 @@
      {
       "k": "pyramid",
       "x": 0.7,
-      "s": 0.8
+      "s": 0.8,
+      "style": "maya"
      }
     ],
     "place": "Maya lands · about 700 AD"
@@ -127,7 +128,8 @@
      {
       "k": "pyramid",
       "x": 0.75,
-      "s": 0.5
+      "s": 0.5,
+      "style": "maya"
      }
     ],
     "fx": [
@@ -140,7 +142,7 @@
    "say": "But the people didn't vanish. They moved, and kept farming, trading and building new cities.",
    "show": {
     "k": "scene",
-    "bg": "palace",
+    "bg": "jungle",
     "cast": [
      {
       "id": "farmer",
@@ -157,9 +159,10 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "tent",
       "x": 0.88,
-      "s": 0.4
+      "s": 0.4,
+      "color": "#C8A25A"
      }
     ]
    }
