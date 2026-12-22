@@ -154,7 +154,7 @@ def short_thumb_spec(script):
         topic = name.split(" of ")[0] if len(name) > 22 else name
     spec = {"text": script["hook"], "topic": topic, "sub": next((sh["place"] for sh in shows if sh.get("place")), ""),
             "bg": pick.get("bg") or "field", "faces": faces,
-            "object": {k: v for k, v in objs[0].items() if k in ("k", "flag", "load")} if objs else None}
+            "object": {k: v for k, v in objs[0].items() if k in ("k", "flag", "load", "style", "color")} if objs else None}
     spec.update(script.get("thumbnail") or {})
     return spec
 
