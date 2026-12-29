@@ -1,0 +1,266 @@
+{
+ "id": "2027w08-s11",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "The Roman General Who Destroyed Carthage Cried",
+ "hook": "THE WINNER CRIED",
+ "topic": "Fall of Carthage",
+ "youtube_title": "The Roman General Who Destroyed Carthage Cried #shorts",
+ "music": "playful",
+ "tags": [
+  "fall of carthage",
+  "scipio aemilianus",
+  "third punic war",
+  "polybius",
+  "history shorts"
+ ],
+ "cast": {
+  "aemilianus": {
+   "preset": "legionary",
+   "skin": "light",
+   "hat": "roman",
+   "name": "Scipio Aemilianus"
+  },
+  "polybius": {
+   "preset": "greek",
+   "skin": "tan",
+   "beard": "full",
+   "hairColor": "#8A8A8A",
+   "hold": "scroll",
+   "name": "Polybius"
+  },
+  "rower1": {
+   "preset": "legionary",
+   "skin": "light"
+  }
+ },
+ "voices": {
+  "aemilianus": "bm_fable",
+  "polybius": "am_adam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The Roman general who destroyed Carthage cried as it burned.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "aemilianus",
+      "x": 0.35,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.7,
+      "s": 0.6
+     },
+     {
+      "k": "column",
+      "x": 0.9,
+      "s": 0.4
+     }
+    ],
+    "place": "Carthage · 146 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carthage, in North Africa, had been Rome's rival for over a century.",
+   "show": {
+    "k": "map",
+    "lon": 11,
+    "lat": 38.5,
+    "z0": 2.0,
+    "z1": 2.3,
+    "date": "149 BC",
+    "labels": [
+     [
+      "Carthage",
+      10.32,
+      36.85,
+      0
+     ],
+     [
+      "ROME",
+      12.5,
+      41.9,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 149 BC, Rome attacked. Carthage held out behind its walls for almost three years.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "aemilianus",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.68,
+      "s": 0.8
+     },
+     {
+      "k": "banner",
+      "x": 0.92,
+      "s": 0.4,
+      "flag": "red"
+     }
+    ],
+    "tag": {
+     "id": "aemilianus",
+     "text": "Scipio Aemilianus, Roman general"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 146 BC, Scipio Aemilianus broke in. The city was burned, and its survivors were sold into slavery.",
+   "show": {
+    "k": "card",
+    "label": "Survivors sold into slavery",
+    "big": "50,000",
+    "sub": "Carthage, 146 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Watching the flames, Scipio wept, and recited lines from Homer about the fall of Troy.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "aemilianus",
+      "x": 0.3,
+      "pose": "think",
+      "mood": "sad"
+     },
+     {
+      "id": "polybius",
+      "x": 0.65,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "cam": "close",
+    "tag": {
+     "id": "polybius",
+     "text": "Polybius, Greek historian"
+    }
+   }
+  },
+  {
+   "who": "polybius",
+   "say": "Why the tears? You won."
+  },
+  {
+   "who": "aemilianus",
+   "say": "Because one day, the same could happen to Rome."
+  },
+  {
+   "who": "N",
+   "say": "We know because Polybius was standing right beside him.",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "polybius",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.7,
+      "s": 0.4,
+      "text": "I WAS THERE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "About five hundred and fifty years later, in 410 AD, Rome itself was sacked.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.7,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "place": "Rome · 410 AD"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that came true.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "polybius",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "aemilianus",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He finally destroyed Rome's rival. Then he burst into tears.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #carthage #ancientrome #punicwars #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+  "https://en.wikipedia.org/wiki/Scipio_Aemilianus",
+  "https://www.worldhistory.org/Third_Punic_War/",
+  "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)"
+ ],
+ "thumbnail": {
+  "text": "ROME'S GENERAL WEPT"
+ }
+}

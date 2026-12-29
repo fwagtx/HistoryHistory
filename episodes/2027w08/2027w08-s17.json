@@ -1,0 +1,240 @@
+{
+ "id": "2027w08-s17",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "Massachusetts Fined People for Celebrating Christmas",
+ "hook": "CHRISTMAS WAS ILLEGAL",
+ "topic": "Massachusetts Christmas Ban",
+ "music": "playful",
+ "cast": {
+  "mag": {
+   "preset": "puritan",
+   "beard": "goatee",
+   "name": "Puritan magistrate"
+  },
+  "col": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "name": "Colonist"
+  }
+ },
+ "voices": {
+  "mag": "am_onyx",
+  "col": "af_heart"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1659, celebrating Christmas in Massachusetts could get you fined.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "col",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.72,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO CHRISTMAS",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "place": "Massachusetts · 1659"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The colony was run by Puritans, strict Protestants who had come from England.",
+   "show": {
+    "k": "map",
+    "lon": -74,
+    "lat": 42,
+    "z0": 1.8,
+    "z1": 2.3,
+    "date": "1659",
+    "labels": [
+     [
+      "BOSTON",
+      -71.06,
+      42.36,
+      0
+     ],
+     [
+      "NEW ENGLAND",
+      -71.5,
+      44.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They said Christmas wasn't in the Bible, and that people just used it to drink and party.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "mag",
+      "x": 0.42,
+      "pose": "cross",
+      "mood": "angry",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "mag",
+     "text": "Puritan magistrate"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So the law fined anyone who skipped work or feasted on Christmas: five shillings.",
+   "show": {
+    "k": "card",
+    "label": "Fine for celebrating Christmas",
+    "big": "5 SHILLINGS",
+    "sub": "Massachusetts, 1659",
+    "cast": [
+     {
+      "id": "col",
+      "x": 0.78,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "mag",
+   "say": "Is that a pie? On December twenty-fifth?",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mag",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "col",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "scared",
+      "hold": "bread"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "cam": "close",
+    "focus": "mag"
+   }
+  },
+  {
+   "who": "col",
+   "say": "It's... just a regular pie. Totally not a Christmas pie."
+  },
+  {
+   "who": "N",
+   "say": "One historian found no record of anyone actually paying the fine. In 1681, pressure from England got the law repealed.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "col",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.72,
+      "s": 0.5,
+      "flag": "uk1606"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1659–1681",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Christmas didn't become a state holiday there until 1856. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "col",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "mag",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Celebrating Christmas in Massachusetts once came with a fine.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #christmas #puritans #americanhistory #historytok",
+ "youtube_title": "Massachusetts Fined People for Celebrating Christmas #shorts",
+ "tags": [
+  "christmas ban",
+  "puritans",
+  "massachusetts history",
+  "colonial america",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.history.com/articles/when-massachusetts-banned-christmas",
+  "https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html",
+  "https://hds.harvard.edu/news/2021/12/15/when-boston-banned-christmas",
+  "https://www.americanheritage.com/when-christmas-was-banned-boston"
+ ]
+}

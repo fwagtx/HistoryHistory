@@ -1,0 +1,297 @@
+{
+ "id": "2027w08-s10",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Carthage Hired a Spartan, and He Crushed Rome's Army",
+ "hook": "THEY HIRED A SPARTAN",
+ "topic": "Xanthippus",
+ "youtube_title": "Carthage Hired a Spartan, and He Crushed Rome's Army #shorts",
+ "music": "playful",
+ "tags": [
+  "xanthippus",
+  "sparta",
+  "carthage",
+  "first punic war",
+  "history shorts"
+ ],
+ "cast": {
+  "admiral": {
+   "outfit": "robe",
+   "color": "#6A2A6E",
+   "color2": "#E8C25A",
+   "skin": "olive",
+   "beard": "full",
+   "hairColor": "#1E1612",
+   "hat": "bandana",
+   "hatColor": "#E8C25A"
+  },
+  "elephant": {
+   "animal": "elephant",
+   "mood": "angry"
+  },
+  "regulus": {
+   "preset": "legionary",
+   "skin": "light",
+   "hat": "roman",
+   "color": "#A8201A",
+   "name": "Marcus Atilius Regulus"
+  },
+  "xanthippus": {
+   "outfit": "armor",
+   "color": "#B8302A",
+   "hat": "goldhelm",
+   "skin": "tan",
+   "beard": "full",
+   "hairColor": "#3A2A1A",
+   "hold": "spear",
+   "name": "Xanthippus"
+  }
+ },
+ "voices": {
+  "xanthippus": "am_onyx"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Carthage hired a Spartan coach, and he crushed a Roman army.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "xanthippus",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "elephant",
+      "x": 0.68
+     }
+    ],
+    "place": "Near Tunis · 255 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 256 BC, a Roman army landed in Africa, close to the city of Carthage.",
+   "show": {
+    "k": "map",
+    "lon": 12,
+    "lat": 37,
+    "z0": 2.3,
+    "z1": 2.6,
+    "date": "256 BC",
+    "labels": [
+     [
+      "Carthage",
+      10.32,
+      36.85,
+      0
+     ],
+     [
+      "SICILY",
+      14.2,
+      37.6,
+      0
+     ]
+    ],
+    "route": [
+     [
+      14.0,
+      37.1
+     ],
+     [
+      12.6,
+      37.3
+     ],
+     [
+      11.1,
+      36.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carthage's generals kept losing. So they hired Xanthippus, a soldier from Sparta, Greece's most famous warrior city.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "xanthippus",
+      "x": 0.35,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "xanthippus",
+     "text": "Xanthippus, Spartan soldier"
+    }
+   }
+  },
+  {
+   "who": "xanthippus",
+   "say": "Your army is fine. You're just fighting in the wrong place.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "xanthippus",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "admiral",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He drilled the troops and chose flat, open ground, where elephants and horsemen could charge.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "xanthippus",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "elephant",
+      "x": 0.68
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "red"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then nearly a hundred war elephants thundered into the Romans.",
+   "show": {
+    "k": "card",
+    "label": "War elephants at the battle",
+    "big": "~100",
+    "sub": "Bagradas River, North Africa, 255 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Roman army was smashed, and its general, Regulus, was captured.",
+   "show": {
+    "k": "scene",
+    "bg": "battlefield",
+    "cast": [
+     {
+      "id": "regulus",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.4,
+      "flag": "rome"
+     }
+    ],
+    "fx": [
+     "dust"
+    ],
+    "tag": {
+     "id": "regulus",
+     "text": "Regulus, Roman general"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then Xanthippus simply sailed home, Polybius says, before jealous locals could turn on him.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "xanthippus",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.68,
+      "s": 0.8,
+      "move": [
+       0.65,
+       0.85
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with surprise endings.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "xanthippus",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "elephant",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Carthage was losing, so it hired a Spartan. Rome regretted it.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #sparta #carthage #ancientrome #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Xanthippus_(Spartan_commander)",
+  "https://en.wikipedia.org/wiki/Battle_of_the_Bagradas_River_(255_BC)",
+  "https://www.historyskills.com/classroom/ancient-history/xanthippus/"
+ ]
+}

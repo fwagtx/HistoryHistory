@@ -1,0 +1,243 @@
+{
+ "id": "2027w08-s21",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "A French Village Sued a Swarm of Bugs",
+ "hook": "THEY SUED THE BUGS",
+ "topic": "Weevil Trial of 1587",
+ "music": "playful",
+ "cast": {
+  "farmer": {
+   "preset": "farmer",
+   "name": "Vineyard farmer"
+  },
+  "filliol": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#5A4632",
+   "outfit": "robe",
+   "color": "#2A2A44",
+   "hat": "coif",
+   "hatColor": "#1E1C1B",
+   "name": "Antoine Filliol"
+  },
+  "judge": {
+   "preset": "judge",
+   "name": "Judge"
+  }
+ },
+ "voices": {
+  "filliol": "am_puck",
+  "judge": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1587, a French village took a swarm of bugs to court.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.38,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "sign",
+      "x": 0.85,
+      "s": 0.4,
+      "text": "VINEYARD"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BUGS ON TRIAL",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "Saint-Julien, France · 1587"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The bugs were weevils, tiny beetles that were eating the village's grapevines.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.4,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WEEVILS",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The weevils even got their own lawyer, Antoine Filliol.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "filliol",
+      "x": 0.42,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "filliol",
+     "text": "Antoine Filliol, the weevils' lawyer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The villagers made an offer: a patch of land outside town, just for the bugs.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "WEEVIL LAND"
+     }
+    ]
+   }
+  },
+  {
+   "who": "filliol",
+   "say": "My clients refuse. That land is no good.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "filliol",
+      "x": 0.32,
+      "pose": "cross",
+      "mood": "smug"
+     },
+     {
+      "id": "judge",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "filliol"
+   }
+  },
+  {
+   "who": "judge",
+   "say": "They're bugs. They don't get a vote."
+  },
+  {
+   "who": "N",
+   "say": "The verdict? Nobody knows. The last pages of the court record are missing.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.42,
+      "pose": "shrug",
+      "mood": "shock",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "?"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So the weevils may have won. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "filliol",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "smug"
+     },
+     {
+      "id": "farmer",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A village sued bugs. The bugs' lawyer rejected the deal.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #animaltrials #france #funnyhistory #historytok",
+ "youtube_title": "A French Village Sued a Swarm of Bugs #shorts",
+ "tags": [
+  "weevil trial",
+  "animal trials",
+  "saint-julien",
+  "medieval law",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.discoverwildlife.com/wildlife/insects-invertebrates/weevil-trial",
+  "https://en.wikipedia.org/wiki/Animal_trial",
+  "https://gutenberg.org/files/43286/old/43286-h/43286-h.htm",
+  "https://esoterx.com/2016/03/27/the-lesser-of-two-weevils-a-16th-century-insect-trial/"
+ ]
+}

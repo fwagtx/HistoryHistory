@@ -1,0 +1,243 @@
+{
+ "id": "2027w08-s18",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "England's Parliament Cancelled Christmas in 1647",
+ "hook": "ENGLAND CANCELLED CHRISTMAS",
+ "topic": "England's Christmas Ban",
+ "music": "playful",
+ "cast": {
+  "mayor": {
+   "preset": "puritan",
+   "name": "Mayor of Canterbury"
+  },
+  "shop": {
+   "preset": "peasantW",
+   "apron": true,
+   "name": "Shopkeeper"
+  },
+  "puritan": {
+   "preset": "puritan",
+   "beard": "goatee",
+   "hold": "book",
+   "name": "Puritan member of Parliament"
+  }
+ },
+ "voices": {
+  "mayor": "am_adam",
+  "shop": "bf_emma"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1647, England's Parliament cancelled Christmas.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "puritan",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "scroll"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.5,
+      "text": "NO CHRISTMAS"
+     }
+    ],
+    "place": "England · 1647"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Parliament was full of Puritans, strict Protestants. They said Christmas wasn't in the Bible.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "puritan",
+      "x": 0.42,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "puritan",
+     "text": "Puritan in Parliament"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "And they hated the partying. So Christmas, Easter and other holy days were abolished.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "goblet"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.72,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ABOLISHED",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In Canterbury, the mayor ordered the shops to open on Christmas Day.",
+   "show": {
+    "k": "map",
+    "lon": -0.5,
+    "lat": 52.0,
+    "z0": 2.6,
+    "z1": 3.1,
+    "date": "Christmas Day, 1647",
+    "labels": [
+     [
+      "CANTERBURY",
+      1.08,
+      51.28,
+      0
+     ],
+     [
+      "LONDON",
+      -0.1,
+      51.5,
+      -40
+     ]
+    ]
+   }
+  },
+  {
+   "who": "mayor",
+   "say": "It's a normal working day. Open up!",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "mayor",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "shop",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "cam": "close",
+    "focus": "mayor"
+   }
+  },
+  {
+   "who": "shop",
+   "say": "It's Christmas. I'm closed."
+  },
+  {
+   "who": "N",
+   "say": "Crowds rioted in Canterbury and other towns. People often blame Oliver Cromwell, but it was Parliament's law.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "shout"
+     },
+     {
+      "id": "shop",
+      "x": 0.55,
+      "pose": "fist",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "snow",
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Christmas came back in 1660, with King Charles the Second. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "shop",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "mayor",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "England's Parliament once abolished Christmas. People rioted.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #christmas #englishhistory #puritans #historytok",
+ "youtube_title": "England's Parliament Cancelled Christmas in 1647 #shorts",
+ "tags": [
+  "christmas ban",
+  "english civil war",
+  "puritans",
+  "canterbury riot",
+  "history shorts"
+ ],
+ "sources": [
+  "https://ials.blogs.sas.ac.uk/2021/12/22/on-this-day-25-december-1647-christmas-was-cancelled/",
+  "https://www.olivercromwell.org/wordpress/?p=1820",
+  "https://www.countrylife.co.uk/luxury/curious-questions-did-oliver-cromwell-really-cancel-christmas-263246",
+  "https://newhistories.sites.sheffield.ac.uk/volumes/2010-11/volume-2/issue-3-festivals-and-celebration/no-more-cakes-and-ale-attacks-on-christmas-in-the-british-civil-war-peri"
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "id": "2027w08-s03",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Ancient Purple Dye Took 10,000 Snails Per Gram",
+ "hook": "DYE FROM SNAILS",
+ "topic": "Tyrian purple",
+ "youtube_title": "Ancient Purple Dye Took 10,000 Snails Per Gram #shorts",
+ "music": "playful",
+ "tags": [
+  "tyrian purple",
+  "phoenicians",
+  "carthage",
+  "history of color",
+  "history shorts"
+ ],
+ "cast": {
+  "senator": {
+   "preset": "senator",
+   "skin": "light",
+   "hairColor": "#5A3A22"
+  },
+  "trader": {
+   "preset": "merchant",
+   "skin": "olive",
+   "beard": "full",
+   "hairColor": "#1E1612",
+   "color": "#6A2A6E"
+  },
+  "wife": {
+   "preset": "peasantW",
+   "skin": "olive",
+   "hairColor": "#1E1612"
+  }
+ },
+ "voices": {
+  "trader": "am_puck",
+  "wife": "bf_emma"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The most expensive color in the ancient world came from snails.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "trader",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.62,
+      "s": 0.4,
+      "label": "PURPLE"
+     },
+     {
+      "k": "galley",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "place": "Tyre, Lebanon · about 1000 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was called Tyrian purple, after Tyre, a Phoenician city in what's now Lebanon.",
+   "show": {
+    "k": "map",
+    "lon": 34.5,
+    "lat": 33.3,
+    "z0": 2.5,
+    "z1": 3.0,
+    "date": "the Phoenician coast",
+    "labels": [
+     [
+      "Tyre",
+      35.2,
+      33.27,
+      0
+     ],
+     [
+      "LEBANON",
+      35.9,
+      34.1,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Workers cracked open spiky sea snails called murex, to get a tiny gland inside.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "trader",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.65,
+      "s": 0.35
+     },
+     {
+      "k": "rock",
+      "x": 0.85,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "MUREX SNAILS",
+      "at": 1.3,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One estimate says ten thousand snails made just one gram of dye.",
+   "show": {
+    "k": "card",
+    "label": "Snails for one gram of dye (one estimate)",
+    "big": "10,000",
+    "sub": "About the weight of a paperclip"
+   }
+  },
+  {
+   "who": "N",
+   "say": "And the dye workshops reeked of rotting shellfish.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "wife",
+      "x": 0.65,
+      "pose": "facepalm",
+      "mood": "shock"
+     },
+     {
+      "id": "trader",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.9,
+      "s": 0.3
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "wife",
+   "say": "You smell like the beach again."
+  },
+  {
+   "who": "trader",
+   "say": "That's the smell of money, darling."
+  },
+  {
+   "who": "N",
+   "say": "Phoenician traders, including those from Carthage, sold it all over the Mediterranean.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "trader",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.7,
+      "s": 0.8,
+      "sail": "#C8A0D0"
+     },
+     {
+      "k": "crate",
+      "x": 0.1,
+      "s": 0.3,
+      "label": "DYE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Purple became the color of power. Roman senators wore a purple stripe, and emperors wore purple robes.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "senator",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "POWER COLOR",
+      "at": 1.6,
+      "color": "#6A2A6E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history you can't unsmell.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "trader",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "senator",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The priciest color in the ancient world came from smelly sea snails.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #tyrianpurple #phoenicians #ancienthistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tyrian_purple",
+  "https://www.worldhistory.org/Tyrian_Purple/",
+  "https://phys.org/news/2020-07-passion-purple-revives-ancient-dye.html"
+ ]
+}

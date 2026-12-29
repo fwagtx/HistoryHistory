@@ -1,0 +1,319 @@
+{
+ "id": "2027w08-s04",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "The Word Gorilla Comes From a Carthaginian Explorer",
+ "hook": "WHERE 'GORILLA' CAME FROM",
+ "topic": "Hanno the Navigator",
+ "youtube_title": "The Word Gorilla Comes From a Carthaginian Explorer #shorts",
+ "music": "playful",
+ "tags": [
+  "hanno the navigator",
+  "gorilla",
+  "carthage",
+  "explorers",
+  "history shorts"
+ ],
+ "cast": {
+  "hanno": {
+   "outfit": "robe",
+   "color": "#2F6FC2",
+   "color2": "#E8C25A",
+   "skin": "olive",
+   "hair": "short",
+   "hairColor": "#1E1612",
+   "beard": "full",
+   "hat": "bandana",
+   "hatColor": "#E8C25A",
+   "name": "Hanno the Navigator"
+  },
+  "savage": {
+   "preset": "puritan",
+   "skin": "light",
+   "hold": "book",
+   "name": "Thomas Savage"
+  }
+ },
+ "voices": {
+  "hanno": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The word gorilla comes from a Carthaginian sailor's trip report.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "hanno",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.68,
+      "s": 0.8,
+      "move": [
+       0.78,
+       0.6
+      ]
+     }
+    ],
+    "place": "Atlantic coast of Africa · about 500 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Around 500 BC, Hanno, an explorer from Carthage, sailed down Africa's west coast.",
+   "show": {
+    "k": "map",
+    "lon": -6,
+    "lat": 27,
+    "z0": 1.6,
+    "z1": 1.9,
+    "date": "about 500 BC",
+    "labels": [
+     [
+      "Carthage",
+      10.32,
+      36.85,
+      0
+     ],
+     [
+      "Gibraltar",
+      -5.35,
+      36.0,
+      0
+     ],
+     [
+      "West Africa",
+      -12,
+      17,
+      0
+     ]
+    ],
+    "route": [
+     [
+      10.32,
+      36.85
+     ],
+     [
+      0,
+      37
+     ],
+     [
+      -5.6,
+      35.95
+     ],
+     [
+      -9.8,
+      31
+     ],
+     [
+      -14,
+      26
+     ],
+     [
+      -16.5,
+      21
+     ],
+     [
+      -17,
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His report, which survives in Greek, mentions crocodiles, hippos, and huge fires on the hills at night.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "hanno",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "fire",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "hanno",
+     "text": "Hanno, Carthaginian explorer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Near the end, his crew met hairy, wild people. His guides called them gorillai.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "hanno",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.7,
+      "s": 0.6
+     },
+     {
+      "k": "rock",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "GORILLAI",
+      "at": 1.5,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "hanno",
+   "say": "They bite! Somebody write that down!",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "hanno",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The report says the crew brought three of their skins home to Carthage.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "hanno",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.62,
+      "s": 0.4
+     },
+     {
+      "k": "galley",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1847, an American missionary in West Africa borrowed that old word to name a great ape: the gorilla.",
+   "show": {
+    "k": "scene",
+    "bg": "jungle",
+    "cast": [
+     {
+      "id": "savage",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.7,
+      "s": 0.4,
+      "text": "GORILLA"
+     }
+    ],
+    "place": "Liberia, West Africa · 1847",
+    "tag": {
+     "id": "savage",
+     "text": "Thomas Savage, missionary"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "What did Hanno really meet? Nobody knows. Many experts guess chimpanzees.",
+   "show": {
+    "k": "card",
+    "label": "What did Hanno meet?",
+    "big": "???",
+    "sub": "Chimps? Gorillas? People? Historians disagree"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history with a twist.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "hanno",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "savage",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The word gorilla is about 2,500 years old. Thank a sailor from Carthage.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #gorilla #carthage #explorers #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hanno_the_Navigator",
+  "https://www.worldhistory.org/article/913/hanno-carthaginian-explorer/",
+  "https://www.downtoearth.org.in/africa/world-gorilla-day-2024-did-hanno-the-navigator-actually-see-the-great-ape-on-his-voyage-in-the-5th-century-bce",
+  "https://penelope.uchicago.edu/Thayer/E/Journals/Notes_and_Queries/23/Hannos_Gorillas*.html"
+ ]
+}

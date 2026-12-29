@@ -1,0 +1,299 @@
+{
+ "id": "2027w08-s28",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "Carnegie's Mom Bet the House on His First Investment",
+ "hook": "MOM BET THE HOUSE",
+ "topic": "Andrew Carnegie",
+ "music": "playful",
+ "cast": {
+  "andy": {
+   "skin": "light",
+   "hat": "bowler",
+   "outfit": "suit",
+   "color": "#4A3A2A",
+   "hair": "short",
+   "hairColor": "#8A5A2A",
+   "beard": "goatee",
+   "name": "Andrew Carnegie (young man)"
+  },
+  "mom": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#3A4A6A",
+   "hairColor": "#4A3A2A",
+   "name": "Margaret Carnegie"
+  },
+  "scott": {
+   "preset": "businessman",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "thin",
+   "name": "Tom Scott"
+  }
+ },
+ "voices": {
+  "andy": "am_liam",
+  "mom": "bf_emma",
+  "scott": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Andrew Carnegie's first investment only happened because his mom put the family house on the line.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.35,
+      "mood": "smug",
+      "hold": "moneybag"
+     },
+     {
+      "id": "andy",
+      "x": 0.65,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "place": "Pittsburgh area · 1850s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "His boss, Tom Scott, asked if he had five hundred dollars to invest.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.35,
+      "pose": "present"
+     },
+     {
+      "id": "andy",
+      "x": 0.68
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$500?",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ],
+    "tag": {
+     "id": "scott",
+     "text": "Tom Scott, his boss"
+    }
+   }
+  },
+  {
+   "who": "andy",
+   "say": "Sure, I can manage that.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He didn't even have fifty.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "scared",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So his mother borrowed the money, using their house as security.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.55,
+      "label": "HOME"
+     }
+    ],
+    "tag": {
+     "id": "mom",
+     "text": "Margaret Carnegie, his mom"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "It bought ten shares of Adams Express, a company that delivered packages and money.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wagon",
+      "x": 0.7,
+      "s": 0.5,
+      "move": [
+       0.85,
+       0.6
+      ]
+     },
+     {
+      "k": "sign",
+      "x": 0.15,
+      "s": 0.4,
+      "text": "ADAMS EXPRESS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then a letter arrived with a ten-dollar check. Money he hadn't worked for.",
+   "show": {
+    "k": "card",
+    "label": "His first dividend",
+    "big": "$10",
+    "sub": "money from owning, not working"
+   }
+  },
+  {
+   "who": "andy",
+   "say": "Eureka! Here's the goose that lays the golden eggs!",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "cam": "close",
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He kept investing for the rest of his life, and became one of the richest men in history.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.4,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "andy",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "He didn't have $500, so his mom found a way.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #andrewcarnegie #investing #moneyhistory #historytok",
+ "youtube_title": "Carnegie's Mom Bet the House on His First Investment #shorts",
+ "tags": [
+  "andrew carnegie",
+  "investing",
+  "adams express",
+  "first investment",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.gutenberg.org/cache/epub/17976/pg17976-images.html",
+  "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+  "https://www.pbs.org/wgbh/americanexperience/features/carnegie-timeline-rags-to-riches"
+ ]
+}

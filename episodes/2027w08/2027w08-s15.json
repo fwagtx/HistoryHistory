@@ -1,0 +1,237 @@
+{
+ "id": "2027w08-s15",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "Britain Taxed Hats, and Forging the Stamp Could Mean Death",
+ "hook": "BRITAIN TAXED HATS",
+ "topic": "Hat Tax",
+ "music": "playful",
+ "cast": {
+  "pitt": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#E8E4DC",
+   "outfit": "coat",
+   "color": "#2A2A3A",
+   "name": "William Pitt the Younger"
+  },
+  "hatter": {
+   "preset": "merchant",
+   "apron": true,
+   "name": "London hatter"
+  },
+  "gent": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "outfit": "coat",
+   "color": "#3A5A3A",
+   "hat": "tricorn",
+   "hatColor": "#1E1C1B",
+   "name": "Customer"
+  }
+ },
+ "voices": {
+  "gent": "am_liam",
+  "hatter": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1784, Britain put a tax on men's hats.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.38,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.45,
+      "text": "HATS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HAT TAX",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "London, Britain · 1784"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The prime minister, William Pitt the Younger, needed money after Britain lost the war in America.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "pitt",
+     "text": "William Pitt the Younger"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "His logic: rich men own lots of fancy hats. So tax hats, and the rich pay more.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.38,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.75,
+      "s": 0.45,
+      "flag": "uk1606"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Every hat needed a paper tax stamp inside. A cheap hat cost threepence in tax. A fancy one, two shillings.",
+   "show": {
+    "k": "card",
+    "label": "Tax on a hat over 12 shillings",
+    "big": "2 SHILLINGS",
+    "sub": "Cheap hats: threepence",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.78,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "gent",
+   "say": "Two shillings? Just for wearing a hat?",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "hatter",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "gent"
+   }
+  },
+  {
+   "who": "hatter",
+   "say": "Fancy hat, sir. Fancy tax."
+  },
+  {
+   "who": "N",
+   "say": "Skipping the tax meant heavy fines. But forging the stamp could get you the death penalty.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "FORGERY"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "DEATH PENALTY",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The hat tax lasted until 1811. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "pitt",
+      "x": 0.68,
+      "pose": "wave",
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Britain once taxed your hat. Faking the tax stamp could cost your life.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #hattax #britishhistory #funnyhistory #historytok",
+ "youtube_title": "Britain Taxed Hats, and Forging the Stamp Could Mean Death #shorts",
+ "tags": [
+  "hat tax",
+  "pitt the younger",
+  "british history",
+  "weird taxes",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hat_tax",
+  "https://fee.org/articles/5-of-historys-most-ludicrous-taxes/",
+  "https://iea.org.uk/?p=25453",
+  "https://en.wikipedia.org/wiki/William_Pitt_the_Younger"
+ ]
+}

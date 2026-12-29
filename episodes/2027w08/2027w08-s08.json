@@ -1,0 +1,300 @@
+{
+ "id": "2027w08-s08",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Carthage Hid Its Warships in a Giant Round Harbor",
+ "hook": "A HARBOR FOR 220 SHIPS",
+ "topic": "Carthage's round harbor",
+ "youtube_title": "Carthage Hid Its Warships in a Giant Round Harbor #shorts",
+ "music": "playful",
+ "tags": [
+  "carthage",
+  "cothon",
+  "punic ports",
+  "ancient navy",
+  "history shorts"
+ ],
+ "cast": {
+  "admiral": {
+   "outfit": "robe",
+   "color": "#6A2A6E",
+   "color2": "#E8C25A",
+   "skin": "olive",
+   "beard": "full",
+   "hairColor": "#1E1612",
+   "hat": "bandana",
+   "hatColor": "#E8C25A"
+  },
+  "host": {
+   "preset": "host"
+  },
+  "trader": {
+   "preset": "merchant",
+   "skin": "olive",
+   "beard": "full",
+   "hairColor": "#1E1612",
+   "color": "#6A2A6E"
+  }
+ },
+ "voices": {
+  "admiral": "bm_daniel",
+  "trader": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Carthage hid its war fleet inside a giant ring.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "admiral",
+      "x": 0.25,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.5,
+      "s": 0.5
+     },
+     {
+      "k": "galley",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "column",
+      "x": 0.93,
+      "s": 0.4
+     }
+    ],
+    "place": "Carthage, Tunisia · about 150 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carthage was a rich trading city in North Africa, and Rome's biggest rival.",
+   "show": {
+    "k": "map",
+    "lon": 11,
+    "lat": 38.5,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "about 150 BC",
+    "labels": [
+     [
+      "Carthage",
+      10.32,
+      36.85,
+      0
+     ],
+     [
+      "ROME",
+      12.5,
+      41.9,
+      0
+     ],
+     [
+      "SICILY",
+      14.2,
+      37.6,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It had two harbors joined together. Ships first entered a long one for merchant ships.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "trader",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.7,
+      "s": 0.7
+     },
+     {
+      "k": "crate",
+      "x": 0.1,
+      "s": 0.3,
+      "label": "TRADE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Behind it was a round harbor just for warships, ringed with covered ship sheds.",
+   "show": {
+    "k": "card",
+    "label": "Warships the harbor could hold",
+    "big": "220",
+    "sub": "says the ancient writer Appian"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the middle stood an island with the admiral's headquarters, high enough to watch the sea.",
+   "show": {
+    "k": "scene",
+    "bg": "greek",
+    "cast": [
+     {
+      "id": "admiral",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "galley",
+      "x": 0.9,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "admiral",
+   "say": "From up here, I see everyone.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "admiral",
+      "x": 0.3,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "trader",
+      "x": 0.65,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.88,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "trader",
+   "say": "And nobody sees you. Creepy, sir."
+  },
+  {
+   "who": "N",
+   "say": "Appian says walls kept visitors from seeing in, so outsiders couldn't count the fleet.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "trader",
+      "x": 0.3,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.7,
+      "s": 0.7
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TOP SECRET",
+      "at": 1.4,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "You can still see the ring's outline today, as a round lagoon near Tunis.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.7,
+      "s": 0.4
+     },
+     {
+      "k": "palm",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ],
+    "place": "Carthage, Tunisia · today"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history hiding in plain sight.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "admiral",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "trader",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Carthage parked its whole war fleet inside a giant ring.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #carthage #ancienthistory #navalhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cothon",
+  "https://en.wikipedia.org/wiki/Carthage_Punic_Ports",
+  "https://cts.perseids.org/read/greekLit/tlg0551/tlg009/perseus-eng2/13.93-14.96",
+  "https://imperiumromanum.pl/en/curiosities/great-harbour-of-carthage/"
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "2027w08-s29",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "A Stranger on a Train Made Carnegie His First Real Money",
+ "hook": "A STRANGER ON A TRAIN",
+ "topic": "Andrew Carnegie",
+ "music": "playful",
+ "cast": {
+  "andy": {
+   "skin": "light",
+   "hat": "bowler",
+   "outfit": "suit",
+   "color": "#4A3A2A",
+   "hair": "short",
+   "hairColor": "#8A5A2A",
+   "beard": "goatee",
+   "name": "Andrew Carnegie (young man)"
+  },
+  "woodruff": {
+   "preset": "farmer",
+   "hat": "straw",
+   "beard": "full",
+   "hairColor": "#6A5A4A",
+   "name": "T.T. Woodruff"
+  },
+  "banker": {
+   "preset": "banker",
+   "hat": "tophat",
+   "stache": "bush",
+   "name": "Mr. Lloyd, banker"
+  }
+ },
+ "voices": {
+  "andy": "am_liam",
+  "woodruff": "am_fenrir",
+  "banker": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Andrew Carnegie's first big money came from a stranger on a train.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "happy"
+     },
+     {
+      "id": "woodruff",
+      "x": 0.65,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ],
+    "place": "Pennsylvania · 1850s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carnegie, a young railroad clerk, sat at the back of a train.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.4,
+      "mood": "neutral",
+      "pose": "sit"
+     }
+    ],
+    "tag": {
+     "id": "andy",
+     "text": "Andrew Carnegie, railroad clerk"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "A farmer-looking man walked up holding a small green bag.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "woodruff",
+      "x": 0.35,
+      "pose": "walk",
+      "walk": [
+       0.15,
+       0.4
+      ]
+     },
+     {
+      "id": "andy",
+      "x": 0.7,
+      "mood": "shock"
+     }
+    ]
+   }
+  },
+  {
+   "who": "woodruff",
+   "say": "Want to see my invention?",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "woodruff",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "cam": "close",
+    "tag": {
+     "id": "woodruff",
+     "text": "T.T. Woodruff, inventor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Inside was a model of a sleeping car, a train car with beds for night trips.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.72,
+      "s": 0.5,
+      "label": "SLEEPING CAR"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His boss ordered two, and Woodruff offered Carnegie one-eighth of the business.",
+   "show": {
+    "k": "card",
+    "label": "His share",
+    "big": "1/8",
+    "sub": "first payment: $217.50"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He didn't have the money, so he asked a local banker for a loan.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "scared"
+     },
+     {
+      "id": "banker",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "banker",
+   "say": "Why, of course I will lend it. You are all right, Andy.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "banker",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "present",
+      "hold": "moneybag"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The cars were a hit. It was the first big money Carnegie ever made.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.68,
+      "s": 0.5,
+      "move": [
+       0.5,
+       1.0
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FIRST BIG MONEY",
+      "at": 0.8,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "woodruff",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A farmer-looking stranger showed him a tiny model, and it paid off big.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #andrewcarnegie #trains #moneyhistory #historytok",
+ "youtube_title": "A Stranger on a Train Made Carnegie His First Real Money #shorts",
+ "tags": [
+  "andrew carnegie",
+  "sleeping car",
+  "woodruff",
+  "railroad",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.gutenberg.org/cache/epub/17976/pg17976-images.html",
+  "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+  "https://www.encyclopedia.com/reference/trade-magazines/carnegie-andrew"
+ ],
+ "thumbnail": {
+  "text": "HIS FIRST BIG PAYDAY"
+ }
+}

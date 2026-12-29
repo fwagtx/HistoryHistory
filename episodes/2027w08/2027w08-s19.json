@@ -1,0 +1,225 @@
+{
+ "id": "2027w08-s19",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "A Medieval Court Put a Pig on Trial",
+ "hook": "A PIG ON TRIAL",
+ "topic": "Falaise Pig Trial",
+ "music": "playful",
+ "cast": {
+  "judge": {
+   "preset": "judge",
+   "name": "Judge"
+  },
+  "clerk": {
+   "preset": "monk",
+   "name": "Court clerk"
+  },
+  "pig": {
+   "animal": "pig",
+   "mood": "smug"
+  }
+ },
+ "voices": {
+  "judge": "bm_george",
+  "clerk": "am_puck"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1386, a French court put a pig on trial. A real pig.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "pig",
+      "x": 0.45,
+      "mood": "smug",
+      "enter": "pop"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.75,
+      "s": 0.45,
+      "flag": "france_royal"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE ACCUSED",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "Falaise, France · 1386"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It happened in Falaise, a town in Normandy, in northern France.",
+   "show": {
+    "k": "map",
+    "lon": 1.0,
+    "lat": 48.5,
+    "z0": 2.6,
+    "z1": 3.1,
+    "date": "1386",
+    "labels": [
+     [
+      "FALAISE",
+      -0.2,
+      48.9,
+      0
+     ],
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "A pig had attacked a small child, and the child died.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "peasantW",
+      "x": 0.4,
+      "pose": "scared",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back then, people believed every harm deserved a trial, even when the culprit was an animal.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.42,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "clerk",
+   "say": "Your Honor, the defendant is... a pig.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "shock"
+     },
+     {
+      "id": "judge",
+      "x": 0.68,
+      "pose": "hips",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "clerk"
+   }
+  },
+  {
+   "who": "judge",
+   "say": "Then the pig will answer to the law."
+  },
+  {
+   "who": "N",
+   "say": "The pig was found guilty, dressed in human clothes, and hanged in the town square.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.3,
+      "mood": "shock"
+     },
+     {
+      "id": "peasantW",
+      "x": 0.6,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.85,
+      "s": 0.4,
+      "text": "GUILTY"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "We even know what the executioner was paid. Hundreds of animal trials like this are on record. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "smug"
+     },
+     {
+      "id": "pig",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A medieval court tried a pig. In clothes.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #animaltrials #medieval #funnyhistory #historytok",
+ "youtube_title": "A Medieval Court Put a Pig on Trial #shorts",
+ "tags": [
+  "animal trials",
+  "falaise pig",
+  "medieval law",
+  "funny history",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Animal_trial",
+  "https://www.popsci.com/environment/pig-trials-medieval/",
+  "https://daily.jstor.org/when-societies-put-animals-on-trial",
+  "https://gutenberg.org/files/43286/old/43286-h/43286-h.htm"
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "id": "2027w08-s07",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Rome Won at Sea With a Bridge Called the Crow",
+ "hook": "A BRIDGE CALLED CROW",
+ "topic": "The corvus",
+ "youtube_title": "Rome Won at Sea With a Bridge Called the Crow #shorts",
+ "music": "playful",
+ "tags": [
+  "corvus",
+  "battle of mylae",
+  "first punic war",
+  "roman navy",
+  "history shorts"
+ ],
+ "cast": {
+  "duilius": {
+   "preset": "roman",
+   "skin": "light",
+   "hat": "roman",
+   "outfit": "armor",
+   "color": "#A8201A",
+   "name": "Gaius Duilius"
+  },
+  "rower1": {
+   "preset": "legionary",
+   "skin": "light"
+  },
+  "rower2": {
+   "preset": "legionary",
+   "skin": "tan",
+   "hairColor": "#5A3A22"
+  }
+ },
+ "voices": {
+  "duilius": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Rome won its first big sea battle with a bridge called the crow.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "duilius",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.75,
+      "s": 0.6,
+      "flip": true,
+      "sail": "#C8A0D0"
+     }
+    ],
+    "place": "Mylae, Sicily · 260 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Rome was at war with Carthage, a North African city with a far better navy.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.7,
+      "s": 0.85,
+      "sail": "#C8A0D0",
+      "label": "Carthage"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Roman sailors were beginners. Roman soldiers were not.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "fist",
+      "mood": "angry"
+     },
+     {
+      "id": "rower2",
+      "x": 0.6,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.88,
+      "s": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So they built the corvus, Latin for crow: a swinging bridge with a spike.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "rower2",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.68,
+      "s": 0.45,
+      "text": "CORVUS = CROW"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It slammed onto an enemy deck, and soldiers charged across.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "run",
+      "mood": "shout"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.55,
+      "s": 0.65,
+      "flag": "rome"
+     },
+     {
+      "k": "galley",
+      "x": 0.85,
+      "s": 0.65,
+      "flip": true,
+      "sail": "#C8A0D0"
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "duilius",
+   "say": "Who needs sailing? I just made it a land battle.",
+   "show": {
+    "k": "scene",
+    "bg": "deck",
+    "cast": [
+     {
+      "id": "duilius",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "cam": "close",
+    "tag": {
+     "id": "duilius",
+     "text": "Gaius Duilius, Roman admiral"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "At Mylae in 260 BC, Duilius won, and Rome honored him with a victory column.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "duilius",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.68,
+      "s": 0.55,
+      "label": "Duilius's column"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But it may have made ships top-heavy in storms, and it soon vanishes from the record.",
+   "show": {
+    "k": "scene",
+    "bg": "ocean",
+    "cast": [
+     {
+      "id": "rower2",
+      "x": 0.35,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "galley",
+      "x": 0.7,
+      "s": 0.7,
+      "flag": "rome"
+     }
+    ],
+    "fx": [
+     "rain"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that thought outside the boat.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "duilius",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "rower1",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Rome was bad at sea battles, so it turned them into land battles.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ancientrome #corvus #navalhistory #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Corvus_(boarding_device)",
+  "https://en.wikipedia.org/wiki/Battle_of_Mylae",
+  "https://en.wikipedia.org/wiki/Gaius_Duilius",
+  "https://www.usni.org/magazines/naval-history/2016/august/aiding-ascendancy-roman-navy"
+ ],
+ "thumbnail": {
+  "text": "ROME'S BOARDING BRIDGE"
+ }
+}

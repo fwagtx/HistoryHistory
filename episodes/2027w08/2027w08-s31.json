@@ -1,0 +1,294 @@
+{
+ "id": "2027w08-s31",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "They Tested a Bridge With an Elephant",
+ "hook": "ELEPHANT BRIDGE TEST",
+ "topic": "Eads Bridge",
+ "music": "playful",
+ "cast": {
+  "eads": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "coat",
+   "color": "#3A3A4A",
+   "beard": "goatee",
+   "hair": "side",
+   "hairColor": "#B8B4AA",
+   "name": "James Eads"
+  },
+  "lady": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#8A3A5A",
+   "name": "St. Louis local"
+  },
+  "elephant": {
+   "animal": "elephant",
+   "mood": "happy"
+  }
+ },
+ "voices": {
+  "eads": "bm_george",
+  "lady": "af_bella"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "To prove a new bridge was safe, St. Louis walked an elephant across it.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "elephant",
+      "x": 0.4
+     },
+     {
+      "id": "eads",
+      "x": 0.72,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.5,
+      "flag": "usa1859"
+     }
+    ],
+    "place": "St. Louis · 1874",
+    "stickers": [
+     {
+      "text": "ELEPHANT TEST",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1874, the Eads Bridge crossed the Mississippi River at St. Louis.",
+   "show": {
+    "k": "map",
+    "lon": -88.0,
+    "lat": 38.5,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "1874",
+    "labels": [
+     [
+      "St. Louis",
+      -90.2,
+      38.63,
+      14
+     ],
+     [
+      "Mississippi",
+      -90.8,
+      35.5,
+      -14
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It used steel on a huge scale, and Andrew Carnegie's bridge company built its steel arches.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "eads",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "eads",
+     "text": "James Eads, engineer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "But lots of people were scared it would collapse.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.45,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "lady",
+   "say": "Steel? Over the Mississippi? No thanks.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.5,
+      "mood": "scared",
+      "pose": "cross"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Folk wisdom said an elephant would never step onto an unsafe bridge.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "elephant",
+      "x": 0.45,
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.78,
+      "s": 0.5,
+      "label": "CIRCUS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So on June fourteenth, 1874, a circus elephant was led across while a big crowd cheered.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "elephant",
+      "x": 0.15,
+      "walk": [
+       0.15,
+       0.6
+      ]
+     },
+     {
+      "id": "lady",
+      "x": 0.78,
+      "mood": "shock"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "eads",
+   "say": "See? Perfectly safe.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "eads",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Two weeks later, fourteen locomotives rolled across too. The Eads Bridge still carries trains today.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "eads",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.68,
+      "s": 0.5,
+      "move": [
+       0.5,
+       1.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "elephant",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "eads",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "How do you prove a bridge is safe in 1874? Elephant.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #eadsbridge #stlouis #elephant #historytok",
+ "youtube_title": "They Tested a Bridge With an Elephant #shorts",
+ "tags": [
+  "eads bridge",
+  "st louis",
+  "elephant",
+  "andrew carnegie",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eads_Bridge",
+  "https://www.press.uillinois.edu/wordpress/200-years-of-illinois-eads-and-elephants/",
+  "https://www.pbs.org/wgbh/americanexperience/features/eads-st-louis-bridge-opening-and-disasters/",
+  "https://www.gracesguide.co.uk/Eads_Bridge_(St._Louis)"
+ ]
+}

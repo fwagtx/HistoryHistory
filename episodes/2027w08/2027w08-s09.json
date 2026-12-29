@@ -1,0 +1,250 @@
+{
+ "id": "2027w08-s09",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Cato Used a Fig to Push Rome Into War With Carthage",
+ "hook": "WAR OVER A FIG?",
+ "topic": "Cato the Elder",
+ "youtube_title": "Cato Used a Fig to Push Rome Into War With Carthage #shorts",
+ "music": "playful",
+ "tags": [
+  "cato the elder",
+  "carthago delenda est",
+  "carthage",
+  "third punic war",
+  "history shorts"
+ ],
+ "cast": {
+  "cato": {
+   "preset": "senator",
+   "skin": "light",
+   "hair": "bald",
+   "hairColor": "#CFC8B8",
+   "name": "Cato the Elder"
+  },
+  "rower1": {
+   "preset": "legionary",
+   "skin": "light"
+  },
+  "senator": {
+   "preset": "senator",
+   "skin": "light",
+   "hairColor": "#5A3A22"
+  }
+ },
+ "voices": {
+  "cato": "bm_george",
+  "senator": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A Roman senator used a fig to argue for war.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "cato",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "jar",
+      "x": 0.55,
+      "s": 0.25,
+      "label": "FIG"
+     }
+    ],
+    "place": "Rome · about 150 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Cato the Elder was a stern old senator who hated Carthage, Rome's old rival in North Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "cato",
+      "x": 0.4,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "cato",
+     "text": "Cato the Elder, Roman senator"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "One day, the story goes, he showed the Senate a big, fresh fig.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "cato",
+      "x": 0.3,
+      "pose": "present",
+      "mood": "smug"
+     },
+     {
+      "id": "senator",
+      "x": 0.68,
+      "pose": "think",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "senator",
+   "say": "What a fig! Where's it from?"
+  },
+  {
+   "who": "cato",
+   "say": "Carthage. Picked just two days ago."
+  },
+  {
+   "who": "N",
+   "say": "His point: Carthage was only a short sail away, and getting rich again.",
+   "show": {
+    "k": "map",
+    "lon": 11.5,
+    "lat": 39.5,
+    "z0": 2.0,
+    "z1": 2.3,
+    "date": "about 150 BC",
+    "labels": [
+     [
+      "ROME",
+      12.5,
+      41.9,
+      0
+     ],
+     [
+      "Carthage",
+      10.32,
+      36.85,
+      0
+     ]
+    ],
+    "route": [
+     [
+      12.3,
+      41.7
+     ],
+     [
+      12.0,
+      39.5
+     ],
+     [
+      11.0,
+      37.6
+     ],
+     [
+      10.32,
+      36.85
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Cato ended speech after speech with the same line.",
+   "show": {
+    "k": "quote",
+    "text": "In my opinion, Carthage must be destroyed.",
+    "who": "Cato the Elder, as reported by Plutarch, Life of Cato the Elder 27"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 149 BC, Rome went to war. Cato died that same year, but three years later, Carthage was gone.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.65,
+      "s": 0.6
+     },
+     {
+      "k": "fire",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "place": "Carthage · 146 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that got personal.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "cato",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "senator",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "A Roman senator waved a fig to argue for war.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #ancientrome #carthage #cato #historytok",
+ "sources": [
+  "https://lexundria.com/plut_cat_ma/27/prr",
+  "https://peterburk.github.io/pliny/ChaptersHtml/15.%20Book%20XV.%20The%20Natural%20History%20Of%20The%20Fruit-Trees./20.%20Chap.%2020.-Historical%20Anecdotes%20Connected%20With%20The%20Fig..html",
+  "https://en.wikipedia.org/wiki/Carthago_delenda_est",
+  "https://en.wikipedia.org/wiki/Cato_the_Elder"
+ ],
+ "thumbnail": {
+  "text": "CATO'S FIG SCARED ROME"
+ }
+}

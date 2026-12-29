@@ -1,0 +1,280 @@
+{
+ "id": "2027w08-s30",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "Carnegie's Partners Tried to Store Oil in a Giant Pit",
+ "hook": "A LAKE OF OIL",
+ "topic": "Andrew Carnegie",
+ "music": "playful",
+ "cast": {
+  "andy": {
+   "skin": "light",
+   "hat": "bowler",
+   "outfit": "suit",
+   "color": "#4A3A2A",
+   "hair": "short",
+   "hairColor": "#8A5A2A",
+   "beard": "goatee",
+   "name": "Andrew Carnegie (young man)"
+  },
+  "coleman": {
+   "preset": "businessman",
+   "hat": "tophat",
+   "beard": "full",
+   "hairColor": "#8A8A8A",
+   "name": "William Coleman"
+  }
+ },
+ "voices": {
+  "andy": "am_liam",
+  "coleman": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Andrew Carnegie's partners once saved oil for later in a giant hole.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "coleman",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.65,
+      "s": 0.4
+     },
+     {
+      "k": "barrel",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "place": "Oil Creek, Pennsylvania · 1860s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In the 1860s, Pennsylvania had a wild oil rush.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.55,
+      "s": 0.4
+     },
+     {
+      "k": "wagon",
+      "x": 0.78,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "andy",
+     "text": "Andrew Carnegie"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carnegie and his partners bought the Storey farm, home of famous oil wells, for forty thousand dollars.",
+   "show": {
+    "k": "card",
+    "label": "The Storey farm",
+    "big": "$40,000",
+    "sub": "the best deal Carnegie had made so far"
+   }
+  },
+  {
+   "who": "N",
+   "say": "His partner William Coleman had a plan.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "coleman",
+      "x": 0.45,
+      "mood": "smug",
+      "pose": "think"
+     }
+    ],
+    "tag": {
+     "id": "coleman",
+     "text": "William Coleman, partner"
+    }
+   }
+  },
+  {
+   "who": "coleman",
+   "say": "The oil will run out soon. Let's save some for later!",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "coleman",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "They dug a huge pit to hold a hundred thousand barrels, and waited for prices to jump.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy"
+     },
+     {
+      "id": "coleman",
+      "x": 0.6,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "100,000 BARRELS",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Coleman predicted it would be worth a million dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "coleman",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But the oil never ran out. They lost thousands of barrels and gave up.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "coleman",
+      "x": 0.35,
+      "mood": "sad",
+      "pose": "facepalm"
+     },
+     {
+      "id": "andy",
+      "x": 0.65,
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Luckily, the wells made a fortune, which helped pay for Carnegie's mills.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.72,
+      "s": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "coleman",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "They thought the oil would run out, so they saved some in a hole. Oops.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #andrewcarnegie #oil #moneyhistory #historytok",
+ "youtube_title": "Carnegie's Partners Tried to Store Oil in a Giant Pit #shorts",
+ "tags": [
+  "andrew carnegie",
+  "oil",
+  "storey farm",
+  "pennsylvania oil rush",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.gutenberg.org/cache/epub/17976/pg17976-images.html",
+  "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+  "https://www.pbs.org/wgbh/americanexperience/features/carnegie-timeline-rags-to-riches"
+ ],
+ "thumbnail": {
+  "text": "THEY STORED OIL IN A PIT"
+ }
+}

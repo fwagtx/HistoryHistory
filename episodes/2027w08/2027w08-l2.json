@@ -1,0 +1,2194 @@
+{
+ "id": "2027w08-l2",
+ "format": "long",
+ "date": "2027-02-24",
+ "title": "The Weirdest Laws in History",
+ "music": "playful",
+ "cast": {
+  "judge": {
+   "preset": "judge",
+   "name": "Judge of Falaise"
+  },
+  "clerk": {
+   "preset": "monk",
+   "name": "Court clerk"
+  },
+  "pig": {
+   "animal": "pig",
+   "mood": "smug"
+  },
+  "rat": {
+   "animal": "rat",
+   "mood": "smug"
+  },
+  "chassenee": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "outfit": "robe",
+   "color": "#1E1C1B",
+   "hat": "coif",
+   "hatColor": "#1E1C1B",
+   "hold": "book",
+   "name": "Bartholomew Chassenée"
+  },
+  "pitt": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#E8E4DC",
+   "outfit": "coat",
+   "color": "#2A2A3A",
+   "name": "William Pitt the Younger"
+  },
+  "hatter": {
+   "preset": "merchant",
+   "apron": true,
+   "name": "London hatter"
+  },
+  "gent": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "outfit": "coat",
+   "color": "#3A5A3A",
+   "hat": "tricorn",
+   "hatColor": "#1E1C1B",
+   "name": "Customer"
+  },
+  "nero": {
+   "preset": "roman",
+   "hat": "laurel",
+   "hairColor": "#B8642E",
+   "beard": "goatee",
+   "color": "#6A2A6A",
+   "name": "Emperor Nero"
+  },
+  "dealer": {
+   "preset": "merchant",
+   "name": "Dye seller"
+  },
+  "elizabeth": {
+   "preset": "elizabeth1",
+   "name": "Queen Elizabeth I"
+  },
+  "vespasian": {
+   "preset": "roman",
+   "hat": "laurel",
+   "hair": "bald",
+   "color": "#7A2A2A",
+   "name": "Emperor Vespasian"
+  },
+  "titus": {
+   "preset": "roman",
+   "hair": "curly",
+   "hairColor": "#3A2A1E",
+   "name": "Titus, his son"
+  },
+  "peter": {
+   "skin": "light",
+   "hair": "curly",
+   "hairColor": "#2A1E16",
+   "stache": "thin",
+   "outfit": "napoleon",
+   "color": "#2F5A3A",
+   "hat": "tricorn",
+   "hatColor": "#1E1C1B",
+   "name": "Peter the Great"
+  },
+  "boyar": {
+   "preset": "noble",
+   "beard": "long",
+   "hat": "mongol",
+   "hatColor": "#5A3A2A",
+   "name": "Russian noble"
+  },
+  "william": {
+   "preset": "king",
+   "hair": "long",
+   "hairColor": "#2A1E16",
+   "name": "King William III"
+  },
+  "owner": {
+   "preset": "peasant",
+   "name": "Homeowner"
+  },
+  "mayor": {
+   "preset": "puritan",
+   "name": "Mayor of Canterbury"
+  },
+  "shopkeeper": {
+   "preset": "peasantW",
+   "apron": true,
+   "name": "Shopkeeper"
+  },
+  "magistrate": {
+   "preset": "puritan",
+   "beard": "goatee",
+   "name": "Puritan magistrate"
+  },
+  "colonist": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "name": "Colonist"
+  },
+  "farmer": {
+   "preset": "farmer",
+   "name": "Vineyard farmer"
+  },
+  "filliol": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#5A4632",
+   "outfit": "robe",
+   "color": "#2A2A44",
+   "hat": "coif",
+   "hatColor": "#1E1C1B",
+   "name": "Antoine Filliol, the weevils' lawyer"
+  }
+ },
+ "voices": {
+  "judge": "bm_george",
+  "clerk": "am_puck",
+  "chassenee": "bm_lewis",
+  "hatter": "bm_daniel",
+  "gent": "am_liam",
+  "nero": "am_fenrir",
+  "dealer": "am_echo",
+  "titus": "am_eric",
+  "vespasian": "bm_fable",
+  "mayor": "am_adam",
+  "shopkeeper": "bf_emma",
+  "magistrate": "am_onyx",
+  "colonist": "af_heart"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "The year is 1386. Falaise, a town in northern France. The court is in session.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "neutral"
+     },
+     {
+      "id": "clerk",
+      "x": 0.7,
+      "pose": "hold",
+      "hold": "scroll"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.45,
+      "flag": "france_royal"
+     }
+    ],
+    "place": "Falaise, France · 1386"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The judge is ready. The crowd is ready. The executioner has been paid.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.25,
+      "mood": "shock"
+     },
+     {
+      "id": "peasantW",
+      "x": 0.5,
+      "mood": "shock"
+     },
+     {
+      "id": "farmer",
+      "x": 0.75,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.9,
+      "s": 0.4,
+      "text": "TRIAL TODAY"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "And the accused? A pig. Dressed in a jacket and trousers.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "pig",
+      "x": 0.55,
+      "mood": "smug",
+      "enter": "pop"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "THE ACCUSED",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "cam": "close",
+    "focus": "pig"
+   }
+  },
+  {
+   "who": "clerk",
+   "say": "Your Honor, the defendant is a pig.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "shock"
+     },
+     {
+      "id": "judge",
+      "x": 0.7,
+      "pose": "hips",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "clerk"
+   }
+  },
+  {
+   "who": "judge",
+   "say": "Then the pig will answer to the law, like everyone else."
+  },
+  {
+   "who": "N",
+   "say": "This really happened. And it was far from the only weird law in history.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "smug"
+     },
+     {
+      "id": "pig",
+      "x": 0.62
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Today: taxes on hats, windows, pee and beards. Purple only for emperors. And the time Christmas was against the law.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.2,
+      "pose": "present",
+      "mood": "smug"
+     },
+     {
+      "id": "nero",
+      "x": 0.45,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "magistrate",
+      "x": 0.7,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "snow"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Every one of these was a real law. When a story is only a legend, I'll tell you."
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "title",
+    "text": "The Weirdest Laws in History",
+    "sub": "Seven real laws that sound made up",
+    "cast": [
+     {
+      "id": "pig",
+      "x": 0.86,
+      "mood": "smug",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "7",
+    "title": "Britain Taxed Hats"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number seven. Britain, 1784. The country is broke after losing a war in America.",
+   "show": {
+    "k": "flag",
+    "flag": "uk1606",
+    "label": "GREAT BRITAIN",
+    "sub": "1784",
+    "bg": "town"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The prime minister is William Pitt the Younger. He got the job at just twenty-four, and he needs money.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.78,
+      "s": 0.5
+     },
+     {
+      "k": "moneypile",
+      "x": 0.2,
+      "s": 0.35
+     }
+    ],
+    "tag": {
+     "id": "pitt",
+     "text": "William Pitt the Younger, prime minister"
+    },
+    "place": "London, Britain · 1784"
+   }
+  },
+  {
+   "who": "N",
+   "say": "His idea: tax men's hats. Rich men own lots of fancy hats, so the rich pay more. Simple!",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "gent",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.88,
+      "s": 0.45,
+      "text": "HATS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "HAT TAX",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Every hat had to carry a paper tax stamp inside, and every hat shop needed a license and a sign.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "hatter",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "DEALER IN HATS BY RETAIL"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The tax went up with the price: threepence for a cheap hat, up to two shillings for an expensive one."
+  },
+  {
+   "who": "gent",
+   "say": "Two shillings extra? For a hat?",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "hatter",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "gent"
+   }
+  },
+  {
+   "who": "hatter",
+   "say": "It's a fancy hat, sir. Fancy hats pay the top rate."
+  },
+  {
+   "who": "N",
+   "say": "Skipping the tax meant heavy fines. But forging the hat stamp? That could get you the death penalty.",
+   "show": {
+    "k": "card",
+    "label": "Top hat tax, for hats over 12 shillings",
+    "big": "2 SHILLINGS",
+    "sub": "Forging the stamp could mean death",
+    "cast": [
+     {
+      "id": "gent",
+      "x": 0.82,
+      "mood": "scared",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Why so harsh? A fake stamp meant stealing straight from the government's money."
+  },
+  {
+   "who": "N",
+   "say": "The hat tax lasted until 1811. And Britain also taxed gloves, wallpaper, hair powder, and even bricks.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.7,
+      "s": 0.45,
+      "label": "GLOVES"
+     },
+     {
+      "k": "wall",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1784–1811",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So Pitt's simple idea turned every hat in Britain into a tax receipt you wore on your head."
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "6",
+    "title": "Purple Was for Emperors Only"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number six. Ancient Rome, where wearing the wrong color could get you in serious trouble.",
+   "show": {
+    "k": "flag",
+    "flag": "rome",
+    "label": "ANCIENT ROME",
+    "sub": "Purple laws, 1st–4th century AD",
+    "bg": "rome"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The best purple dye came from sea snails, made in places like Tyre, a port city in today's Lebanon.",
+   "show": {
+    "k": "map",
+    "lon": 24,
+    "lat": 38,
+    "z0": 1.5,
+    "z1": 1.8,
+    "date": "1st century AD",
+    "labels": [
+     [
+      "ROME",
+      12.5,
+      41.9,
+      0
+     ],
+     [
+      "TYRE",
+      35.2,
+      33.3,
+      0
+     ]
+    ],
+    "route": [
+     [
+      35.2,
+      33.3
+     ],
+     [
+      25,
+      34.5
+     ],
+     [
+      15,
+      37.5
+     ],
+     [
+      12.5,
+      41.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One historian counts about twelve thousand snails for one and a half grams of dye. That's barely enough to trim one robe.",
+   "show": {
+    "k": "card",
+    "label": "Snails crushed for about 1.4 grams of dye",
+    "big": "12,000",
+    "sub": "Enough to trim one garment",
+    "cast": [
+     {
+      "id": "dealer",
+      "x": 0.82,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So purple meant power. Senators wore a purple stripe. Generals in a victory parade wore all purple.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "senator",
+      "x": 0.3,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "legionary",
+      "x": 0.65,
+      "pose": "salute"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "place": "Rome · 1st century AD"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Think of it like a designer logo today. Even a little purple told everyone you were somebody."
+  },
+  {
+   "who": "N",
+   "say": "Then Emperor Nero banned some purple dyes. The Roman writer Suetonius says he set a trap.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.45,
+      "pose": "point",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "throne",
+      "x": 0.75,
+      "s": 0.55
+     }
+    ],
+    "tag": {
+     "id": "nero",
+     "text": "Emperor Nero"
+    }
+   }
+  },
+  {
+   "who": "nero",
+   "say": "Sell a little purple on market day. Then we'll see who buys.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "dealer",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ],
+    "cam": "close",
+    "focus": "nero"
+   }
+  },
+  {
+   "who": "dealer",
+   "say": "And when they buy it?"
+  },
+  {
+   "who": "nero",
+   "say": "Then I shut down every dye shop in the city."
+  },
+  {
+   "who": "N",
+   "say": "And that's what he did. By the fourth century AD, only the emperor himself could wear true purple.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.5,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "statue",
+      "x": 0.2,
+      "s": 0.45
+     },
+     {
+      "k": "column",
+      "x": 0.82,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "EMPEROR ONLY",
+      "at": 1.2,
+      "color": "#6A2A8A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Centuries later, England had purple rules too. In 1574, Queen Elizabeth the First ruled that only the royal family could wear purple silk.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "elizabeth",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.45,
+      "flag": "uk1606"
+     }
+    ],
+    "tag": {
+     "id": "elizabeth",
+     "text": "Queen Elizabeth I"
+    },
+    "place": "Greenwich, England · 1574"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Same goal as Rome: you should be able to tell who matters just by looking at their clothes. Those rules lasted until 1604."
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "5",
+    "title": "Taxes on Pee and Beards"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number five is a double. First, Emperor Vespasian, who ruled Rome from AD sixty-nine.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "vespasian",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "vespasian",
+     "text": "Emperor Vespasian"
+    },
+    "place": "Rome · about AD 70"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Romans collected urine from public toilets, because it was useful for cleaning clothes and making leather. So he taxed it.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.6,
+      "s": 0.4,
+      "label": "URINE"
+     },
+     {
+      "k": "barrel",
+      "x": 0.82,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His son Titus thought this was beneath an emperor."
+  },
+  {
+   "who": "titus",
+   "say": "Father, a tax on pee? That's disgusting.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "titus",
+      "x": 0.32,
+      "pose": "facepalm",
+      "mood": "angry"
+     },
+     {
+      "id": "vespasian",
+      "x": 0.68,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "coin"
+     }
+    ],
+    "cam": "close",
+    "focus": "titus"
+   }
+  },
+  {
+   "who": "vespasian",
+   "say": "Smell this coin. Does it stink?"
+  },
+  {
+   "who": "N",
+   "say": "That story comes from Suetonius, and it's where the saying \"money doesn't stink\" comes from.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "vespasian",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.78,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "MONEY DOESN'T STINK",
+      "at": 1.3,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Second: Russia, 1698. Peter the Great, Russia's young tsar, comes home from Western Europe, where men shave.",
+   "show": {
+    "k": "map",
+    "lon": 22,
+    "lat": 54,
+    "z0": 1.3,
+    "z1": 1.6,
+    "date": "1698",
+    "labels": [
+     [
+      "MOSCOW",
+      37.6,
+      55.75,
+      0
+     ],
+     [
+      "AMSTERDAM",
+      4.9,
+      52.4,
+      0
+     ],
+     [
+      "LONDON",
+      -0.1,
+      51.5,
+      0
+     ]
+    ],
+    "route": [
+     [
+      -0.1,
+      51.5
+     ],
+     [
+      4.9,
+      52.4
+     ],
+     [
+      16.4,
+      48.2
+     ],
+     [
+      37.6,
+      55.75
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At his welcome-home party, Peter grabbed a razor and shaved some of his nobles himself."
+  },
+  {
+   "who": "N",
+   "say": "So Russian men who wanted to keep their beards had to pay a yearly tax, and they got a token to prove it.",
+   "show": {
+    "k": "scene",
+    "bg": "snow",
+    "cast": [
+     {
+      "id": "peter",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "smug",
+      "hold": "coin"
+     },
+     {
+      "id": "boyar",
+      "x": 0.68,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.88,
+      "s": 0.45,
+      "flag": "russia"
+     }
+    ],
+    "tag": {
+     "id": "peter",
+     "text": "Peter the Great"
+    },
+    "place": "Moscow, Russia · 1698"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The beard tax lasted until 1772. Peter's whole point? Make Russia look modern, one chin at a time.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "peter",
+      "x": 0.45,
+      "pose": "hips",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1698–1772",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "4",
+    "title": "The Tax on Daylight"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number four. England, 1696. King William the Third has a money problem.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "william",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "william",
+     "text": "King William III"
+    },
+    "place": "London, England · 1696"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Crooks had been shaving silver off the edges of coins, and the old coins all had to be replaced.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.7,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "CLIPPED COINS",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "People hated the idea of an income tax. Nobody wanted the government knowing what they earned.",
+   "show": {
+    "k": "map",
+    "lon": -1.8,
+    "lat": 52.6,
+    "z0": 2.4,
+    "z1": 2.9,
+    "date": "1696",
+    "labels": [
+     [
+      "ENGLAND",
+      -1.5,
+      52.6,
+      0
+     ],
+     [
+      "WALES",
+      -3.7,
+      52.3,
+      0
+     ],
+     [
+      "LONDON",
+      -0.1,
+      51.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So instead, they taxed something you can count from the street: windows.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "william",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.55
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WINDOW TAX",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "That made it easy. The tax man never had to step inside. He just stood outside and counted."
+  },
+  {
+   "who": "N",
+   "say": "Every house paid a basic fee, and houses with more than ten windows paid extra.",
+   "show": {
+    "k": "card",
+    "label": "The window tax lasted",
+    "big": "155 YEARS",
+    "sub": "1696 to 1851",
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.82,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "People grumbled that it was a tax on light and air."
+  },
+  {
+   "who": "owner",
+   "say": "Twelve windows? Then I'll have ten. Pass me the bricks.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "hammer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.72,
+      "s": 0.55
+     },
+     {
+      "k": "wall",
+      "x": 0.9,
+      "s": 0.35
+     }
+    ],
+    "cam": "close",
+    "focus": "owner"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Some owners really did brick up windows. But many blocked windows you see today were built that way just for looks.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.6,
+      "s": 0.5
+     },
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NOT ALWAYS A TAX DODGE",
+      "at": 1.4,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Doctors said dark, stuffy homes made people sick. Finally, on July 24th, 1851, the window tax was gone.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "physician",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "owner",
+      "x": 0.68,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "place": "London · 1851"
+   }
+  },
+  {
+   "who": "N",
+   "say": "And the brick tax? It was charged per brick. So brickmakers just made bigger bricks.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.72,
+      "s": 0.55,
+      "label": "BIG BRICKS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "TAXED PER BRICK",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The government noticed. In 1803 it charged double for extra-large bricks. Nice try, everyone."
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "3",
+    "title": "England Cancelled Christmas"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number three. England, the 1640s. Strict Protestants called Puritans now run Parliament.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "magistrate",
+      "x": 0.4,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "place": "England · 1640s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "They said Christmas wasn't in the Bible, and that it had become an excuse for drinking and partying.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.3,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "goblet"
+     },
+     {
+      "id": "magistrate",
+      "x": 0.7,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So in 1647, Parliament abolished Christmas, along with Easter and other holy days.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "magistrate",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug",
+      "hold": "scroll"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.5,
+      "text": "NO CHRISTMAS"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1647",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "On Christmas Day in Canterbury, the mayor ordered the shops to open as usual. The town didn't like that.",
+   "show": {
+    "k": "map",
+    "lon": -0.5,
+    "lat": 52.0,
+    "z0": 2.6,
+    "z1": 3.1,
+    "date": "Christmas Day, 1647",
+    "labels": [
+     [
+      "CANTERBURY",
+      1.08,
+      51.28,
+      0
+     ],
+     [
+      "LONDON",
+      -0.1,
+      51.5,
+      -40
+     ]
+    ]
+   }
+  },
+  {
+   "who": "mayor",
+   "say": "It's a normal working day. Open your shop!",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "mayor",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "shopkeeper",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.9,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "cam": "close",
+    "focus": "mayor",
+    "place": "Canterbury, England · 1647"
+   }
+  },
+  {
+   "who": "shopkeeper",
+   "say": "It's Christmas, Mister Mayor. I'm closed."
+  },
+  {
+   "who": "N",
+   "say": "Crowds rioted, and similar riots hit other towns too. People often blame Oliver Cromwell, but it was Parliament's law.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.25,
+      "pose": "fist",
+      "mood": "shout"
+     },
+     {
+      "id": "shopkeeper",
+      "x": 0.5,
+      "pose": "fist",
+      "mood": "shout"
+     },
+     {
+      "id": "mayor",
+      "x": 0.78,
+      "pose": "scared",
+      "mood": "scared"
+     }
+    ],
+    "fx": [
+     "snow",
+     "dust"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The ban lasted until 1660, when King Charles the Second took the throne, and Christmas came back.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "king",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.78,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1647–1660",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So for about thirteen years, December twenty-fifth was officially just another working day."
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "2",
+    "title": "A Fine for Celebrating Christmas"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number two. Across the ocean, Puritans had also settled Massachusetts, in New England.",
+   "show": {
+    "k": "map",
+    "lon": -74,
+    "lat": 42,
+    "z0": 1.8,
+    "z1": 2.3,
+    "date": "1659",
+    "labels": [
+     [
+      "BOSTON",
+      -71.06,
+      42.36,
+      0
+     ],
+     [
+      "NEW ENGLAND",
+      -71.5,
+      44.5,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Their reasons were the same: Christmas isn't in the Bible, and people used it as an excuse to party."
+  },
+  {
+   "who": "N",
+   "say": "In 1659, their lawmakers passed a ban of their own. Here are the actual words.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "magistrate",
+      "x": 0.45,
+      "pose": "hold",
+      "mood": "neutral",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.5,
+      "text": "LAW OF 1659"
+     }
+    ],
+    "tag": {
+     "id": "magistrate",
+     "text": "Puritan magistrate"
+    },
+    "place": "Boston, Massachusetts · 1659"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Anyone caught celebrating, by skipping work, feasting or \"any other way\", was fined five shillings.",
+   "show": {
+    "k": "quote",
+    "text": "...observing any such day as Christmas or the like, either by forbearing of labor, feasting, or any other way...",
+    "who": "Massachusetts Bay Colony law, 1659"
+   }
+  },
+  {
+   "who": "magistrate",
+   "say": "Is that a pie? On December twenty-fifth?",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "magistrate",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "colonist",
+      "x": 0.68,
+      "pose": "hold",
+      "mood": "scared",
+      "hold": "bread"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "snow"
+    ],
+    "cam": "close",
+    "focus": "magistrate"
+   }
+  },
+  {
+   "who": "colonist",
+   "say": "It's... just a pie. A totally normal, not-Christmas pie."
+  },
+  {
+   "who": "N",
+   "say": "One historian found no record of anyone actually being fined. But the law stayed on the books for twenty-two years.",
+   "show": {
+    "k": "card",
+    "label": "Fine for celebrating Christmas",
+    "big": "5 SHILLINGS",
+    "sub": "Massachusetts, 1659–1681",
+    "cast": [
+     {
+      "id": "colonist",
+      "x": 0.82,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1681, King Charles the Second's government pushed the colony to drop it. Christmas didn't become a holiday there until 1856.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "colonist",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.5,
+      "flag": "uk1606"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1659–1681",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "hold": 2.5,
+   "show": {
+    "k": "list",
+    "n": "1",
+    "title": "Putting Animals on Trial"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Number one. Remember our pig? For about five hundred years, European courts put animals on trial.",
+   "show": {
+    "k": "map",
+    "lon": 2.5,
+    "lat": 47.6,
+    "z0": 2.2,
+    "z1": 2.7,
+    "date": "1300s–1500s",
+    "labels": [
+     [
+      "FALAISE",
+      -0.2,
+      48.9,
+      0
+     ],
+     [
+      "AUTUN",
+      4.3,
+      46.95,
+      0
+     ],
+     [
+      "PARIS",
+      2.35,
+      48.85,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In Falaise, a pig had attacked a small child, and the child died. So the pig got a real trial.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "pig",
+      "x": 0.68,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.9,
+      "s": 0.4,
+      "flag": "france_royal"
+     }
+    ],
+    "place": "Falaise, France · 1386"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was found guilty, dressed in human clothes, and hanged in the town square. We even know what the executioner was paid, from his receipt.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "peasant",
+      "x": 0.3,
+      "mood": "shock"
+     },
+     {
+      "id": "peasantW",
+      "x": 0.55,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.82,
+      "s": 0.45,
+      "text": "RECEIPT"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1386",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The scene was even painted on the wall of the town's church. That painting was whitewashed over in the 1800s."
+  },
+  {
+   "who": "N",
+   "say": "Why? People back then believed every harm needed a trial, a verdict and a punishment, even when the killer was an animal.",
+   "show": {
+    "k": "scene",
+    "bg": "church",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Pests got lawyers too. In Autun, rats were charged with eating the barley crop.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "rat",
+      "x": 0.4,
+      "mood": "smug"
+     },
+     {
+      "id": "farmer",
+      "x": 0.7,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ],
+    "place": "Autun, France · early 1500s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The rats, of course, did not show up for court."
+  },
+  {
+   "who": "judge",
+   "say": "The rats were summoned. Why aren't they here?",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.32,
+      "pose": "hips",
+      "mood": "angry"
+     },
+     {
+      "id": "chassenee",
+      "x": 0.68,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "judge",
+    "tag": {
+     "id": "chassenee",
+     "text": "Bartholomew Chassenée, lawyer"
+    }
+   }
+  },
+  {
+   "who": "chassenee",
+   "say": "Your Honor, the road is full of the town's cats. It isn't safe for my clients."
+  },
+  {
+   "who": "N",
+   "say": "That's how the story is told centuries later, and the dates vary. But the lawyer, Bartholomew Chassenée, was real, and it made him famous.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "chassenee",
+      "x": 0.45,
+      "pose": "cheer",
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "And in 1587, in Saint-Julien, villagers took weevils, tiny beetles, to court for eating their vines.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tree",
+      "x": 0.75,
+      "s": 0.5
+     },
+     {
+      "k": "sign",
+      "x": 0.9,
+      "s": 0.4,
+      "text": "VINEYARD"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WEEVILS",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "Saint-Julien, France · 1587"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The village even offered the bugs their own patch of land. The weevils' lawyer said no. The land wasn't good enough.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "filliol",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "smug"
+     },
+     {
+      "id": "farmer",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The verdict? We don't know. The last pages of the court record are missing.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "clerk",
+      "x": 0.45,
+      "pose": "shrug",
+      "mood": "shock",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "?"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Hundreds of animal trials are on record, mostly in France. So for centuries, if you were a pig, a rat or a bug, you could end up with a lawyer."
+  },
+  {
+   "who": "N",
+   "say": "So what do all seven have in common? Each one made perfect sense to somebody at the time. Raise money. Keep order. Keep the powerful looking powerful.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.2,
+      "pose": "shrug",
+      "mood": "smug"
+     },
+     {
+      "id": "nero",
+      "x": 0.4,
+      "pose": "hips",
+      "mood": "smug"
+     },
+     {
+      "id": "peter",
+      "x": 0.6,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "pig",
+      "x": 0.82,
+      "mood": "smug"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One warning, though. The internet is full of fake laws, like \"it's still illegal to do this in some town.\" Many of those are myths. Always check."
+  },
+  {
+   "who": "N",
+   "say": "Next up: Andrew Carnegie, the boy who earned a dollar twenty a week and became the richest man in the world. Subscribe so you don't miss it.",
+   "show": {
+    "k": "end",
+    "next": "Andrew Carnegie: From $1.20 a Week to Richest Man in the World",
+    "cast": [
+     {
+      "id": "pig",
+      "x": 0.3,
+      "mood": "happy"
+     },
+     {
+      "id": "magistrate",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "description": "A pig on trial in a jacket and trousers, a tax on hats with the death penalty for forged stamps, purple only for emperors, taxes on pee and beards, a tax on windows, and the years when Christmas was against the law in England and Massachusetts. Here are the weirdest real laws in history, counted down from seven to one, with legends labelled as legends. Chapters are added automatically.\n\n#history #weirdlaws #funnyhistory #animatedhistory #historypros",
+ "thumbnail": {
+  "style": "redbox",
+  "title": "ILLEGAL?!",
+  "bg": "village",
+  "lines": [
+   "CHRISTMAS",
+   "ILLEGAL?!"
+  ],
+  "main": {
+   "id": "magistrate",
+   "mood": "angry"
+  },
+  "second": {
+   "id": "colonist",
+   "mood": "scared",
+   "hold": "bread"
+  }
+ },
+ "youtube_title": "The Weirdest Laws in History",
+ "tags": [
+  "weird laws",
+  "weirdest laws in history",
+  "window tax",
+  "hat tax",
+  "christmas ban",
+  "puritans",
+  "animal trials",
+  "falaise pig",
+  "tyrian purple",
+  "nero",
+  "beard tax",
+  "vespasian",
+  "funny history",
+  "animated history",
+  "history pros"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hat_tax",
+  "https://fee.org/articles/5-of-historys-most-ludicrous-taxes/",
+  "https://en.wikipedia.org/wiki/William_Pitt_the_Younger",
+  "https://en.wikipedia.org/wiki/Tyrian_purple",
+  "https://lexundria.com/suet_nero/32/r",
+  "https://www.laphamsquarterly.org/node/7906",
+  "https://www.shakespearesglobe.com/discover/blogs-and-features/2019/04/16/elizabethan-sumptuary-laws-fashion-policing-in-shakespeares-england/",
+  "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html",
+  "https://en.wikipedia.org/wiki/Pecunia_non_olet",
+  "https://en.wikipedia.org/wiki/Beard_tax",
+  "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+  "https://en.wikipedia.org/wiki/Window_tax",
+  "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/",
+  "https://en.wikipedia.org/wiki/Brick_tax",
+  "https://scottishbrickhistory.co.uk/brick-tax-1784-1850",
+  "https://www.olivercromwell.org/wordpress/?p=1820",
+  "https://ials.blogs.sas.ac.uk/2021/12/22/on-this-day-25-december-1647-christmas-was-cancelled/",
+  "https://www.history.com/articles/when-massachusetts-banned-christmas",
+  "https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html",
+  "https://hds.harvard.edu/news/2021/12/15/when-boston-banned-christmas",
+  "https://en.wikipedia.org/wiki/Animal_trial",
+  "https://www.popsci.com/environment/pig-trials-medieval/",
+  "https://daily.jstor.org/when-societies-put-animals-on-trial",
+  "https://en.wikipedia.org/wiki/Barth%C3%A9lemy_de_Chasseneuz",
+  "https://www.discoverwildlife.com/wildlife/insects-invertebrates/weevil-trial",
+  "https://gutenberg.org/files/43286/old/43286-h/43286-h.htm"
+ ]
+}

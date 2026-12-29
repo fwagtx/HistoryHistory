@@ -1,0 +1,253 @@
+{
+ "id": "2027w08-s16",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "Britain Taxed Wallpaper, So People Painted Their Own",
+ "hook": "THEY TAXED WALLPAPER",
+ "topic": "Wallpaper Tax",
+ "music": "playful",
+ "cast": {
+  "anne": {
+   "preset": "queen",
+   "hairColor": "#6A4A2A",
+   "name": "Queen Anne"
+  },
+  "lady": {
+   "preset": "peasantW",
+   "name": "Homeowner"
+  },
+  "seller": {
+   "preset": "merchant",
+   "name": "Paper seller"
+  }
+ },
+ "voices": {
+  "lady": "bf_emma",
+  "seller": "am_echo"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1712, Britain started taxing wallpaper.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "anne",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WALLPAPER TAX",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "London, Britain · 1712",
+    "tag": {
+     "id": "anne",
+     "text": "Queen Anne"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Queen Anne's government needed money, and fancy patterned wallpaper was a luxury.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "anne",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So paper that was printed, painted or patterned got taxed by the square yard.",
+   "show": {
+    "k": "card",
+    "label": "Wallpaper tax began at",
+    "big": "1 PENNY",
+    "sub": "per square yard, 1712",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.78,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But plain paper wasn't taxed.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "seller",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.72,
+      "s": 0.45,
+      "label": "PLAIN PAPER"
+     }
+    ]
+   }
+  },
+  {
+   "who": "lady",
+   "say": "Plain paper, please. I'll add the pattern myself.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "seller",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "lady"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So some people bought plain paper and decorated it at home, often with stencils.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.4,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "pen"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.72,
+      "s": 0.5,
+      "empty": true
+     }
+    ],
+    "stickers": [
+     {
+      "text": "DIY WALLPAPER",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The tax rose over the years, and it wasn't scrapped until 1836.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.72,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1712–1836",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So for over a hundred years, pretty walls came with a tax bill. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "anne",
+      "x": 0.68,
+      "pose": "wave",
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Britain taxed wallpaper for 124 years. People got crafty.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #wallpapertax #britishhistory #funnyhistory #historytok",
+ "youtube_title": "Britain Taxed Wallpaper, So People Painted Their Own #shorts",
+ "tags": [
+  "wallpaper tax",
+  "queen anne",
+  "british history",
+  "weird taxes",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wallpaper_tax",
+  "https://www.vam.ac.uk/articles/a-brief-history-of-wallpaper",
+  "https://fee.org/articles/5-of-historys-most-ludicrous-taxes/",
+  "https://www.designingbuildings.co.uk/wiki/Wallpaper_Tax"
+ ]
+}

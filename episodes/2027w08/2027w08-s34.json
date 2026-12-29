@@ -1,0 +1,257 @@
+{
+ "id": "2027w08-s34",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "Carnegie Paid to Change English Spelling",
+ "hook": "HE PAID TO FIX SPELLING",
+ "topic": "Simplified Spelling",
+ "music": "playful",
+ "cast": {
+  "carnegie": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Andrew Carnegie"
+  },
+  "roosevelt": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "glasses": "round",
+   "stache": "bush",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "name": "Theodore Roosevelt"
+  }
+ },
+ "voices": {
+  "carnegie": "bm_daniel",
+  "roosevelt": "am_fenrir"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Steel tycoon Andrew Carnegie once paid experts to make English spelling simpler.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "smug",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "THRU"
+     }
+    ],
+    "place": "New York · 1906",
+    "stickers": [
+     {
+      "text": "THROUGH → THRU",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1906, Carnegie decided English spelling was a mess. Honestly? Fair.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.45,
+      "mood": "angry",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.78,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "carnegie",
+     "text": "Andrew Carnegie"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "He funded the Simplified Spelling Board, which made a list of three hundred easier spellings.",
+   "show": {
+    "k": "card",
+    "label": "Simplified Spelling Board, 1906",
+    "big": "300 WORDS",
+    "sub": "\"though\" → \"tho\", \"thorough\" → \"thoro\""
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then President Theodore Roosevelt ordered the government's printers to use them.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "roosevelt",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.55,
+      "flag": "usa1859"
+     }
+    ],
+    "tag": {
+     "id": "roosevelt",
+     "text": "President Theodore Roosevelt"
+    }
+   }
+  },
+  {
+   "who": "roosevelt",
+   "say": "From now on, it's thru!",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "roosevelt",
+      "x": 0.5,
+      "mood": "shout",
+      "pose": "fist"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Newspapers laughed at him, and Congress voted to stick with normal dictionary spelling.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "roosevelt",
+      "x": 0.4,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "NO THANKS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "By December 1906, Roosevelt dropped the order.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "roosevelt",
+      "x": 0.45,
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "THROUGH"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carnegie kept paying for the board for years, but most of the new spellings never caught on.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "sad",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "moneypile",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "roosevelt",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Carnegie and Teddy Roosevelt tried to make 'through' into 'thru'.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #andrewcarnegie #spelling #teddyroosevelt #historytok",
+ "youtube_title": "Carnegie Paid to Change English Spelling #shorts",
+ "tags": [
+  "simplified spelling board",
+  "andrew carnegie",
+  "theodore roosevelt",
+  "spelling",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Simplified_Spelling_Board",
+  "https://www.history.com/articles/theodore-roosevelt-spelling-controversy",
+  "https://www.theodorerooseveltcenter.org/subject/simplified-spelling-board",
+  "https://www.mentalfloss.com/history/presidents/when-theodore-roosevelt-tried-reform-english-language"
+ ]
+}

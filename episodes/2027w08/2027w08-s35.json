@@ -1,0 +1,261 @@
+{
+ "id": "2027w08-s35",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "A King Asked Carnegie for a Dinosaur",
+ "hook": "A DINOSAUR FOR THE KING",
+ "topic": "Dippy the Dinosaur",
+ "music": "playful",
+ "cast": {
+  "carnegie": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Andrew Carnegie"
+  },
+  "edward": {
+   "preset": "king",
+   "beard": "full",
+   "hairColor": "#9A9A9A",
+   "name": "King Edward VII"
+  },
+  "guide": {
+   "preset": "pioneer",
+   "hat": "cowboy",
+   "stache": "bush",
+   "name": "Fossil hunter"
+  }
+ },
+ "voices": {
+  "carnegie": "bm_daniel",
+  "edward": "bm_george"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "A king once asked Andrew Carnegie for a dinosaur. And he got one.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "edward",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "point"
+     },
+     {
+      "id": "carnegie",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.55,
+      "flag": "uk"
+     }
+    ],
+    "place": "Skibo Castle, Scotland · 1902",
+    "stickers": [
+     {
+      "text": "ONE DINOSAUR, PLEASE",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1899, fossil hunters paid by Carnegie dug up a giant long-necked dinosaur in Wyoming.",
+   "show": {
+    "k": "scene",
+    "bg": "desert",
+    "cast": [
+     {
+      "id": "guide",
+      "x": 0.35,
+      "mood": "shock",
+      "hold": "hammer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "rock",
+      "x": 0.7,
+      "s": 0.5
+     }
+    ],
+    "place": "Wyoming · 1899"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was named Diplodocus carnegii, after him. Its nickname is Dippy.",
+   "show": {
+    "k": "card",
+    "label": "Diplodocus carnegii",
+    "big": "DIPPY",
+    "sub": "named after Andrew Carnegie"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1902, King Edward the Seventh of Britain saw a drawing of the skeleton at Carnegie's Scottish castle.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "edward",
+      "x": 0.45,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "edward",
+     "text": "King Edward VII"
+    }
+   }
+  },
+  {
+   "who": "edward",
+   "say": "I'd like one of those for London, please.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "edward",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "carnegie",
+   "say": "One dinosaur, coming right up.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "cam": "close",
+    "tag": {
+     "id": "carnegie",
+     "text": "Andrew Carnegie"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The real bones stayed in Pittsburgh, so Carnegie paid for a full plaster copy.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.72,
+      "s": 0.5,
+      "label": "DINO BONES"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1905 it went on show in London's Natural History Museum. More copies went to museums across Europe and Latin America.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "edward",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.8,
+      "s": 0.55,
+      "flag": "uk"
+     }
+    ],
+    "place": "London · 1905",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "edward",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "carnegie",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "The king saw a drawing and wanted his own dinosaur.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #dinosaur #andrewcarnegie #naturalhistory #historytok",
+ "youtube_title": "A King Asked Carnegie for a Dinosaur #shorts",
+ "tags": [
+  "dippy",
+  "diplodocus",
+  "andrew carnegie",
+  "natural history museum",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dippy",
+  "https://www.nhm.ac.uk/discover/diplodocus-this-is-your-life.html",
+  "https://carnegiemnh.org/dippy-casts-abroad",
+  "https://www.smithsonianmag.com/science-nature/when-diplodocus-invaded-europe-73078460/"
+ ]
+}

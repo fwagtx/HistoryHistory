@@ -1,0 +1,297 @@
+{
+ "id": "2027w08-s27",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "Young Carnegie Ran a Railroad Without Permission",
+ "hook": "A CLERK RAN THE TRAINS",
+ "topic": "Andrew Carnegie",
+ "music": "playful",
+ "cast": {
+  "andy": {
+   "skin": "light",
+   "hat": "bowler",
+   "outfit": "suit",
+   "color": "#4A3A2A",
+   "hair": "short",
+   "hairColor": "#8A5A2A",
+   "beard": "goatee",
+   "name": "Andrew Carnegie (young man)"
+  },
+  "scott": {
+   "preset": "businessman",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "thin",
+   "name": "Tom Scott"
+  }
+ },
+ "voices": {
+  "andy": "am_liam",
+  "scott": "am_eric"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One morning, a young clerk secretly took charge of a whole railroad line.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "shout",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.72,
+      "s": 0.5
+     }
+    ],
+    "place": "Pennsylvania Railroad · 1850s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Andrew Carnegie worked for Tom Scott, a boss at the Pennsylvania Railroad.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.35,
+      "mood": "smug"
+     },
+     {
+      "id": "andy",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ],
+    "tag": {
+     "id": "scott",
+     "text": "Tom Scott, railroad boss"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "An accident blocked the line. Trains sat stuck everywhere, and Scott couldn't be found.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.6,
+      "s": 0.45
+     },
+     {
+      "k": "train",
+      "x": 0.82,
+      "s": 0.45,
+      "flip": true
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ALL TRAINS STUCK",
+      "at": 0.9,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Only the boss could give train orders. One mistake could get Andrew fired or worse.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "scared",
+      "pose": "think"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "FIRED? JAIL?",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "andy",
+   "say": "Death or Westminster Abbey.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "shout",
+      "pose": "fist"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "That's what he later said flashed through his head: total disaster, or total glory.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.4,
+      "mood": "neutral",
+      "pose": "hold"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He sent the orders in Scott's name and got every train moving safely.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.65,
+      "s": 0.5,
+      "move": [
+       0.5,
+       1.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "scott",
+   "say": "Well! How are matters?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.4,
+      "mood": "neutral"
+     },
+     {
+      "id": "andy",
+      "x": 0.7,
+      "mood": "scared"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scott checked everything, said nothing and walked away. But after that, he showed up on time.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "walk"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "RAILROAD OFFICE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "scott",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "His boss was missing and the trains were stuck, so the clerk took over.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #andrewcarnegie #railroad #moneyhistory #historytok",
+ "youtube_title": "Young Carnegie Ran a Railroad Without Permission #shorts",
+ "tags": [
+  "andrew carnegie",
+  "tom scott",
+  "pennsylvania railroad",
+  "trains",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.gutenberg.org/cache/epub/17976/pg17976-images.html",
+  "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+  "https://en.wikipedia.org/wiki/Thomas_A._Scott"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "2027w08-s33",
+ "format": "short",
+ "date": "2027-02-26",
+ "slot": "09:00",
+ "title": "Tchaikovsky Conducted Carnegie Hall's Opening Night",
+ "hook": "TCHAIKOVSKY OPENED IT",
+ "topic": "Carnegie Hall",
+ "music": "playful",
+ "cast": {
+  "carnegie": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Andrew Carnegie"
+  },
+  "tchai": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Pyotr Tchaikovsky"
+  }
+ },
+ "voices": {
+  "carnegie": "bm_daniel",
+  "tchai": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "One of the world's most famous concert halls opened with a Russian superstar on stage.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.72,
+      "s": 0.65,
+      "label": "MUSIC HALL"
+     }
+    ],
+    "place": "New York · 5 May 1891"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1891, steel tycoon Andrew Carnegie paid for most of a grand new music hall in New York.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "MUSIC HALL"
+     }
+    ],
+    "tag": {
+     "id": "carnegie",
+     "text": "Andrew Carnegie"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The building cost about one point one million dollars.",
+   "show": {
+    "k": "card",
+    "label": "The new hall",
+    "big": "$1.1 MILLION",
+    "sub": "mostly Carnegie's money"
+   }
+  },
+  {
+   "who": "carnegie",
+   "say": "Now we just need someone famous.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "think"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "So Pyotr Tchaikovsky, the Russian composer of Swan Lake, sailed over for his first visit to America.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.72,
+      "s": 0.5
+     },
+     {
+      "k": "flag",
+      "x": 0.15,
+      "s": 0.5,
+      "flag": "russia"
+     }
+    ],
+    "tag": {
+     "id": "tchai",
+     "text": "Pyotr Tchaikovsky, composer"
+    }
+   }
+  },
+  {
+   "who": "tchai",
+   "say": "I shall conduct my own music, of course.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On opening night, May fifth, 1891, he conducted his own grand march.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.45,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.78,
+      "s": 0.45,
+      "text": "OPENING NIGHT"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At first it was just called the Music Hall. A few years later, it was renamed Carnegie Hall.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.55,
+      "text": "CARNEGIE HALL"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more money history.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "carnegie",
+      "x": 0.7,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Carnegie Hall's very first night had a famous guest.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #carnegiehall #tchaikovsky #newyork #historytok",
+ "youtube_title": "Tchaikovsky Conducted Carnegie Hall's Opening Night #shorts",
+ "tags": [
+  "carnegie hall",
+  "tchaikovsky",
+  "new york",
+  "andrew carnegie",
+  "history shorts"
+ ],
+ "sources": [
+  "https://carnegiehall.org/Explore/Articles/2020/09/30/Five-Facts-About-Opening-Night",
+  "https://carnegiehall.org/About/Press/A-Short-History",
+  "https://en.wikipedia.org/wiki/Carnegie_Hall",
+  "https://www.soundandvision.com/content/may-5-1891-andrew-carnegie%E2%80%99s-music-hall-opens"
+ ]
+}

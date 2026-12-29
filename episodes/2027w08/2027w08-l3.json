@@ -1,0 +1,2896 @@
+{
+ "id": "2027w08-l3",
+ "format": "long",
+ "date": "2027-02-26",
+ "title": "Andrew Carnegie: From $1.20 a Week to Richest Man in the World",
+ "music": "playful",
+ "cast": {
+  "carnegie": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Andrew Carnegie"
+  },
+  "young": {
+   "preset": "child",
+   "skin": "light",
+   "hat": "cap",
+   "outfit": "rags",
+   "hairColor": "#8A5A2A",
+   "name": "Young Andrew Carnegie"
+  },
+  "andy": {
+   "skin": "light",
+   "hat": "bowler",
+   "outfit": "suit",
+   "color": "#4A3A2A",
+   "hair": "short",
+   "hairColor": "#8A5A2A",
+   "beard": "goatee",
+   "name": "Andrew Carnegie (young man)"
+  },
+  "mom": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#3A4A6A",
+   "hairColor": "#4A3A2A",
+   "name": "Margaret Carnegie"
+  },
+  "dad": {
+   "preset": "worker",
+   "hat": "cap",
+   "stache": "bush",
+   "hairColor": "#5A4A3A",
+   "apron": true,
+   "name": "William Carnegie"
+  },
+  "scott": {
+   "preset": "businessman",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "hair": "side",
+   "hairColor": "#3A2A1E",
+   "stache": "thin",
+   "name": "Tom Scott"
+  },
+  "morgan": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "suit",
+   "color": "#1E1C1B",
+   "stache": "bush",
+   "hair": "short",
+   "hairColor": "#6A6A6A",
+   "name": "J.P. Morgan"
+  },
+  "frick": {
+   "skin": "light",
+   "hat": "bowler",
+   "outfit": "suit",
+   "color": "#2A2A3A",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "name": "Henry Clay Frick"
+  },
+  "worker": {
+   "preset": "worker",
+   "hat": "cap",
+   "stache": "walrus",
+   "hairColor": "#3A2A1E",
+   "name": "Homestead steelworker"
+  },
+  "tchai": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1E1E22",
+   "beard": "full",
+   "hair": "short",
+   "hairColor": "#E8E4DA",
+   "name": "Pyotr Tchaikovsky"
+  },
+  "eads": {
+   "skin": "light",
+   "hat": "tophat",
+   "outfit": "coat",
+   "color": "#3A3A4A",
+   "beard": "goatee",
+   "hair": "side",
+   "hairColor": "#B8B4AA",
+   "name": "James Eads"
+  },
+  "lady": {
+   "preset": "peasantW",
+   "hat": "bonnet",
+   "outfit": "dress",
+   "color": "#8A3A5A",
+   "name": "St. Louis local"
+  },
+  "elephant": {
+   "animal": "elephant",
+   "mood": "happy"
+  },
+  "woodruff": {
+   "preset": "farmer",
+   "hat": "straw",
+   "beard": "full",
+   "hairColor": "#6A5A4A",
+   "name": "T.T. Woodruff"
+  },
+  "host": {
+   "preset": "host",
+   "name": "Host"
+  }
+ },
+ "voices": {
+  "carnegie": "bm_daniel",
+  "young": "am_puck",
+  "andy": "am_liam",
+  "mom": "bf_emma",
+  "dad": "am_echo",
+  "scott": "am_eric",
+  "morgan": "bm_lewis",
+  "frick": "am_fenrir",
+  "worker": "bm_george",
+  "tchai": "bm_lewis",
+  "eads": "bm_george",
+  "lady": "af_bella",
+  "woodruff": "am_fenrir"
+ },
+ "description": "Andrew Carnegie started work at thirteen for $1.20 a week and sold his steel company for $480 million in 1901. In between: a messenger boy who memorized Pittsburgh, a gamble with a railroad's train orders, a lake of oil, an elephant on a bridge and the Homestead Strike. Then he tried to give it all away.\n\nChapters are added automatically.\n\n#history #andrewcarnegie #moneyhistory #animatedhistory #funnyhistory",
+ "thumbnail": {
+  "style": "faces",
+  "title": "$1.20 → $480M",
+  "bg": "factory",
+  "faces": [
+   {
+    "id": "young",
+    "mood": "shock"
+   },
+   {
+    "id": "carnegie",
+    "mood": "happy"
+   }
+  ],
+  "grade": "warm"
+ },
+ "youtube_title": "Andrew Carnegie: From $1.20 a Week to Richest Man in the World",
+ "tags": [
+  "andrew carnegie",
+  "carnegie steel",
+  "gilded age",
+  "gospel of wealth",
+  "homestead strike",
+  "carnegie hall",
+  "eads bridge",
+  "j.p. morgan",
+  "tom scott",
+  "bessemer process",
+  "money history",
+  "history",
+  "animated history"
+ ],
+ "beats": [
+  {
+   "who": "N",
+   "say": "New York, 1901. The most powerful banker in America wants to buy a steel company.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "morgan",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "hips",
+      "enter": "left"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "globe",
+      "x": 0.18,
+      "s": 0.4
+     }
+    ],
+    "place": "New York · 1901",
+    "tag": {
+     "id": "morgan",
+     "text": "J.P. Morgan, banker"
+    },
+    "stickers": [
+     {
+      "text": "1901",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The owner writes his price on a slip of paper. Four hundred and eighty million dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "hold": "letter",
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.82,
+      "s": 0.55
+     },
+     {
+      "k": "sign",
+      "x": 0.12,
+      "s": 0.45,
+      "text": "CARNEGIE STEEL"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$480,000,000",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ],
+    "tag": {
+     "id": "carnegie",
+     "text": "Andrew Carnegie"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The banker says yes. The story goes that he then congratulated the seller on being the richest man in the world.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "cheer"
+     },
+     {
+      "id": "morgan",
+      "x": 0.68,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "moneypile",
+      "x": 0.88,
+      "s": 0.5,
+      "front": true
+     },
+     {
+      "k": "goldpile",
+      "x": 0.12,
+      "s": 0.45
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Fifty-three years earlier, that same man was a skinny Scottish kid earning one dollar and twenty cents a week.",
+   "show": {
+    "k": "compare",
+    "bg": "factory",
+    "left": {
+     "label": "1848: $1.20 A WEEK",
+     "cast": [
+      {
+       "id": "young",
+       "mood": "sad"
+      }
+     ]
+    },
+    "right": {
+     "label": "1901: $480 MILLION",
+     "cast": [
+      {
+       "id": "carnegie",
+       "mood": "smug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "His name was Andrew Carnegie. And how he got from there to here is one wild money story.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.5,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.15,
+      "s": 0.35
+     },
+     {
+      "k": "moneypile",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Plus the twist at the end: he spent his last years trying to give it all away.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.45,
+      "mood": "happy",
+      "hold": "book",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.8,
+      "s": 0.4
+     },
+     {
+      "k": "sign",
+      "x": 0.18,
+      "s": 0.45,
+      "text": "FREE LIBRARY"
+     }
+    ],
+    "cam": "pan"
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "title",
+    "text": "Andrew Carnegie",
+    "sub": "from $1.20 a week to richest man in the world",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.9,
+      "mood": "smug",
+      "s": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1848",
+    "title": "The Bobbin Boy",
+    "bg": "factory"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Our story starts in 1835 in Dunfermline, a small town in Scotland.",
+   "show": {
+    "k": "map",
+    "lon": -3.4,
+    "lat": 56.1,
+    "z0": 2.6,
+    "z1": 3.1,
+    "date": "1835",
+    "labels": [
+     [
+      "Dunfermline",
+      -3.46,
+      56.07,
+      14
+     ],
+     [
+      "Edinburgh",
+      -3.19,
+      55.95,
+      -14
+     ],
+     [
+      "Scotland",
+      -4.2,
+      56.9,
+      14
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Andrew's dad was a hand-loom weaver, a man who wove fine cloth by hand at home.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     },
+     {
+      "id": "young",
+      "x": 0.6,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.85,
+      "s": 0.55
+     },
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.5,
+      "flag": "uk"
+     }
+    ],
+    "place": "Dunfermline, Scotland · 1840s",
+    "tag": {
+     "id": "dad",
+     "text": "William Carnegie, weaver"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then steam-powered looms arrived. Big factories could make cloth faster and cheaper, and his dad's work dried up.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.3,
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.7,
+      "s": 0.6
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "dad",
+   "say": "Nobody wants hand-made cloth anymore.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "dad",
+      "x": 0.35,
+      "mood": "sad"
+     },
+     {
+      "id": "mom",
+      "x": 0.65,
+      "mood": "angry",
+      "pose": "hips"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "mom",
+   "say": "Then we're going to America.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "point"
+     }
+    ],
+    "cam": "close",
+    "tag": {
+     "id": "mom",
+     "text": "Margaret Carnegie, his mother"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "So in 1848, the family sold their things and sailed across the Atlantic. Andrew was twelve.",
+   "show": {
+    "k": "scene",
+    "bg": "sea",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "mom",
+      "x": 0.5
+     }
+    ],
+    "objects": [
+     {
+      "k": "sailship",
+      "x": 0.75,
+      "s": 0.6,
+      "flag": "uk"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1848",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "They settled in Allegheny, right next to Pittsburgh, a smoky river city in Pennsylvania.",
+   "show": {
+    "k": "map",
+    "lon": -77.5,
+    "lat": 41.0,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "1848",
+    "labels": [
+     [
+      "Pittsburgh",
+      -80.0,
+      40.44,
+      14
+     ],
+     [
+      "New York",
+      -74.0,
+      40.71,
+      14
+     ],
+     [
+      "Pennsylvania",
+      -77.6,
+      41.0,
+      -14
+     ]
+    ],
+    "route": [
+     [
+      -74.0,
+      40.7
+     ],
+     [
+      -78.9,
+      42.9
+     ],
+     [
+      -81.7,
+      41.5
+     ],
+     [
+      -80.0,
+      40.44
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At thirteen, Andrew got his first job in a cotton mill, as a bobbin boy.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.4,
+      "mood": "neutral",
+      "pose": "hold"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "BOBBINS"
+     },
+     {
+      "k": "factory",
+      "x": 0.12,
+      "s": 0.4
+     }
+    ],
+    "place": "Allegheny, Pennsylvania · 1848"
+   }
+  },
+  {
+   "who": "N",
+   "say": "A bobbin is a spool of thread. He carried them to the weavers from before sunrise until after dark.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.35,
+      "mood": "sad",
+      "pose": "walk"
+     },
+     {
+      "id": "dad",
+      "x": 0.65,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His pay? One dollar and twenty cents a week.",
+   "show": {
+    "k": "card",
+    "label": "Andrew's first job, age 13",
+    "big": "$1.20",
+    "sub": "a week, working dawn to dark",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.85,
+      "mood": "happy",
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Years later, as a multimillionaire, he still bragged about that first paycheck.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "coin"
+     }
+    ],
+    "objects": [
+     {
+      "k": "painting",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "I have made millions since, but none of those millions gave me such happiness as my first week's earnings.",
+   "show": {
+    "k": "quote",
+    "text": "I have made millions since, but none of those millions gave me such happiness as my first week's earnings.",
+    "who": "Andrew Carnegie, Autobiography (1920)"
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1850",
+    "title": "The Boy Who Memorized Pittsburgh",
+    "bg": "street"
+   }
+  },
+  {
+   "who": "N",
+   "say": "At fourteen, he landed a better job: telegraph messenger boy, for two dollars fifty a week.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "cheer",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.5,
+      "text": "TELEGRAPH OFFICE"
+     },
+     {
+      "k": "house",
+      "x": 0.12,
+      "s": 0.5
+     }
+    ],
+    "place": "Pittsburgh · 1850",
+    "stickers": [
+     {
+      "text": "$2.50 A WEEK",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The telegraph sent messages down a wire as beeps called Morse code. Basically, the text message of the 1850s.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.35,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.7,
+      "s": 0.4,
+      "label": "TELEGRAPH"
+     },
+     {
+      "k": "desk",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "But someone had to run each message to the right door. That someone was Andrew.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.15,
+      "walk": [
+       0.15,
+       0.75
+      ],
+      "pose": "run",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.5,
+      "s": 0.5
+     },
+     {
+      "k": "wagon",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "cam": "pan"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was scared he'd forget the addresses. So he memorized every shop sign, up one side of the street and down the other.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.4,
+      "pose": "think",
+      "mood": "neutral"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.15,
+      "s": 0.4,
+      "text": "BAKERY"
+     },
+     {
+      "k": "sign",
+      "x": 0.7,
+      "s": 0.4,
+      "text": "BANK"
+     },
+     {
+      "k": "sign",
+      "x": 0.88,
+      "s": 0.4,
+      "text": "HATS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "At night he lay in bed reciting them in order. A human map app.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.45,
+      "mood": "smug",
+      "pose": "sit"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.8,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BAKERY... BANK... HATS...",
+      "at": 0.8,
+      "color": "#2A5A9A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Back then, a machine printed the beeps onto a paper strip. Andrew learned to read them just by listening.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.72,
+      "s": 0.4
+     },
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BY EAR!",
+      "at": 1.0,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "That was so rare that, he later wrote, people came to the office just to watch.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.5,
+      "mood": "smug"
+     },
+     {
+      "id": "worker",
+      "x": 0.25,
+      "mood": "shock"
+     },
+     {
+      "id": "lady",
+      "x": 0.75,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.1,
+      "s": 0.45,
+      "text": "TELEGRAPH OFFICE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It got him noticed by Tom Scott, a rising boss at the Pennsylvania Railroad, one of the biggest companies in America.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.72,
+      "s": 0.55,
+      "move": [
+       0.9,
+       0.6
+      ]
+     }
+    ],
+    "tag": {
+     "id": "scott",
+     "text": "Tom Scott, railroad boss"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1853, Scott hired him as his clerk and telegraph operator, for thirty-five dollars a month.",
+   "show": {
+    "k": "card",
+    "label": "New job, 1853",
+    "big": "$35",
+    "sub": "a month: the biggest raise of his life so far",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.85,
+      "mood": "happy",
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then one morning, an accident blocked the line. Trains sat stuck everywhere, and Scott was nowhere to be found.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.6,
+      "s": 0.5
+     },
+     {
+      "k": "train",
+      "x": 0.9,
+      "s": 0.45,
+      "flip": true
+     }
+    ],
+    "place": "Pennsylvania Railroad · 1850s",
+    "stickers": [
+     {
+      "text": "ALL TRAINS STUCK",
+      "at": 1.0,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Only the boss could give orders to move trains. Andrew was not the boss. He gave the orders anyway, in Scott's name.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.45,
+      "mood": "shout",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "radio",
+      "x": 0.75,
+      "s": 0.4
+     },
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "cam": "shake"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Death or Westminster Abbey.",
+   "show": {
+    "k": "quote",
+    "text": "Death or Westminster Abbey.",
+    "who": "Andrew Carnegie, on what flashed through his mind that morning (Autobiography, 1920)"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In plain words: total disaster, or total glory. Luckily, every train got moving safely.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.7,
+      "s": 0.5,
+      "move": [
+       0.5,
+       1.1
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "scott",
+   "say": "Well! How are matters?",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.35,
+      "mood": "neutral"
+     },
+     {
+      "id": "andy",
+      "x": 0.65,
+      "mood": "scared"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "andy",
+   "say": "I gave these orders in your name early this morning.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "scared",
+      "pose": "shrug"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Scott checked everything, said nothing and walked away. But Andrew noticed he started showing up to work on time.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "walk",
+      "exit": "right",
+      "exitAt": 2.5
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.85,
+      "s": 0.45,
+      "text": "RAILROAD OFFICE"
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1856",
+    "title": "Money That Makes Money",
+    "bg": "office"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then Scott asked if Andrew had five hundred dollars to invest.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "scott",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     },
+     {
+      "id": "andy",
+      "x": 0.65
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$500?",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "andy",
+   "say": "Five hundred? Sure, I can manage that.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He did not have five hundred dollars. He didn't even have fifty.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "scared",
+      "pose": "shrug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.8,
+      "s": 0.4,
+      "label": "EMPTY"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So his mother borrowed the money, using the family house as security.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.4,
+      "mood": "smug",
+      "hold": "moneybag",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.8,
+      "s": 0.6,
+      "label": "HOME"
+     }
+    ],
+    "place": "Allegheny · 1850s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It bought ten shares of Adams Express, a company that delivered packages and money.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wagon",
+      "x": 0.7,
+      "s": 0.55,
+      "move": [
+       0.9,
+       0.6
+      ]
+     },
+     {
+      "k": "sign",
+      "x": 0.15,
+      "s": 0.45,
+      "text": "ADAMS EXPRESS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Soon a letter arrived holding a check for ten dollars. Money he hadn't sweated for.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.45,
+      "mood": "shock",
+      "hold": "letter"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$10 CHECK",
+      "at": 0.9,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "andy",
+   "say": "Eureka! Here's the goose that lays the golden eggs!",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.5,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "cam": "close",
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Next, on a train, a farmer-looking inventor showed him a model of a sleeping car, a train car with beds.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "woodruff",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "present"
+     },
+     {
+      "id": "andy",
+      "x": 0.6,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.85,
+      "s": 0.5
+     }
+    ],
+    "tag": {
+     "id": "woodruff",
+     "text": "T.T. Woodruff, inventor"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Andrew borrowed two hundred and seventeen dollars and fifty cents from a banker to buy a small share. The cars were a hit.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.78,
+      "s": 0.5,
+      "move": [
+       0.6,
+       1.0
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$217.50",
+      "at": 0.9,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then came oil. In the 1860s, he and his partners bought the Storey farm, home of famous oil wells, for forty thousand dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.3,
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.6,
+      "s": 0.4
+     },
+     {
+      "k": "barrel",
+      "x": 0.7,
+      "s": 0.4
+     },
+     {
+      "k": "barrel",
+      "x": 0.65,
+      "s": 0.4,
+      "y": 0.08
+     },
+     {
+      "k": "tree",
+      "x": 0.9,
+      "s": 0.5
+     }
+    ],
+    "place": "Oil Creek, Pennsylvania · 1860s",
+    "stickers": [
+     {
+      "text": "$40,000",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His partner was sure the oil would soon run out, so they dug a giant pit to store a hundred thousand barrels.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.7,
+      "s": 0.45
+     },
+     {
+      "k": "rock",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "100,000 BARRELS",
+      "at": 0.9,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The oil never ran out. They lost thousands of barrels to leaks and gave up. Still, the farm was his best deal yet.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.4,
+      "mood": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.75,
+      "s": 0.45,
+      "flip": true
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "When the Civil War began in 1861, Scott sent him to Washington to help run the army's railroads and telegraphs.",
+   "show": {
+    "k": "map",
+    "lon": -78.0,
+    "lat": 39.6,
+    "z0": 2.1,
+    "z1": 2.5,
+    "date": "1861",
+    "labels": [
+     [
+      "Washington",
+      -77.04,
+      38.9,
+      14
+     ],
+     [
+      "Pittsburgh",
+      -80.0,
+      40.44,
+      14
+     ]
+    ],
+    "route": [
+     [
+      -80.0,
+      40.44
+     ],
+     [
+      -77.04,
+      38.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "On the way, a telegraph wire sprang up and cut his cheek. He later bragged he was among the first to shed blood for his country.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "andy",
+      "x": 0.4,
+      "mood": "shock",
+      "pose": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.12,
+      "s": 0.55,
+      "flag": "usa1859"
+     },
+     {
+      "k": "tent",
+      "x": 0.82,
+      "s": 0.5
+     }
+    ],
+    "place": "Near Washington · 1861",
+    "stickers": [
+     {
+      "text": "OUCH",
+      "at": 0.6,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1872",
+    "title": "The Steel Bet",
+    "bg": "factory"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then Carnegie made his biggest bet. On trips to England, he saw the Bessemer process, the hot new way to make steel.",
+   "show": {
+    "k": "flag",
+    "flag": "uk",
+    "label": "BRITAIN",
+    "sub": "home of the Bessemer process",
+    "bg": "town"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It blasts air through melted iron to burn out the junk inside. What's left is steel: like iron, but tougher.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.3,
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.65,
+      "s": 0.5
+     },
+     {
+      "k": "factory",
+      "x": 0.88,
+      "s": 0.5
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "stickers": [
+     {
+      "text": "AIR + IRON = STEEL",
+      "at": 1.0,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "America was building railroads like crazy, and steel rails lasted much longer than iron ones.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.3,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.7,
+      "s": 0.55,
+      "move": [
+       1.1,
+       0.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So Carnegie went all in. In 1875 his giant new steel mill near Pittsburgh started making rails.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.7,
+      "s": 0.7
+     },
+     {
+      "k": "sign",
+      "x": 0.12,
+      "s": 0.45,
+      "text": "EDGAR THOMSON WORKS"
+     }
+    ],
+    "place": "Braddock, near Pittsburgh · 1875"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He named it after the president of the Pennsylvania Railroad. Which is a very polite way of saying: please buy my rails.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.45,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.8,
+      "s": 0.45
+     },
+     {
+      "k": "crate",
+      "x": 0.15,
+      "s": 0.4,
+      "label": "RAILS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "His bridge company also built the steel arches of the Eads Bridge across the Mississippi, at St. Louis.",
+   "show": {
+    "k": "map",
+    "lon": -86.0,
+    "lat": 39.3,
+    "z0": 2.0,
+    "z1": 2.4,
+    "date": "1874",
+    "labels": [
+     [
+      "St. Louis",
+      -90.2,
+      38.63,
+      14
+     ],
+     [
+      "Pittsburgh",
+      -80.0,
+      40.44,
+      14
+     ],
+     [
+      "Mississippi",
+      -90.8,
+      35.5,
+      -14
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "People were scared the strange new bridge would fall down.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "eads",
+      "x": 0.35,
+      "mood": "smug"
+     },
+     {
+      "id": "lady",
+      "x": 0.65,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "place": "St. Louis · 1874",
+    "tag": {
+     "id": "eads",
+     "text": "James Eads, engineer"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Folk wisdom said an elephant would never step onto an unsafe bridge. So in 1874, they walked one across.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "elephant",
+      "x": 0.2,
+      "walk": [
+       0.2,
+       0.7
+      ]
+     },
+     {
+      "id": "eads",
+      "x": 0.85,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.5,
+      "s": 0.5,
+      "flag": "usa1859"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "ELEPHANT TEST",
+      "at": 0.8,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "lady",
+   "say": "I'll wait for the second elephant.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "lady",
+      "x": 0.5,
+      "mood": "scared",
+      "pose": "cross"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The elephant made it. So did the bridge. Trains still cross it today.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "elephant",
+      "x": 0.4
+     },
+     {
+      "id": "eads",
+      "x": 0.7,
+      "mood": "happy",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.12,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carnegie's big rule was cutting costs. Over time his company bought the iron mines, coal and railroads that fed its mills.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "globe",
+      "x": 0.8,
+      "s": 0.4
+     },
+     {
+      "k": "crate",
+      "x": 0.15,
+      "s": 0.4,
+      "label": "IRON ORE"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "No middleman could charge him extra. Steel got cheaper and cheaper, and his company got bigger and bigger.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.65,
+      "s": 0.6
+     },
+     {
+      "k": "factory",
+      "x": 0.9,
+      "s": 0.5
+     },
+     {
+      "k": "moneypile",
+      "x": 0.15,
+      "s": 0.35,
+      "front": true
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "By 1900, one history textbook says, Carnegie's mills alone made more steel than all of Britain.",
+   "show": {
+    "k": "card",
+    "label": "By 1900, by one textbook's count",
+    "big": "MORE THAN BRITAIN",
+    "sub": "steel from Carnegie's mills alone vs. the whole country",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.85,
+      "mood": "smug",
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1889",
+    "title": "Dying Rich Is a Disgrace",
+    "bg": "library"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Now here's the twist. In 1889, the steel king wrote an essay saying the rich should not stay rich.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "neutral",
+      "hold": "pen",
+      "pose": "sit"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.65,
+      "s": 0.45
+     },
+     {
+      "k": "scrollbig",
+      "x": 0.88,
+      "s": 0.4,
+      "text": "WEALTH"
+     }
+    ],
+    "place": "New York · 1889"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It became known as The Gospel of Wealth. His idea: make a fortune, then give it away wisely while you're still alive.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.45,
+      "mood": "happy",
+      "pose": "present",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.8,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The man who dies thus rich dies disgraced.",
+   "show": {
+    "k": "quote",
+    "text": "The man who dies thus rich dies disgraced.",
+    "who": "Andrew Carnegie, \"Wealth\" (The Gospel of Wealth), 1889"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Other millionaires read that and quietly checked their pockets.",
+   "show": {
+    "k": "scene",
+    "bg": "vault",
+    "cast": [
+     {
+      "id": "morgan",
+      "x": 0.4,
+      "mood": "scared",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "goldpile",
+      "x": 0.9,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "One early gift was for music. In 1891 a grand new concert hall opened in New York, paid for mostly by Carnegie.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.3,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.7,
+      "s": 0.75,
+      "label": "MUSIC HALL"
+     },
+     {
+      "k": "flag",
+      "x": 0.92,
+      "s": 0.5,
+      "flag": "usa1859"
+     }
+    ],
+    "place": "New York · 5 May 1891"
+   }
+  },
+  {
+   "who": "N",
+   "say": "On opening night, the famous Russian composer Tchaikovsky conducted his own music.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.45,
+      "mood": "happy",
+      "pose": "point"
+     }
+    ],
+    "objects": [
+     {
+      "k": "banner",
+      "x": 0.15,
+      "s": 0.5,
+      "text": "OPENING NIGHT"
+     },
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.5,
+      "flag": "russia"
+     }
+    ],
+    "tag": {
+     "id": "tchai",
+     "text": "Pyotr Tchaikovsky, composer"
+    }
+   }
+  },
+  {
+   "who": "tchai",
+   "say": "A beautiful hall, Mr. Carnegie.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "tchai",
+      "x": 0.35,
+      "mood": "smug"
+     },
+     {
+      "id": "carnegie",
+      "x": 0.65,
+      "mood": "happy"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "carnegie",
+   "say": "Thank you. Please don't ask what it cost.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.5,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It was called the Music Hall at first. A few years later, it was renamed Carnegie Hall.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "smug",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.72,
+      "s": 0.6,
+      "text": "CARNEGIE HALL"
+     }
+    ],
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1892",
+    "title": "Trouble at Homestead",
+    "bg": "factory"
+   }
+  },
+  {
+   "who": "N",
+   "say": "But Carnegie's story has a dark side, and it matters.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.35,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.72,
+      "s": 0.6
+     }
+    ],
+    "fx": [
+     "smoke"
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Work in his mills was hot, dangerous and hard, with twelve-hour shifts common.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.4,
+      "mood": "sad",
+      "hold": "hammer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "factory",
+      "x": 0.92,
+      "s": 0.45
+     }
+    ],
+    "stickers": [
+     {
+      "text": "12-HOUR SHIFTS",
+      "at": 0.9,
+      "color": "#A8322A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 1892, at his Homestead steel works near Pittsburgh, the company and the workers' union clashed over pay.",
+   "show": {
+    "k": "scene",
+    "bg": "factory",
+    "cast": [
+     {
+      "id": "frick",
+      "x": 0.3,
+      "mood": "angry"
+     },
+     {
+      "id": "worker",
+      "x": 0.7,
+      "mood": "angry",
+      "pose": "fist"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.5,
+      "s": 0.45,
+      "text": "HOMESTEAD WORKS"
+     }
+    ],
+    "place": "Homestead, Pennsylvania · 1892"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carnegie was away in Scotland. His partner Henry Clay Frick was in charge, and he locked the workers out.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "frick",
+      "x": 0.45,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.8,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "frick",
+     "text": "Henry Clay Frick, partner"
+    }
+   }
+  },
+  {
+   "who": "frick",
+   "say": "No more deals with the union.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "frick",
+      "x": 0.5,
+      "mood": "angry",
+      "pose": "point"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "worker",
+   "say": "Then nobody works this mill.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.45,
+      "mood": "angry",
+      "pose": "cross"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Frick hired armed guards from the Pinkerton detective agency, who came up the river on barges.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.25,
+      "mood": "scared"
+     }
+    ],
+    "objects": [
+     {
+      "k": "steamship",
+      "x": 0.7,
+      "s": 0.55,
+      "move": [
+       1.0,
+       0.7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "On July sixth, 1892, a gunfight broke out at the river. People were killed on both sides.",
+   "show": {
+    "k": "scene",
+    "bg": "harbor",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.4,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "explosion_cloud",
+      "x": 0.75,
+      "s": 0.4
+     }
+    ],
+    "fx": [
+     "smoke"
+    ],
+    "cam": "still"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Thousands of state soldiers took over the town. The mill reopened with new workers, and the union was broken.",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "worker",
+      "x": 0.3,
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "tent",
+      "x": 0.6,
+      "s": 0.5
+     },
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.55,
+      "flag": "usa1859"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carnegie stayed out of sight, and many people never forgave him. Historians still argue over how much he steered it from Scotland.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.45,
+      "mood": "sad",
+      "pose": "think"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.85,
+      "s": 0.5,
+      "flag": "uk"
+     }
+    ]
+   }
+  },
+  {
+   "hold": 2.5,
+   "show": {
+    "k": "chapter",
+    "year": "1901",
+    "title": "Giving It All Away",
+    "bg": "library"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By 1901, Carnegie was sixty-five and ready to quit. That's when J.P. Morgan bought him out.",
+   "show": {
+    "k": "scene",
+    "bg": "office",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "smug",
+      "hold": "letter"
+     },
+     {
+      "id": "morgan",
+      "x": 0.65,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.88,
+      "s": 0.45
+     }
+    ],
+    "place": "New York · 1901"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The price for Carnegie Steel: four hundred and eighty million dollars. His own share was about two hundred and twenty-five million.",
+   "show": {
+    "k": "card",
+    "label": "The sale of Carnegie Steel, 1901",
+    "big": "$480,000,000",
+    "sub": "Carnegie's own share: about $225 million",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.85,
+      "mood": "happy",
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Morgan merged it into U.S. Steel, the first company in history valued at over a billion dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "city",
+    "cast": [
+     {
+      "id": "morgan",
+      "x": 0.4,
+      "mood": "smug",
+      "pose": "hips"
+     }
+    ],
+    "objects": [
+     {
+      "k": "factory",
+      "x": 0.75,
+      "s": 0.6
+     },
+     {
+      "k": "sign",
+      "x": 0.15,
+      "s": 0.45,
+      "text": "U.S. STEEL"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "$1 BILLION+",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Then Carnegie got serious about giving. He paid for two thousand five hundred and nine libraries around the world.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "present",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.8,
+      "s": 0.5,
+      "text": "PUBLIC LIBRARY"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "2,509 LIBRARIES",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He paid for the Peace Palace in The Hague, in the Netherlands. Today it's home to the world's top court.",
+   "show": {
+    "k": "map",
+    "lon": 4.8,
+    "lat": 52.1,
+    "z0": 2.8,
+    "z1": 3.3,
+    "date": "1913",
+    "labels": [
+     [
+      "The Hague",
+      4.3,
+      52.08,
+      14
+     ],
+     [
+      "Amsterdam",
+      4.9,
+      52.37,
+      14
+     ],
+     [
+      "Netherlands",
+      5.6,
+      52.6,
+      -14
+     ]
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "It opened in 1913, with a gift of one and a half million dollars.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.35,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "castle",
+      "x": 0.72,
+      "s": 0.6,
+      "label": "PEACE PALACE",
+      "flag": "netherlands"
+     }
+    ],
+    "place": "The Hague, Netherlands · 1913"
+   }
+  },
+  {
+   "who": "N",
+   "say": "He founded a technical school in Pittsburgh. Today it's Carnegie Mellon University.",
+   "show": {
+    "k": "scene",
+    "bg": "street",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.6,
+      "label": "CARNEGIE TECH"
+     },
+     {
+      "k": "tree",
+      "x": 0.12,
+      "s": 0.5
+     }
+    ],
+    "place": "Pittsburgh · 1900"
+   }
+  },
+  {
+   "who": "N",
+   "say": "And at Skibo, his castle in Scotland, he flew one flag that was British on one side and American on the other.",
+   "show": {
+    "k": "map",
+    "lon": -4.0,
+    "lat": 57.1,
+    "z0": 2.5,
+    "z1": 2.9,
+    "date": "1898",
+    "labels": [
+     [
+      "Skibo Castle",
+      -4.1,
+      57.89,
+      14
+     ],
+     [
+      "Dunfermline",
+      -3.46,
+      56.07,
+      14
+     ]
+    ]
+   }
+  },
+  {
+   "who": "carnegie",
+   "say": "Two countries, one flagpole. Everybody's happy.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.4,
+      "mood": "happy",
+      "pose": "present"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.7,
+      "s": 0.6,
+      "flag": "uk"
+     },
+     {
+      "k": "flag",
+      "x": 0.82,
+      "s": 0.6,
+      "flag": "usa1859"
+     }
+    ],
+    "place": "Skibo Castle, Scotland · 1898",
+    "cam": "close"
+   }
+  },
+  {
+   "who": "N",
+   "say": "When he died in 1919, he had given away about three hundred and fifty million dollars. That's roughly ninety percent of his fortune.",
+   "show": {
+    "k": "card",
+    "label": "Given away by 1919",
+    "big": "~90%",
+    "sub": "about $350 million of his fortune",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.85,
+      "mood": "happy",
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So a bobbin boy on a dollar twenty a week became the richest man in the world, then tried hard not to die that way.",
+   "show": {
+    "k": "scene",
+    "bg": "white",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.3,
+      "mood": "happy"
+     },
+     {
+      "id": "carnegie",
+      "x": 0.65,
+      "mood": "happy",
+      "pose": "wave"
+     }
+    ],
+    "objects": [
+     {
+      "k": "goldpile",
+      "x": 0.88,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "He was no saint. Homestead proves that. But many of the libraries he paid for are still lending books today.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "young",
+      "x": 0.4,
+      "mood": "happy",
+      "hold": "book",
+      "pose": "cheer"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.78,
+      "s": 0.5,
+      "text": "CARNEGIE LIBRARY"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Subscribe, and next time: the entire history of Mesopotamia in ten minutes.",
+   "show": {
+    "k": "end",
+    "next": "The ENTIRE History of Mesopotamia in 10 Minutes",
+    "cast": [
+     {
+      "id": "carnegie",
+      "x": 0.78,
+      "mood": "happy",
+      "pose": "wave"
+     },
+     {
+      "id": "young",
+      "x": 0.9,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+  "https://www.gutenberg.org/cache/epub/17976/pg17976-images.html",
+  "https://www.pbs.org/wgbh/americanexperience/features/carnegie-timeline-rags-to-riches",
+  "https://carnegie.org/about/andrew-carnegie-story/",
+  "https://www.history.com/articles/andrew-carnegie",
+  "https://en.wikipedia.org/wiki/Thomas_A._Scott",
+  "https://en.wikipedia.org/wiki/Eads_Bridge",
+  "https://www.press.uillinois.edu/wordpress/200-years-of-illinois-eads-and-elephants/",
+  "https://www.gracesguide.co.uk/Eads_Bridge_(St._Louis)",
+  "https://en.wikipedia.org/wiki/Bessemer_process",
+  "https://en.wikipedia.org/wiki/Edgar_Thomson_Steel_Works",
+  "https://www.pbs.org/wgbh/americanexperience/features/carnegie-steel-business/",
+  "https://digfir-published.macmillanusa.com/tap6e/tap6e_ch18_7.html",
+  "https://carnegie.org/about/our-history/gospelofwealth",
+  "https://carnegie.org/publication/the-gospel-of-wealth/",
+  "https://carnegiehall.org/Explore/Articles/2020/09/30/Five-Facts-About-Opening-Night",
+  "https://carnegiehall.org/About/Press/A-Short-History",
+  "https://en.wikipedia.org/wiki/Homestead_strike",
+  "https://www.history.com/articles/homestead-strike",
+  "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill",
+  "https://en.wikipedia.org/wiki/Carnegie_Steel_Company",
+  "https://bankingjournal.aba.com/2024/03/banking-and-the-deal-of-the-century/",
+  "https://en.wikipedia.org/wiki/Carnegie_library",
+  "https://en.wikipedia.org/wiki/Peace_Palace",
+  "https://carnegie.org/article/built-to-last/",
+  "https://www.cmu.edu/about/history.html",
+  "https://en.wikipedia.org/wiki/Skibo_Castle",
+  "https://www.carnegieclub.co.uk/blog/2020/11/skibos-special-relationship/",
+  "https://www.history.com/articles/andrew-carnegie-wealth-philanthropy"
+ ]
+}

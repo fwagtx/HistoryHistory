@@ -1,0 +1,271 @@
+{
+ "id": "2027w08-s05",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Rome Destroyed Carthage but Saved Its Farming Book",
+ "hook": "ROME SAVED ONE BOOK",
+ "topic": "Mago's farming manual",
+ "youtube_title": "Rome Destroyed Carthage but Saved Its Farming Book #shorts",
+ "music": "playful",
+ "tags": [
+  "mago",
+  "carthage",
+  "roman senate",
+  "ancient farming",
+  "history shorts"
+ ],
+ "cast": {
+  "farmer": {
+   "preset": "farmer",
+   "skin": "olive",
+   "hairColor": "#1E1612",
+   "beard": "goatee"
+  },
+  "libking": {
+   "preset": "king",
+   "skin": "brown",
+   "beard": "full",
+   "hairColor": "#1E1612"
+  },
+  "rower1": {
+   "preset": "legionary",
+   "skin": "light"
+  },
+  "senator": {
+   "preset": "senator",
+   "skin": "light",
+   "hairColor": "#5A3A22"
+  },
+  "senator2": {
+   "preset": "senator",
+   "skin": "tan",
+   "hairColor": "#1E1612"
+  }
+ },
+ "voices": {
+  "senator": "am_echo",
+  "senator2": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "When Rome destroyed Carthage, it saved one book.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "senator",
+      "x": 0.35,
+      "pose": "hold",
+      "mood": "smug",
+      "hold": "book"
+     }
+    ],
+    "objects": [
+     {
+      "k": "column",
+      "x": 0.75,
+      "s": 0.45
+     },
+     {
+      "k": "scrollbig",
+      "x": 0.55,
+      "s": 0.3,
+      "text": "MAGO"
+     }
+    ],
+    "place": "Rome · after 146 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 146 BC, Rome burned Carthage, its great rival in North Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.65,
+      "s": 0.6
+     },
+     {
+      "k": "fire",
+      "x": 0.85,
+      "s": 0.45
+     }
+    ],
+    "place": "Carthage · 146 BC"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Carthage's libraries were handed over to local African kings.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "libking",
+      "x": 0.4,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.4,
+      "label": "BOOKS"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Except one work: a farming manual by a Carthaginian named Mago, twenty-eight books long.",
+   "show": {
+    "k": "card",
+    "label": "Mago's farming manual",
+    "big": "28 BOOKS",
+    "sub": "Written in Punic, the language of Carthage"
+   }
+  },
+  {
+   "who": "N",
+   "say": "It covered things like vines, olive trees and farm animals.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "happy",
+      "hold": "pitchfork"
+     }
+    ],
+    "objects": [
+     {
+      "k": "palm",
+      "x": 0.7,
+      "s": 0.5
+     },
+     {
+      "k": "tree",
+      "x": 0.9,
+      "s": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "The Roman Senate ordered it translated into Latin.",
+   "show": {
+    "k": "scene",
+    "bg": "rome",
+    "cast": [
+     {
+      "id": "senator",
+      "x": 0.3,
+      "pose": "think",
+      "mood": "smug"
+     },
+     {
+      "id": "senator2",
+      "x": 0.68,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.5,
+      "s": 0.25,
+      "text": "LATIN"
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "senator",
+   "say": "We hate Carthage."
+  },
+  {
+   "who": "senator2",
+   "say": "Sure. But have you seen their olives?"
+  },
+  {
+   "who": "N",
+   "say": "Roman farm writers quoted it for centuries. Sadly, the original is now lost.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.72,
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LOST",
+      "at": 1.4,
+      "color": "#D63A2F"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history that grew on you.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "senator2",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Rome burned Carthage, then had its farming manual translated.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #carthage #ancientrome #farming #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mago_(agricultural_writer)",
+  "https://en.wikipedia.org/wiki/Decimus_Junius_Silanus_(translator_of_Mago)",
+  "https://en.wikipedia.org/wiki/Phoenician%E2%80%93Punic_literature"
+ ]
+}

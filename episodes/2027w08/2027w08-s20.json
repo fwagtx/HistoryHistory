@@ -1,0 +1,250 @@
+{
+ "id": "2027w08-s20",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "The Rats Who Got a Lawyer",
+ "hook": "THE RATS GOT A LAWYER",
+ "topic": "Rats of Autun",
+ "music": "playful",
+ "cast": {
+  "chas": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "outfit": "robe",
+   "color": "#1E1C1B",
+   "hat": "coif",
+   "hatColor": "#1E1C1B",
+   "hold": "book",
+   "name": "Bartholomew Chassenée"
+  },
+  "judge": {
+   "preset": "judge",
+   "name": "Judge"
+  },
+  "rat": {
+   "animal": "rat",
+   "mood": "smug"
+  },
+  "farmer": {
+   "preset": "farmer",
+   "name": "Farmer"
+  }
+ },
+ "voices": {
+  "judge": "bm_george",
+  "chas": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In France in the early 1500s, a town put its rats on trial. And the rats got a lawyer.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "rat",
+      "x": 0.4,
+      "mood": "smug"
+     },
+     {
+      "id": "chas",
+      "x": 0.68,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.86,
+      "s": 0.4,
+      "text": "COURT"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "RATS ON TRIAL",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "Autun, France · early 1500s"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The town was Autun. Rats were charged with eating the local barley crop.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "rat",
+      "x": 0.4,
+      "mood": "smug"
+     },
+     {
+      "id": "farmer",
+      "x": 0.7,
+      "pose": "fist",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.85,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Their lawyer was Bartholomew Chassenée, a French lawyer.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "chas",
+      "x": 0.45,
+      "pose": "hold",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "desk",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "chas",
+     "text": "Bartholomew Chassenée"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The court summoned the rats. Shockingly, they didn't show up.",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.42,
+      "pose": "hips",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "EMPTY SEAT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "judge",
+   "say": "Where are your clients, sir?",
+   "show": {
+    "k": "scene",
+    "bg": "courtroom",
+    "cast": [
+     {
+      "id": "judge",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "angry"
+     },
+     {
+      "id": "chas",
+      "x": 0.68,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "cam": "close",
+    "focus": "judge"
+   }
+  },
+  {
+   "who": "chas",
+   "say": "The road is full of the town's cats. It's not safe for them."
+  },
+  {
+   "who": "N",
+   "say": "This story comes from retellings written much later, and the dates vary. But Chassenée was real, and the case made him famous.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "chas",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "LEGEND?",
+      "at": 1.2,
+      "color": "#B8502A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So even rats could get their day in court. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "chas",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "rat",
+      "x": 0.68,
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Rats on trial. Their lawyer blamed the cats.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #animaltrials #medievallaw #funnyhistory #historytok",
+ "youtube_title": "The Rats Who Got a Lawyer #shorts",
+ "tags": [
+  "animal trials",
+  "rats of autun",
+  "chassenee",
+  "medieval law",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Barth%C3%A9lemy_de_Chasseneuz",
+  "https://en.wikipedia.org/wiki/Animal_trial",
+  "https://www.discovermagazine.com/planet-earth/yes-animals-and-insects-have-stood-trial-in-court",
+  "https://bearistotle.substack.com/p/the-trial-of-the-rats-of-autun"
+ ]
+}

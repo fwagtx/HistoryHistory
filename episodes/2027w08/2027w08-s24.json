@@ -1,0 +1,256 @@
+{
+ "id": "2027w08-s24",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "Britain Taxed Bricks, So Builders Made Them Bigger",
+ "hook": "TAXED BY THE BRICK",
+ "topic": "Brick Tax",
+ "music": "playful",
+ "cast": {
+  "maker": {
+   "preset": "worker",
+   "name": "Brickmaker"
+  },
+  "pitt": {
+   "skin": "light",
+   "hair": "side",
+   "hairColor": "#E8E4DC",
+   "outfit": "coat",
+   "color": "#2A2A3A",
+   "name": "William Pitt the Younger"
+  },
+  "taxman": {
+   "skin": "light",
+   "hair": "short",
+   "hairColor": "#5A4632",
+   "outfit": "coat",
+   "color": "#3A3A44",
+   "hat": "tricorn",
+   "hatColor": "#1E1C1B",
+   "hold": "book",
+   "name": "Tax inspector"
+  }
+ },
+ "voices": {
+  "maker": "am_eric",
+  "taxman": "bm_lewis"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1784, Britain started taxing bricks. Every single brick.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "maker",
+      "x": 0.38,
+      "pose": "shrug",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.72,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BRICK TAX",
+      "at": 1.0,
+      "color": "#C23A2A"
+     }
+    ],
+    "place": "Britain · 1784"
+   }
+  },
+  {
+   "who": "N",
+   "say": "The government needed money after losing the war in America.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "pitt",
+      "x": 0.45,
+      "pose": "think",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "chest",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ],
+    "tag": {
+     "id": "pitt",
+     "text": "William Pitt the Younger, prime minister"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "The tax was charged per brick, no matter how big the brick was.",
+   "show": {
+    "k": "card",
+    "label": "The brick tax was charged",
+    "big": "PER BRICK",
+    "sub": "Britain, 1784",
+    "cast": [
+     {
+      "id": "maker",
+      "x": 0.78,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "maker",
+   "say": "Then I'll just make every brick bigger.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "maker",
+      "x": 0.38,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "wall",
+      "x": 0.72,
+      "s": 0.6,
+      "label": "BIG BRICKS"
+     }
+    ],
+    "cam": "close",
+    "focus": "maker"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Some makers did exactly that. Bigger bricks meant fewer bricks, and less tax.",
+   "show": {
+    "k": "scene",
+    "bg": "town",
+    "cast": [
+     {
+      "id": "maker",
+      "x": 0.4,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "taxman",
+   "say": "Nice try. Extra-large bricks now pay double.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "taxman",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "maker",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ],
+    "cam": "close",
+    "focus": "taxman"
+   }
+  },
+  {
+   "who": "N",
+   "say": "By 1803, the rules charged double tax on oversized bricks. The brick tax lasted until 1850.",
+   "show": {
+    "k": "scene",
+    "bg": "village",
+    "cast": [
+     {
+      "id": "maker",
+      "x": 0.4,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ],
+    "objects": [
+     {
+      "k": "house",
+      "x": 0.75,
+      "s": 0.5
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1784–1850",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So one tax changed the size of British bricks. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "maker",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "taxman",
+      "x": 0.68,
+      "pose": "cross",
+      "mood": "smug"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Britain taxed every brick. So builders made bigger bricks.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #bricktax #britishhistory #architecture #historytok",
+ "youtube_title": "Britain Taxed Bricks, So Builders Made Them Bigger #shorts",
+ "tags": [
+  "brick tax",
+  "georgian britain",
+  "british history",
+  "weird taxes",
+  "history shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Brick_tax",
+  "https://scottishbrickhistory.co.uk/brick-tax-1784-1850",
+  "https://www.designingbuildings.co.uk/wiki/Brick_tax",
+  "https://www.arct.cam.ac.uk/system/files/documents/chs-vol.13-pp.29-to-55.pdf"
+ ]
+}

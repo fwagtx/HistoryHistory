@@ -1,0 +1,251 @@
+{
+ "id": "2027w08-s12",
+ "format": "short",
+ "date": "2027-02-22",
+ "slot": "09:00",
+ "title": "Rome Never Salted the Earth of Carthage",
+ "hook": "THE SALT IS A MYTH",
+ "topic": "Salting Carthage myth",
+ "youtube_title": "Rome Never Salted the Earth of Carthage #shorts",
+ "music": "playful",
+ "tags": [
+  "carthage",
+  "salting the earth",
+  "history myths",
+  "third punic war",
+  "history shorts"
+ ],
+ "cast": {
+  "aemilianus": {
+   "preset": "legionary",
+   "skin": "light",
+   "hat": "roman",
+   "name": "Scipio Aemilianus"
+  },
+  "farmer": {
+   "preset": "farmer",
+   "skin": "olive",
+   "hairColor": "#1E1612",
+   "beard": "goatee"
+  },
+  "host": {
+   "preset": "host"
+  },
+  "rower1": {
+   "preset": "legionary",
+   "skin": "light"
+  }
+ },
+ "voices": {
+  "aemilianus": "bm_fable",
+  "rower1": "am_liam"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "Rome never salted the earth of Carthage.",
+   "show": {
+    "k": "scene",
+    "bg": "field",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "sign",
+      "x": 0.7,
+      "s": 0.45,
+      "text": "SALT? NOPE"
+     }
+    ],
+    "place": "Carthage, Tunisia · 146 BC",
+    "stickers": [
+     {
+      "text": "MYTH",
+      "at": 1.2,
+      "color": "#6A3E8E"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "In 146 BC, Rome destroyed Carthage, its great rival in North Africa.",
+   "show": {
+    "k": "scene",
+    "bg": "night",
+    "cast": [
+     {
+      "id": "aemilianus",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "fire",
+      "x": 0.7,
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "You've probably heard the Romans then spread salt on the land, so nothing could ever grow.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "hold",
+      "mood": "shock"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.62,
+      "s": 0.4
+     },
+     {
+      "k": "crate",
+      "x": 0.82,
+      "s": 0.35,
+      "label": "SALT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "rower1",
+   "say": "Sir, where do I put all this salt?",
+   "show": {
+    "k": "scene",
+    "bg": "camp",
+    "cast": [
+     {
+      "id": "rower1",
+      "x": 0.3,
+      "pose": "shrug",
+      "mood": "shock"
+     },
+     {
+      "id": "aemilianus",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "angry"
+     }
+    ],
+    "objects": [
+     {
+      "k": "barrel",
+      "x": 0.5,
+      "s": 0.3
+     }
+    ],
+    "cam": "close"
+   }
+  },
+  {
+   "who": "aemilianus",
+   "say": "Nobody ordered salt."
+  },
+  {
+   "who": "N",
+   "say": "Here's the thing: no ancient writer mentions salting Carthage. Not one.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.4,
+      "pose": "point",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.72,
+      "s": 0.4,
+      "text": "NO SALT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Historians traced the story to books from the 1800s and 1900s, maybe mixed up with a city salted in the Bible.",
+   "show": {
+    "k": "card",
+    "label": "When the salt story appears",
+    "big": "1800s+",
+    "sub": "About 2,000 years after the fall"
+   }
+  },
+  {
+   "who": "N",
+   "say": "And the land wasn't ruined. Rome later rebuilt Carthage as one of its biggest cities, and its farms fed Rome.",
+   "show": {
+    "k": "scene",
+    "bg": "wheat",
+    "cast": [
+     {
+      "id": "farmer",
+      "x": 0.35,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "cart",
+      "x": 0.7,
+      "s": 0.45,
+      "load": "gold"
+     }
+    ],
+    "place": "Roman Carthage · 100s AD"
+   }
+  },
+  {
+   "who": "N",
+   "say": "Follow for more history myths, busted.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "host",
+      "x": 0.3,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     {
+      "id": "farmer",
+      "x": 0.7,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Rome did NOT salt Carthage's fields. That story is modern.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #carthage #historymyths #ancientrome #historytok",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Salting_the_earth",
+  "https://kiwihellenist.blogspot.com/2016/12/salting-earth.html",
+  "https://www.badancient.com/claims/carthage-salted/",
+  "https://www.journals.uchicago.edu/doi/10.1086/366973",
+  "https://en.wikipedia.org/wiki/Roman_Carthage"
+ ]
+}

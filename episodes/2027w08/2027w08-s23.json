@@ -1,0 +1,228 @@
+{
+ "id": "2027w08-s23",
+ "format": "short",
+ "date": "2027-02-24",
+ "slot": "09:00",
+ "title": "Elizabeth I Said Only Royals Could Wear Purple Silk",
+ "hook": "ONLY ROYALS WEAR PURPLE",
+ "topic": "Elizabeth I",
+ "music": "playful",
+ "cast": {
+  "eliz": {
+   "preset": "elizabeth1",
+   "name": "Queen Elizabeth I"
+  },
+  "noble": {
+   "preset": "noble",
+   "name": "Rich Londoner"
+  },
+  "tailor": {
+   "preset": "merchant",
+   "name": "Tailor"
+  }
+ },
+ "voices": {
+  "noble": "am_liam",
+  "tailor": "bm_daniel"
+ },
+ "beats": [
+  {
+   "who": "N",
+   "say": "In 1574, Queen Elizabeth the First made it illegal for most people to wear purple silk.",
+   "show": {
+    "k": "scene",
+    "bg": "castle",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.45,
+      "pose": "present",
+      "mood": "smug"
+     }
+    ],
+    "objects": [
+     {
+      "k": "flag",
+      "x": 0.78,
+      "s": 0.45,
+      "flag": "uk1606"
+     }
+    ],
+    "stickers": [
+     {
+      "text": "NO PURPLE SILK",
+      "at": 1.2,
+      "color": "#6A2A8A"
+     }
+    ],
+    "place": "Greenwich, England · 1574",
+    "tag": {
+     "id": "eliz",
+     "text": "Queen Elizabeth I"
+    }
+   }
+  },
+  {
+   "who": "N",
+   "say": "Her rules, called the Statutes of Apparel, said who could wear what.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.42,
+      "pose": "point",
+      "mood": "neutral",
+      "hold": "scroll"
+     }
+    ],
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.5,
+      "text": "WHO WEARS WHAT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Purple silk and cloth of gold? Royal family only.",
+   "show": {
+    "k": "card",
+    "label": "Allowed to wear purple silk",
+    "big": "ROYALS ONLY",
+    "sub": "England, 1574",
+    "cast": [
+     {
+      "id": "noble",
+      "x": 0.78,
+      "mood": "shock",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Why? You were supposed to tell someone's rank just by looking at them, and rich people were overspending on foreign luxuries.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "cast": [
+     {
+      "id": "noble",
+      "x": 0.38,
+      "pose": "hips",
+      "mood": "smug",
+      "hold": "moneybag"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crate",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "SILK"
+     }
+    ]
+   }
+  },
+  {
+   "who": "noble",
+   "say": "One purple silk doublet, please. I'm very rich.",
+   "show": {
+    "k": "scene",
+    "bg": "tavern",
+    "cast": [
+     {
+      "id": "noble",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "smug"
+     },
+     {
+      "id": "tailor",
+      "x": 0.68,
+      "pose": "scared",
+      "mood": "shock"
+     }
+    ],
+    "cam": "close",
+    "focus": "noble"
+   }
+  },
+  {
+   "who": "tailor",
+   "say": "Rich isn't enough, sir. Are you the queen's brother?"
+  },
+  {
+   "who": "N",
+   "say": "Enforcement was patchy, and King James the First scrapped the old clothing laws in 1604.",
+   "show": {
+    "k": "scene",
+    "bg": "palace",
+    "cast": [
+     {
+      "id": "king",
+      "x": 0.42,
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    ],
+    "objects": [
+     {
+      "k": "crown",
+      "x": 0.75,
+      "s": 0.35
+     }
+    ],
+    "stickers": [
+     {
+      "text": "1604",
+      "at": 1.0,
+      "color": "#1F8A4A"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "For thirty years, your clothes had to match your rank. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "eliz",
+      "x": 0.35,
+      "pose": "wave",
+      "mood": "smug"
+     },
+     {
+      "id": "noble",
+      "x": 0.68,
+      "pose": "facepalm",
+      "mood": "sad"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "In Elizabeth I's England, purple silk was for royals only.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #elizabethi #tudors #fashionhistory #historytok",
+ "youtube_title": "Elizabeth I Said Only Royals Could Wear Purple Silk #shorts",
+ "tags": [
+  "elizabeth i",
+  "sumptuary laws",
+  "statutes of apparel",
+  "tudor fashion",
+  "history shorts"
+ ],
+ "sources": [
+  "https://www.laphamsquarterly.org/node/7906",
+  "https://www.shakespearesglobe.com/discover/blogs-and-features/2019/04/16/elizabethan-sumptuary-laws-fashion-policing-in-shakespeares-england/",
+  "https://www.folger.edu/blogs/shakespeare-and-beyond/2017/09/08/sumptuary-laws-rules-dressing-shakespeare-england/",
+  "https://elizabethan.org/sumptuary/who-wears-what.html"
+ ]
+}
