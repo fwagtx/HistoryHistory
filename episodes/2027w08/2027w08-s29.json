@@ -1,8 +1,8 @@
 {
  "id": "2027w08-s29",
  "format": "short",
- "date": "2027-02-26",
- "slot": "09:00",
+ "date": "2027-02-27",
+ "slot": "18:00",
  "title": "A Stranger on a Train Made Carnegie His First Real Money",
  "hook": "A STRANGER ON A TRAIN",
  "topic": "Andrew Carnegie",
@@ -71,7 +71,7 @@
    "say": "Carnegie, a young railroad clerk, sat at the back of a train.",
    "show": {
     "k": "scene",
-    "bg": "deck",
+    "bg": "white",
     "cast": [
      {
       "id": "andy",
@@ -83,7 +83,14 @@
     "tag": {
      "id": "andy",
      "text": "Andrew Carnegie, railroad clerk"
-    }
+    },
+    "objects": [
+     {
+      "k": "train",
+      "x": 0.75,
+      "s": 0.45
+     }
+    ]
    }
   },
   {
@@ -91,7 +98,7 @@
    "say": "A farmer-looking man walked up holding a small green bag.",
    "show": {
     "k": "scene",
-    "bg": "deck",
+    "bg": "field",
     "cast": [
      {
       "id": "woodruff",
@@ -156,7 +163,7 @@
   },
   {
    "who": "N",
-   "say": "His boss ordered two, and Woodruff offered Carnegie one-eighth of the business.",
+   "say": "The railroad agreed to try two cars, and Woodruff offered Carnegie one-eighth of the business.",
    "show": {
     "k": "card",
     "label": "His share",

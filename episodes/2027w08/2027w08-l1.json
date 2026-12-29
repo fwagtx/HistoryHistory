@@ -166,6 +166,10 @@
    "hairColor": "#1E1612",
    "hold": "book",
    "name": "Augustine"
+  },
+  "elephant": {
+   "animal": "elephant",
+   "mood": "angry"
   }
  },
  "voices": {
@@ -700,7 +704,7 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "wall",
       "x": 0.7,
       "s": 0.45
      },
@@ -731,7 +735,7 @@
   },
   {
    "who": "N",
-   "say": "Carthage sat at the narrowest point of the Mediterranean, right between east and west. Perfect for trade.",
+   "say": "Carthage sat by the narrow gap between Africa and Sicily, where the eastern and western Mediterranean meet. Perfect for trade.",
    "show": {
     "k": "map",
     "lon": 12,
@@ -917,7 +921,7 @@
   },
   {
    "who": "N",
-   "say": "The Phoenicians also spread something even bigger than dye: their alphabet. The Greeks borrowed it, then the Romans, and that's the ancestor of the letters you're reading right now.",
+   "say": "The Phoenicians also spread something even bigger than dye: their alphabet. The Greeks borrowed it, and Rome later got it through its neighbours, the Etruscans. That's the ancestor of the letters you're reading right now.",
    "show": {
     "k": "scene",
     "bg": "library",
@@ -1015,13 +1019,13 @@
   },
   {
    "who": "N",
-   "say": "His report describes volcano-like fires at night, and hairy wild people his guides called gorillai. Yes, that's where the gorilla got its name, two thousand years later.",
+   "say": "His report describes volcano-like fires at night, and hairy wild people his guides called gorillai. Yes, that's where the gorilla got its name, more than two thousand years later.",
    "show": {
     "k": "map",
-    "lon": -10,
-    "lat": 25,
-    "z0": 1.6,
-    "z1": 1.9,
+    "lon": -1,
+    "lat": 27,
+    "z0": 1.25,
+    "z1": 1.4,
     "date": "Hanno's voyage, about 500 BC",
     "labels": [
      [
@@ -1080,7 +1084,7 @@
    "say": "Back home, Carthaginian farms were so good that a writer named Mago wrote a farming manual in twenty-eight books.",
    "show": {
     "k": "scene",
-    "bg": "wheat",
+    "bg": "field",
     "cast": [
      {
       "id": "farmer",
@@ -1114,7 +1118,7 @@
   },
   {
    "who": "N",
-   "say": "It was so good that, much later, the Roman Senate ordered it translated into Latin. Even Rome wanted Carthage's gardening tips.",
+   "say": "It was so good that, after Rome captured Carthage, the Roman Senate ordered it translated into Latin. Even Rome wanted Carthage's gardening tips.",
    "show": {
     "k": "scene",
     "bg": "rome",
@@ -1143,21 +1147,15 @@
   },
   {
    "who": "N",
-   "say": "Carthage was also a republic. Instead of a king, it was run by two elected leaders called suffetes, and a council of rich families.",
+   "say": "By the 300s BC, Carthage was a republic. Instead of a king, it was run by two elected leaders called suffetes, and a council of rich families.",
    "show": {
     "k": "scene",
     "bg": "throne",
     "cast": [
      {
       "id": "trader",
-      "x": 0.3,
+      "x": 0.4,
       "pose": "present",
-      "mood": "smug"
-     },
-     {
-      "id": "hanno",
-      "x": 0.6,
-      "pose": "cross",
       "mood": "smug"
      }
     ],
@@ -1446,7 +1444,7 @@
   },
   {
    "who": "N",
-   "say": "Carthage hit back with help from an unlikely coach, a Spartan soldier named Xanthippus, whose elephants smashed a Roman army in Africa in 255 BC.",
+   "say": "Carthage hit back with help from an unlikely coach, a Spartan soldier named Xanthippus, who used elephants to smash a Roman army in Africa in 255 BC.",
    "show": {
     "k": "scene",
     "bg": "battlefield",
@@ -1581,7 +1579,7 @@
   },
   {
    "who": "N",
-   "say": "A Carthaginian general named Hamilcar Barca rebuilt his city's power in Spain. Then his son took over. You've heard of him: Hannibal.",
+   "say": "A Carthaginian general named Hamilcar Barca rebuilt his city's power in Spain. Later, his son took over. You've heard of him: Hannibal.",
    "show": {
     "k": "scene",
     "bg": "camp",
@@ -1899,7 +1897,7 @@
   },
   {
    "who": "N",
-   "say": "Hannibal himself was elected one of the city's top leaders, and cleaned up its money problems. Within ten years, Carthage was already offering to pay off its fine early.",
+   "say": "Hannibal himself was elected one of the city's top leaders, and cleaned up its money problems. Within ten years, Carthage offered to pay off its whole fine early. Rome said no.",
    "show": {
     "k": "scene",
     "bg": "throne",
@@ -1921,7 +1919,7 @@
       "k": "scrollbig",
       "x": 0.9,
       "s": 0.35,
-      "text": "PAID"
+      "text": "PAY EARLY?"
      }
     ]
    }
@@ -2263,9 +2261,9 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "wall",
       "x": 0.62,
-      "s": 0.45
+      "s": 0.5
      },
      {
       "k": "fire",
@@ -2285,7 +2283,7 @@
     "k": "card",
     "label": "Survivors sold into slavery",
     "big": "50,000",
-    "sub": "Carthage, 146 BC"
+    "sub": "Carthage, 146 BC · figure from Appian"
    }
   },
   {
@@ -2431,7 +2429,7 @@
    "say": "It was famous for wheat that fed Rome, and for giant baths and theatres.",
    "show": {
     "k": "scene",
-    "bg": "wheat",
+    "bg": "field",
     "cast": [
      {
       "id": "farmer",

@@ -195,7 +195,7 @@
   },
   {
    "who": "N",
-   "say": "The judge is ready. The crowd is ready. The executioner has been paid.",
+   "say": "The judge is ready. The crowd is ready. The executioner is standing by.",
    "show": {
     "k": "scene",
     "bg": "market",
@@ -376,7 +376,7 @@
   },
   {
    "who": "N",
-   "say": "Number seven. Britain, 1784. The country is broke after losing a war in America.",
+   "say": "Number seven. Britain, 1784. The country is deep in debt after losing a war in America.",
    "show": {
     "k": "flag",
     "flag": "uk1606",
@@ -639,7 +639,7 @@
   },
   {
    "who": "N",
-   "say": "One historian counts about twelve thousand snails for one and a half grams of dye. That's barely enough to trim one robe.",
+   "say": "One chemist counted about twelve thousand snails for about one and a half grams of dye. That's barely enough to trim one robe.",
    "show": {
     "k": "card",
     "label": "Snails crushed for about 1.4 grams of dye",
@@ -791,7 +791,7 @@
   },
   {
    "who": "N",
-   "say": "Centuries later, England had purple rules too. In 1574, Queen Elizabeth the First ruled that only the royal family could wear purple silk.",
+   "say": "Centuries later, England had purple rules too. In 1574, Queen Elizabeth the First ruled that purple silk was for the royal family, plus a few top lords.",
    "show": {
     "k": "scene",
     "bg": "castle",
@@ -805,10 +805,9 @@
     ],
     "objects": [
      {
-      "k": "flag",
+      "k": "crown",
       "x": 0.85,
-      "s": 0.45,
-      "flag": "uk1606"
+      "s": 0.35
      }
     ],
     "tag": {
@@ -1004,7 +1003,37 @@
   },
   {
    "who": "N",
-   "say": "At his welcome-home party, Peter grabbed a razor and shaved some of his nobles himself."
+   "say": "At his welcome-home party, Peter grabbed a razor and shaved some of his nobles himself.",
+   "show": {
+    "k": "scene",
+    "bg": "throne",
+    "cam": "shake",
+    "tag": {
+     "id": "peter",
+     "text": "Peter the Great"
+    },
+    "place": "Moscow, Russia · 1698",
+    "stickers": [
+     {
+      "text": "SHAVED!",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ],
+    "cast": [
+     {
+      "id": "peter",
+      "x": 0.32,
+      "pose": "point",
+      "mood": "happy"
+     },
+     {
+      "id": "boyar",
+      "x": 0.68,
+      "mood": "shock"
+     }
+    ]
+   }
   },
   {
    "who": "N",
@@ -1035,11 +1064,13 @@
       "flag": "russia"
      }
     ],
-    "tag": {
-     "id": "peter",
-     "text": "Peter the Great"
-    },
-    "place": "Moscow, Russia · 1698"
+    "stickers": [
+     {
+      "text": "BEARD TOKEN",
+      "at": 1.2,
+      "color": "#1F8A4A"
+     }
+    ]
    }
   },
   {
@@ -1058,9 +1089,10 @@
     ],
     "objects": [
      {
-      "k": "crown",
+      "k": "scrollbig",
       "x": 0.78,
-      "s": 0.35
+      "s": 0.45,
+      "text": "BEARD TAX"
      }
     ],
     "stickers": [
@@ -1211,9 +1243,9 @@
    "say": "Every house paid a basic fee, and houses with more than ten windows paid extra.",
    "show": {
     "k": "card",
-    "label": "The window tax lasted",
-    "big": "155 YEARS",
-    "sub": "1696 to 1851",
+    "label": "Extra tax kicked in above",
+    "big": "10 WINDOWS",
+    "sub": "England, 1696",
     "cast": [
      {
       "id": "owner",
@@ -1296,7 +1328,7 @@
   },
   {
    "who": "N",
-   "say": "Doctors said dark, stuffy homes made people sick. Finally, on July 24th, 1851, the window tax was gone.",
+   "say": "Doctors said dark, stuffy homes made people sick. Finally, on July 24th, 1851, after a hundred and fifty-five years, the window tax was gone.",
    "show": {
     "k": "scene",
     "bg": "street",
@@ -1321,7 +1353,14 @@
       "s": 0.45
      }
     ],
-    "place": "London · 1851"
+    "place": "London · 1851",
+    "stickers": [
+     {
+      "text": "1696–1851",
+      "at": 1.4,
+      "color": "#1F8A4A"
+     }
+    ]
    }
   },
   {
@@ -1869,7 +1908,7 @@
   },
   {
    "who": "N",
-   "say": "Why? People back then believed every harm needed a trial, a verdict and a punishment, even when the killer was an animal.",
+   "say": "Why? Many people back then believed a killing needed a trial, a verdict and a punishment, even when the killer was an animal.",
    "show": {
     "k": "scene",
     "bg": "church",
@@ -1895,7 +1934,7 @@
    "say": "Pests got lawyers too. In Autun, rats were charged with eating the barley crop.",
    "show": {
     "k": "scene",
-    "bg": "wheat",
+    "bg": "field",
     "cast": [
      {
       "id": "rat",
@@ -1957,7 +1996,7 @@
   },
   {
    "who": "N",
-   "say": "That's how the story is told centuries later, and the dates vary. But the lawyer, Bartholomew Chassenée, was real, and it made him famous.",
+   "say": "That's how the story was told much later, and the dates vary. But the lawyer, Bartholomew Chassenée, was real, and he later became a top judge.",
    "show": {
     "k": "scene",
     "bg": "library",
@@ -1981,7 +2020,7 @@
   },
   {
    "who": "N",
-   "say": "And in 1587, in Saint-Julien, villagers took weevils, tiny beetles, to court for eating their vines.",
+   "say": "And in 1587, Saint-Julien, a village in the Alps, took weevils, tiny beetles, to court for eating its vines.",
    "show": {
     "k": "scene",
     "bg": "field",
@@ -2013,7 +2052,7 @@
       "color": "#C23A2A"
      }
     ],
-    "place": "Saint-Julien, France · 1587"
+    "place": "Saint-Julien, Savoy · 1587"
    }
   },
   {

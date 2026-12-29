@@ -1,10 +1,10 @@
 {
  "id": "2027w08-s22",
  "format": "short",
- "date": "2027-02-24",
- "slot": "09:00",
+ "date": "2027-02-26",
+ "slot": "12:00",
  "title": "Nero Banned Purple, Then Set a Trap",
- "hook": "NERO BANNED PURPLE",
+ "hook": "NERO'S PURPLE TRAP",
  "topic": "Nero's Purple Ban",
  "music": "playful",
  "cast": {
@@ -28,18 +28,10 @@
  "beats": [
   {
    "who": "N",
-   "say": "The Roman emperor Nero banned a color. Then he set a trap to catch people selling it.",
+   "say": "Nero, a Roman emperor, banned a color, then set a trap for anyone selling it.",
    "show": {
     "k": "scene",
     "bg": "throne",
-    "cast": [
-     {
-      "id": "nero",
-      "x": 0.45,
-      "pose": "point",
-      "mood": "smug"
-     }
-    ],
     "objects": [
      {
       "k": "throne",
@@ -54,118 +46,98 @@
       "color": "#6A2A8A"
      }
     ],
-    "place": "Rome · 1st century AD",
+    "place": "Rome · AD 54–68",
     "tag": {
      "id": "nero",
      "text": "Emperor Nero"
-    }
-   }
-  },
-  {
-   "who": "N",
-   "say": "The best purple dye was made from sea snails, in places like Tyre, in today's Lebanon.",
-   "show": {
-    "k": "map",
-    "lon": 24,
-    "lat": 38,
-    "z0": 1.5,
-    "z1": 1.8,
-    "date": "1st century AD",
-    "labels": [
-     [
-      "ROME",
-      12.5,
-      41.9,
-      0
-     ],
-     [
-      "TYRE",
-      35.2,
-      33.3,
-      0
-     ]
-    ],
-    "route": [
-     [
-      35.2,
-      33.3
-     ],
-     [
-      25,
-      34.5
-     ],
-     [
-      15,
-      37.5
-     ],
-     [
-      12.5,
-      41.9
-     ]
-    ]
-   }
-  },
-  {
-   "who": "N",
-   "say": "One historian counts about twelve thousand snails for just one and a half grams of dye.",
-   "show": {
-    "k": "card",
-    "label": "Snails for about 1.4 grams of dye",
-    "big": "12,000",
-    "sub": "Enough to trim one robe",
+    },
     "cast": [
      {
-      "id": "dealer",
-      "x": 0.78,
-      "mood": "shock",
-      "s": 0.8
+      "id": "nero",
+      "x": 0.35,
+      "pose": "point",
+      "mood": "smug"
      }
     ]
    }
   },
   {
    "who": "N",
-   "say": "So purple meant power, and Nero banned some purple dyes for ordinary people.",
+   "say": "Nero ruled Rome from AD 54 to 68, and he was always short of money.",
    "show": {
     "k": "scene",
     "bg": "rome",
-    "cast": [
-     {
-      "id": "senator",
-      "x": 0.4,
-      "pose": "hips",
-      "mood": "smug"
-     }
-    ],
     "objects": [
      {
-      "k": "column",
+      "k": "goldpile",
       "x": 0.75,
-      "s": 0.5
+      "s": 0.4
+     }
+    ],
+    "stickers": [
+     {
+      "text": "BROKE EMPEROR",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ],
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "Purple dye cost a fortune, so purple clothes showed you were important.",
+   "show": {
+    "k": "scene",
+    "bg": "market",
+    "objects": [
+     {
+      "k": "jar",
+      "x": 0.75,
+      "s": 0.45,
+      "label": "PURPLE DYE"
+     }
+    ],
+    "cast": [
+     {
+      "id": "dealer",
+      "x": 0.35,
+      "pose": "present",
+      "mood": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So Nero banned the two best purples: amethyst and Tyrian purple.",
+   "show": {
+    "k": "card",
+    "label": "Banned by Nero",
+    "big": "2 PURPLES",
+    "sub": "Amethyst and Tyrian purple",
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.8,
+      "mood": "smug"
      }
     ]
    }
   },
   {
    "who": "nero",
-   "say": "Sell a little purple on market day. Let's see who buys.",
+   "say": "Sell a little purple on market day. Let's see who's still dealing.",
    "show": {
     "k": "scene",
     "bg": "market",
-    "cast": [
-     {
-      "id": "nero",
-      "x": 0.32,
-      "pose": "point",
-      "mood": "smug"
-     },
-     {
-      "id": "dealer",
-      "x": 0.68,
-      "pose": "hold",
-      "mood": "scared"
-     }
-    ],
     "objects": [
      {
       "k": "jar",
@@ -174,27 +146,31 @@
      }
     ],
     "cam": "close",
-    "focus": "nero"
+    "focus": "nero",
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.3,
+      "pose": "think",
+      "mood": "smug"
+     },
+     {
+      "id": "dealer",
+      "x": 0.68
+     }
+    ]
    }
   },
   {
    "who": "dealer",
-   "say": "And then, Caesar?"
+   "say": "Banned purple? Shh. I'll take some."
   },
   {
    "who": "N",
-   "say": "Then he shut down every dye dealer's shop. That story comes from Suetonius, a Roman writer.",
+   "say": "Then Nero shut every dye dealer's shop for breaking his law.",
    "show": {
     "k": "scene",
     "bg": "rome",
-    "cast": [
-     {
-      "id": "dealer",
-      "x": 0.4,
-      "pose": "scared",
-      "mood": "sad"
-     }
-    ],
     "objects": [
      {
       "k": "sign",
@@ -202,32 +178,69 @@
       "s": 0.45,
       "text": "CLOSED"
      }
-    ]
-   }
-  },
-  {
-   "who": "N",
-   "say": "Later, only the emperor could wear true purple. Follow for more history that sounds made up.",
-   "show": {
-    "k": "end",
+    ],
+    "stickers": [
+     {
+      "text": "SHOPS SHUT",
+      "at": 1.2,
+      "color": "#C23A2A"
+     }
+    ],
     "cast": [
      {
-      "id": "nero",
-      "x": 0.35,
-      "pose": "wave",
-      "mood": "smug"
-     },
-     {
       "id": "dealer",
-      "x": 0.68,
+      "x": 0.35,
       "pose": "facepalm",
       "mood": "sad"
      }
     ]
    }
+  },
+  {
+   "who": "N",
+   "say": "This story comes from Suetonius, a Roman writer, about fifty years later.",
+   "show": {
+    "k": "scene",
+    "bg": "library",
+    "objects": [
+     {
+      "k": "scrollbig",
+      "x": 0.75,
+      "s": 0.45,
+      "text": "SUETONIUS"
+     }
+    ],
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.35,
+      "pose": "shrug",
+      "mood": "smug"
+     }
+    ]
+   }
+  },
+  {
+   "who": "N",
+   "say": "So in Nero's Rome, purple could cost you your shop. Follow for more history that sounds made up.",
+   "show": {
+    "k": "end",
+    "cast": [
+     {
+      "id": "nero",
+      "x": 0.3
+     },
+     {
+      "id": "dealer",
+      "x": 0.72,
+      "pose": "wave",
+      "mood": "happy"
+     }
+    ]
+   }
   }
  ],
- "caption": "Nero banned purple dye. Then he baited the sellers.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #nero #ancientrome #romanempire #historytok",
+ "caption": "Nero banned purple dye. Then he baited the dealers and shut their shops.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #nero #ancientrome #romanempire #historytok",
  "youtube_title": "Nero Banned Purple, Then Set a Trap #shorts",
  "tags": [
   "nero",
@@ -238,8 +251,12 @@
  ],
  "sources": [
   "https://lexundria.com/suet_nero/32/r",
-  "https://en.wikipedia.org/wiki/Tyrian_purple",
   "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Nero*.html",
-  "https://www.cambridge.org/core/journals/law-and-social-inquiry/article/purple-pasts-color-codification-in-the-ancient-world/3E18D9EAD4208E82E537AA3A38CC3FEE"
- ]
+  "https://www.cambridge.org/core/journals/law-and-social-inquiry/article/purple-pasts-color-codification-in-the-ancient-world/3E18D9EAD4208E82E537AA3A38CC3FEE",
+  "https://en.wikipedia.org/wiki/Nero"
+ ],
+ "thumbnail": {
+  "text": "NERO'S PURPLE DYE TRAP",
+  "sub": "Rome · AD 54–68"
+ }
 }

@@ -146,7 +146,7 @@
  "description": "Andrew Carnegie started work at thirteen for $1.20 a week and sold his steel company for $480 million in 1901. In between: a messenger boy who memorized Pittsburgh, a gamble with a railroad's train orders, a lake of oil, an elephant on a bridge and the Homestead Strike. Then he tried to give it all away.\n\nChapters are added automatically.\n\n#history #andrewcarnegie #moneyhistory #animatedhistory #funnyhistory",
  "thumbnail": {
   "style": "faces",
-  "title": "$1.20 → $480M",
+  "title": "$1.20 → $225M",
   "bg": "factory",
   "faces": [
    {
@@ -235,7 +235,7 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "factory",
       "x": 0.82,
       "s": 0.55
      },
@@ -312,7 +312,7 @@
      ]
     },
     "right": {
-     "label": "1901: $480 MILLION",
+     "label": "1901: ~$225 MILLION",
      "cast": [
       {
        "id": "carnegie",
@@ -568,8 +568,7 @@
      {
       "k": "sailship",
       "x": 0.75,
-      "s": 0.6,
-      "flag": "uk"
+      "s": 0.6
      }
     ],
     "stickers": [
@@ -771,9 +770,9 @@
       "text": "TELEGRAPH OFFICE"
      },
      {
-      "k": "house",
+      "k": "wagon",
       "x": 0.12,
-      "s": 0.5
+      "s": 0.45
      }
     ],
     "place": "Pittsburgh · 1850",
@@ -834,9 +833,10 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "sign",
       "x": 0.5,
-      "s": 0.5
+      "s": 0.45,
+      "text": "SHOP"
      },
      {
       "k": "wagon",
@@ -1171,7 +1171,7 @@
   },
   {
    "who": "N",
-   "say": "Scott checked everything, said nothing and walked away. But Andrew noticed he started showing up to work on time.",
+   "say": "Scott checked everything, said nothing and walked away. But for some mornings after that, Andrew noticed, Scott came in nice and early.",
    "show": {
     "k": "scene",
     "bg": "street",
@@ -1284,7 +1284,7 @@
    "say": "So his mother borrowed the money, using the family house as security.",
    "show": {
     "k": "scene",
-    "bg": "village",
+    "bg": "street",
     "cast": [
      {
       "id": "mom",
@@ -1421,7 +1421,7 @@
   },
   {
    "who": "N",
-   "say": "Andrew borrowed two hundred and seventeen dollars and fifty cents from a banker to buy a small share. The cars were a hit.",
+   "say": "He offered Andrew an eighth of the business, so Andrew borrowed two hundred and seventeen dollars and fifty cents from a banker for his first payment. The cars were a hit.",
    "show": {
     "k": "scene",
     "bg": "city",
@@ -1504,7 +1504,7 @@
    "say": "His partner was sure the oil would soon run out, so they dug a giant pit to store a hundred thousand barrels.",
    "show": {
     "k": "scene",
-    "bg": "wheat",
+    "bg": "field",
     "cast": [
      {
       "id": "andy",
@@ -1539,7 +1539,7 @@
    "say": "The oil never ran out. They lost thousands of barrels to leaks and gave up. Still, the farm was his best deal yet.",
    "show": {
     "k": "scene",
-    "bg": "wheat",
+    "bg": "field",
     "cast": [
      {
       "id": "andy",
@@ -1776,7 +1776,7 @@
   },
   {
    "who": "N",
-   "say": "His bridge company also built the steel arches of the Eads Bridge across the Mississippi, at St. Louis.",
+   "say": "His Keystone Bridge Company also put up the steel arches of the Eads Bridge across the Mississippi, at St. Louis, using steel made by other firms.",
    "show": {
     "k": "map",
     "lon": -86.0,
@@ -2120,10 +2120,10 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "sign",
       "x": 0.7,
-      "s": 0.75,
-      "label": "MUSIC HALL"
+      "s": 0.6,
+      "text": "MUSIC HALL"
      },
      {
       "k": "flag",
@@ -2209,7 +2209,7 @@
   },
   {
    "who": "N",
-   "say": "It was called the Music Hall at first. A few years later, it was renamed Carnegie Hall.",
+   "say": "It was called the Music Hall at first. A couple of years later, it was renamed Carnegie Hall.",
    "show": {
     "k": "scene",
     "bg": "city",
@@ -2625,7 +2625,7 @@
   },
   {
    "who": "N",
-   "say": "He paid for the Peace Palace in The Hague, in the Netherlands. Today it's home to the world's top court.",
+   "say": "He paid for the Peace Palace in The Hague, in the Netherlands. Today it's home to the United Nations' top court.",
    "show": {
     "k": "map",
     "lon": 4.8,
@@ -2697,10 +2697,10 @@
     ],
     "objects": [
      {
-      "k": "house",
+      "k": "sign",
       "x": 0.75,
-      "s": 0.6,
-      "label": "CARNEGIE TECH"
+      "s": 0.55,
+      "text": "CARNEGIE TECH"
      },
      {
       "k": "tree",
@@ -2789,7 +2789,7 @@
   },
   {
    "who": "N",
-   "say": "So a bobbin boy on a dollar twenty a week became the richest man in the world, then tried hard not to die that way.",
+   "say": "So a bobbin boy on a dollar twenty a week became, by many accounts, the richest man in the world, then tried hard not to die that way.",
    "show": {
     "k": "scene",
     "bg": "white",

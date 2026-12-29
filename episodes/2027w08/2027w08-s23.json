@@ -1,10 +1,10 @@
 {
  "id": "2027w08-s23",
  "format": "short",
- "date": "2027-02-24",
- "slot": "09:00",
- "title": "Elizabeth I Said Only Royals Could Wear Purple Silk",
- "hook": "ONLY ROYALS WEAR PURPLE",
+ "date": "2027-02-26",
+ "slot": "15:00",
+ "title": "Elizabeth I Banned Purple Silk for Almost Everyone",
+ "hook": "SHE BANNED PURPLE SILK",
  "topic": "Elizabeth I",
  "music": "playful",
  "cast": {
@@ -42,10 +42,9 @@
     ],
     "objects": [
      {
-      "k": "flag",
+      "k": "crown",
       "x": 0.78,
-      "s": 0.45,
-      "flag": "uk1606"
+      "s": 0.35
      }
     ],
     "stickers": [
@@ -89,12 +88,12 @@
   },
   {
    "who": "N",
-   "say": "Purple silk and cloth of gold? Royal family only.",
+   "say": "Purple silk? Only royals, plus a few top lords like earls.",
    "show": {
     "k": "card",
-    "label": "Allowed to wear purple silk",
-    "big": "ROYALS ONLY",
-    "sub": "England, 1574",
+    "label": "Who could wear purple silk",
+    "big": "ROYALS",
+    "sub": "plus dukes, marquises and earls, in some clothes",
     "cast": [
      {
       "id": "noble",
@@ -156,11 +155,11 @@
   },
   {
    "who": "tailor",
-   "say": "Rich isn't enough, sir. Are you the queen's brother?"
+   "say": "Rich isn't enough, sir. Are you an earl?"
   },
   {
    "who": "N",
-   "say": "Enforcement was patchy, and King James the First scrapped the old clothing laws in 1604.",
+   "say": "Enforcement was patchy. In 1604, under King James the First, Parliament scrapped the old clothing laws.",
    "show": {
     "k": "scene",
     "bg": "palace",
@@ -174,9 +173,10 @@
     ],
     "objects": [
      {
-      "k": "crown",
+      "k": "scrollbig",
       "x": 0.75,
-      "s": 0.35
+      "s": 0.45,
+      "text": "REPEALED"
      }
     ],
     "stickers": [
@@ -190,7 +190,7 @@
   },
   {
    "who": "N",
-   "say": "For thirty years, your clothes had to match your rank. Follow for more history that sounds made up.",
+   "say": "So in Elizabeth's England, your clothes worked like a badge of your rank. Follow for more history that sounds made up.",
    "show": {
     "k": "end",
     "cast": [
@@ -210,8 +210,8 @@
    }
   }
  ],
- "caption": "In Elizabeth I's England, purple silk was for royals only.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #elizabethi #tudors #fashionhistory #historytok",
- "youtube_title": "Elizabeth I Said Only Royals Could Wear Purple Silk #shorts",
+ "caption": "In Elizabeth I's England, purple silk was almost only for royals.\n\nFull video on our YouTube channel. Follow for 5 stories a day.\n#history #elizabethi #tudors #fashionhistory #historytok",
+ "youtube_title": "Elizabeth I Banned Purple Silk for Almost Everyone #shorts",
  "tags": [
   "elizabeth i",
   "sumptuary laws",
@@ -224,5 +224,9 @@
   "https://www.shakespearesglobe.com/discover/blogs-and-features/2019/04/16/elizabethan-sumptuary-laws-fashion-policing-in-shakespeares-england/",
   "https://www.folger.edu/blogs/shakespeare-and-beyond/2017/09/08/sumptuary-laws-rules-dressing-shakespeare-england/",
   "https://elizabethan.org/sumptuary/who-wears-what.html"
- ]
+ ],
+ "thumbnail": {
+  "text": "SHE BANNED PURPLE SILK",
+  "sub": "England · 1574"
+ }
 }
